@@ -55,8 +55,13 @@ void GndRenderer::render(NodeRenderContext& context)
 	if (gnd->textures.size() != textures.size())
 	{ //TODO: check if the texture names match
 		std::size_t first = textures.size();
-		for (std::size_t i = first; i < gnd->textures.size(); i++)
-			textures.push_back(util::ResourceManager<gl::Texture>::load("data\\texture\\" + gnd->textures[i]->file));
+		for (std::size_t i = first; i < gnd->textures.size(); i++) {
+			auto texture = util::ResourceManager<gl::Texture>::load("data\\texture\\" + gnd->textures[i]->file);
+			if (texture->loaded) {
+				texture->setWrapMode(GL_CLAMP_TO_EDGE);
+			}
+			textures.push_back(texture);
+		}
 	}
 
 	if (gndShadowDirty)

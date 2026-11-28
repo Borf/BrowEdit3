@@ -18,6 +18,7 @@
 #include <browedit/components/SkyMapRenderer.h>
 #include <browedit/components/GndRenderer.h>
 #include <browedit/components/BillboardRenderer.h>
+#include <browedit/components/RswEffectRenderer.h>
 #include <browedit/BrowEdit.h>
 #include <browedit/util/ResourceManager.h>
 #include <filesystem>
@@ -57,6 +58,7 @@ Map::Map(const std::string& name, int width, int height, BrowEdit* browEdit) : n
 	rootNode->addComponent(lubSkyMap);
 	lubSkyMap->load(rsw->rswMapName);
 	rootNode->addComponent(new SkyMapRenderer());
+	rootNode->addComponent(new RswEffectRenderer());
 	changed = true;
 }
 
