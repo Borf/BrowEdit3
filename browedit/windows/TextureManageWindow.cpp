@@ -85,8 +85,13 @@ void BrowEdit::showTextureManageWindow()
 				}
 			}
 
-			if (windowData.textureManageWindowCache.find(path) == windowData.textureManageWindowCache.end())
-				windowData.textureManageWindowCache[path] = util::ResourceManager<gl::Texture>::load(path);
+			if (windowData.textureManageWindowCache.find(path) == windowData.textureManageWindowCache.end()) {
+				auto texture = util::ResourceManager<gl::Texture>::load(path);
+				if (texture->loaded) {
+					texture->setWrapMode(GL_CLAMP_TO_EDGE);
+				}
+				windowData.textureManageWindowCache[path] = texture;
+			}
 			
 			ImTextureID texture = 0;
 			if(windowData.textureManageWindowCache[path]->loaded)
