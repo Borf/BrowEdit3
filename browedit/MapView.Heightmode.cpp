@@ -206,7 +206,7 @@ void MapView::postRenderHeightMode(BrowEdit* browEdit)
 				for (auto newNode : browEdit->pasteData["objects"])
 				{
 					Node* n = new Node(newNode["name"].get<std::string>());
-					n->addComponentsFromJson(newNode["components"]);
+					n->addComponentsFromJson(newNode["components"], map);
 					glm::vec3 relative_position;
 					from_json(newNode["relative_position"], relative_position);
 					std::string path = n->name;

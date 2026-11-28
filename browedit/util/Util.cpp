@@ -2043,7 +2043,9 @@ namespace util
 		case 4:		return GL_ONE_MINUS_SRC_COLOR;
 		case 5:		return GL_SRC_ALPHA;
 		case 6:		return GL_ONE_MINUS_SRC_ALPHA;
-		case 7:		return GL_DST_ALPHA;
+		case 7:		return GL_ONE;
+		//Tokei: OpenGL doesn't support this mode the same way as DirectX does, so it's best to use GL_ONE for this mode instead.
+		//case 7:		return GL_DST_ALPHA;
 		case 8:		return GL_ONE_MINUS_DST_ALPHA;
 		case 9:		return GL_DST_COLOR;
 		case 10:	return GL_ONE_MINUS_DST_COLOR;
@@ -2064,7 +2066,9 @@ namespace util
 		case 4:		return GL_ONE_MINUS_SRC_COLOR;
 		case 5:		return GL_SRC_ALPHA;
 		case 6:		return GL_ONE_MINUS_SRC_ALPHA;
-		case 7:		return GL_DST_ALPHA;
+		case 7:		return GL_ONE;
+		//Tokei: OpenGL doesn't support this mode the same way as DirectX does, so it's best to use GL_ONE for this mode instead.
+		//case 7:		return GL_DST_ALPHA;
 		case 8:		return GL_ONE_MINUS_DST_ALPHA;
 		case 9:		return GL_DST_COLOR;
 		case 10:	return GL_ONE_MINUS_DST_COLOR;

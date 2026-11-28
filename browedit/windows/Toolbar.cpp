@@ -186,8 +186,9 @@ void BrowEdit::toolbar()
 		{
 			int objectCount = 0;
 			activeMapView->map->rootNode->traverse([&objectCount](Node* n) { if (n->getComponent<RswObject>()) objectCount++; });
+			activeMapView->calculateFps();
 
-			stats = std::format("Map: {}, Tiles({}), Lightmaps({}), Objects({})", activeMapView->map->name.c_str(), activeMapView->map->rootNode->getComponent<Gnd>()->tiles.size(), activeMapView->map->rootNode->getComponent<Gnd>()->lightmaps.size(), objectCount);
+			stats = std::format("Map: {}, Tiles({}), Lightmaps({}), Objects({}), FPS({:.1f})", activeMapView->map->name.c_str(), activeMapView->map->rootNode->getComponent<Gnd>()->tiles.size(), activeMapView->map->rootNode->getComponent<Gnd>()->lightmaps.size(), objectCount, activeMapView->fps);
 			auto len2 = ImGui::CalcTextSize(stats.c_str());
 
 			ImGui::SameLine(ImGui::GetWindowWidth() - len2.x - len.x - 2 * ImGui::GetStyle().FramePadding.x - 14);

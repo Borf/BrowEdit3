@@ -18,6 +18,7 @@ class Gnd;
 class Map;
 class BrowEdit;
 class RswObject;
+class RswEffectRenderer;
 namespace gl { class Texture; }
 
 struct LubEffectTableData {
@@ -160,7 +161,7 @@ public:
 		glm::ivec2 rangeX;
 		glm::ivec2 rangeY;
 
-		NLOHMANN_DEFINE_TYPE_INTRUSIVE(LightmapSettings, quality, shadows, heightSelectionOnly, additiveShadow, ignoreBacksideTexture, runOnGpu, addWallOcclusion, rangeX, rangeY);
+		NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(LightmapSettings, quality, shadows, heightSelectionOnly, additiveShadow, ignoreBacksideTexture, runOnGpu, addWallOcclusion, rangeX, rangeY);
 	} lightmapSettings;
 
 	class CropSettings
@@ -210,7 +211,7 @@ public:
 	void load(std::istream* is, int version, int buildNumber, bool loadModel);
 	void save(std::ofstream& file, Rsw *rsw);
 	static void buildImGuiMulti(BrowEdit* browEdit, const std::vector<Node*>&);
-	NLOHMANN_DEFINE_TYPE_INTRUSIVE(RswObject, position, rotation, scale);
+	NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(RswObject, position, rotation, scale);
 };
 
 class RswModel : public Component
@@ -238,7 +239,7 @@ public:
 	nlohmann::json saveExtra();
 	static void buildImGuiMulti(BrowEdit* browEdit, const std::vector<Node*>&);
 
-	NLOHMANN_DEFINE_TYPE_INTRUSIVE(RswModel, animType, animSpeed, blockType, fileName, shadowStrength, gatCollision, gatStraightType, gatType);
+	NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(RswModel, animType, animSpeed, blockType, fileName, shadowStrength, gatCollision, gatStraightType, gatType);
 };
 
 class RswLight : public Component
@@ -289,7 +290,7 @@ public:
 	void save(std::ofstream& file);
 	nlohmann::json saveExtra();
 	static void buildImGuiMulti(BrowEdit* browEdit, const std::vector<Node*>&);
-	NLOHMANN_DEFINE_TYPE_INTRUSIVE(RswLight, color, enabled, lightType, spotlightWidth, sunMatchRswDirection, direction, range, givesShadow, cutOff, cutOff, intensity, minShadowDistance, affectShadowMap, affectLightmap, falloff, falloffStyle, shadowTerrain, diffuseLighting, noTerrainShading);
+	NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(RswLight, color, enabled, lightType, spotlightWidth, sunMatchRswDirection, direction, range, givesShadow, cutOff, cutOff, intensity, minShadowDistance, affectShadowMap, affectLightmap, falloff, falloffStyle, shadowTerrain, diffuseLighting, noTerrainShading);
 };
 
 class LubEffect : public Component
@@ -319,7 +320,7 @@ public:
 
 	void load(const sol::table& data);
 	static void buildImGuiMulti(BrowEdit* browEdit, const std::vector<Node*>&);
-	NLOHMANN_DEFINE_TYPE_INTRUSIVE(LubEffect, dir1, dir2, gravity, pos, radius, color, rate, size, life, scale, texture, speed, srcmode, destmode, maxcount, zenable, billboard_off, eternity, rotate_angle, animatedTexture);
+	NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(LubEffect, dir1, dir2, gravity, pos, radius, color, rate, size, life, scale, texture, speed, srcmode, destmode, maxcount, zenable, billboard_off, eternity, rotate_angle, animatedTexture);
 };
 
 class LubWindEffect : public Component
@@ -341,7 +342,7 @@ public:
 
 	void load(const sol::table& data);
 	static void buildImGuiMulti(BrowEdit* browEdit, const std::vector<Node*>&);
-	NLOHMANN_DEFINE_TYPE_INTRUSIVE(LubWindEffect, pos, particleNum, color, radius, thickness, height, speed, fullAngle, rotateVector, srcmode, destmode, texture);
+	NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(LubWindEffect, pos, particleNum, color, radius, thickness, height, speed, fullAngle, rotateVector, srcmode, destmode, texture);
 };
 
 class StrEffect : public Component
@@ -355,7 +356,7 @@ public:
 
 	void load(const sol::table& data);
 	static void buildImGuiMulti(BrowEdit* browEdit, const std::vector<Node*>&);
-	NLOHMANN_DEFINE_TYPE_INTRUSIVE(StrEffect, str, renderflag, scaleratio, alpharatio);
+	NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(StrEffect, str, renderflag, scaleratio, alpharatio);
 };
 
 class EvilsPawEffect : public Component
@@ -368,7 +369,7 @@ public:
 
 	void load(const sol::table& data);
 	static void buildImGuiMulti(BrowEdit* browEdit, const std::vector<Node*>&);
-	NLOHMANN_DEFINE_TYPE_INTRUSIVE(EvilsPawEffect, offsetPos, size, speed);
+	NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(EvilsPawEffect, offsetPos, size, speed);
 };
 
 class RswEffect : public Component
@@ -379,23 +380,41 @@ public:
 		AnimatedEmitter = 1073,
 		EvilsPaw = 1039,
 		WindEffect = 2343,
-		MagicFloor = 99999,
+		MagicFloor = 1025,
 		Ez2Str = 1412,
 	};
 
 	int	id = 0;
 	float loop = 0;
-	float param1 = 0;
-	float param2 = 0;
-	float param3 = 0;
-	float param4 = 0;
+
+	union {
+		float params[4] = { 0, 0, 0, 0 };
+		struct {
+			float param1;
+			float param2;
+			float param3;
+			float param4;
+		};
+	};
+
+	bool dirty = true;
+	bool loaded = false;
+	bool isTemporaryNode = false;
+	std::uint32_t m_processCnt = 0;
+	std::uint32_t m_emitSpeed = 0;
+	glm::vec3 last_position = glm::vec3(0, 0, 0);
+	RswEffectRenderer* renderer = nullptr;
+	int uid = 0;
+	static inline int uid_increment = 0;
 
 	RswEffect() {}
+	~RswEffect();
 	void load(std::istream* is);
 	void save(std::ofstream& file);
 	bool isLubEffect();
 	void setEffectNode(BrowEdit* browEdit, Node* node);
 	void clearEffectNode(BrowEdit* browEdit, Node* node);
+	void setDirty() { this->dirty = true; }
 
 	template <typename T>
 	void safeAddComponent(BrowEdit* browEdit, Node* node);
@@ -404,9 +423,7 @@ public:
 	void safeRemoveComponent(BrowEdit* browEdit, Node* node);
 
 	static void buildImGuiMulti(BrowEdit* browEdit, const std::vector<Node*>&);
-	static inline std::map<int, gl::Texture*> previews;
-	static inline std::map<int, gl::Texture*> previewAnim;
-	NLOHMANN_DEFINE_TYPE_INTRUSIVE(RswEffect, id, loop, param1, param2, param3, param4);
+	NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(RswEffect, id, loop, param1, param2, param3, param4);
 };
 
 class RswSound : public Component
@@ -427,7 +444,7 @@ public:
 	void save(std::ofstream& file, int version);
 	static void buildImGuiMulti(BrowEdit* browEdit, const std::vector<Node*>&);
 	
-	NLOHMANN_DEFINE_TYPE_INTRUSIVE(RswSound, fileName, vol, width, height, range, cycle);
+	NLOHMANN_DEFINE_TYPE_INTRUSIVE_WITH_DEFAULT(RswSound, fileName, vol, width, height, range, cycle);
 };
 
 class RswModelCollider : public Collider

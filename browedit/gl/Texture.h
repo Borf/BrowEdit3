@@ -37,6 +37,7 @@ namespace gl
 		void bind();
 		void setSubImage(char* data, int x, int y, int width, int height);
 		void reload();
+		void reload(unsigned char* data, GLint pixelFormat);
 		void resize(int width, int height);
 		void setWrapMode(GLuint mode);
 		void setMipmap(bool value);
@@ -52,9 +53,9 @@ namespace gl
 	// It uses its own class to prevent mixing textures with the ResourceManager (whether they should all be power-of-two is another story).
 	class TexturePoT : public Texture
 	{
-	protected:
-		TexturePoT(const std::string& fileName, bool flipSelection = false);
 	public:
+		TexturePoT();
+		TexturePoT(const std::string& fileName, bool flipSelection = false);
 		TexturePoT(int width, int height);
 		friend class util::ResourceManager<gl::TexturePoT>;
 	};

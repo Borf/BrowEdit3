@@ -19,6 +19,7 @@
 #include "components/BillboardRenderer.h"
 #include "components/SkyMapRenderer.h"
 #include "components/EvilsPawRenderer.h"
+#include "components/RswEffectRenderer.h"
 
 #include "shaders/GndShader.h"
 #include "shaders/WaterShader.h"
@@ -387,16 +388,20 @@ void MapView::render(BrowEdit* browEdit)
 
 	float ratio = fbo->getWidth() / (float)fbo->getHeight();
 
-	if (ortho)
-		nodeRenderContext.projectionMatrix = glm::ortho(-cameraDistance/2*ratio, cameraDistance/2 * ratio, -cameraDistance/2, cameraDistance/2, -5000.0f, 5000.0f);
+	if (ortho) {
+		nearPlane = -5000.0f;
+		farPlane = 5000.0f;
+		nodeRenderContext.projectionMatrix = glm::ortho(-cameraDistance/2*ratio, cameraDistance/2 * ratio, -cameraDistance/2, cameraDistance/2, nearPlane, farPlane);
+	}
 	else {
-		float nearPlane = 0.1f;
+		nearPlane = 0.1f;
+		farPlane = 5000.0f;
 
 		if (cameraDistance > 500)
 			nearPlane = 10.0f;
 		else if (cameraDistance > 25)
 			nearPlane = 1.0f;
-		nodeRenderContext.projectionMatrix = glm::perspective(glm::radians(browEdit->config.fov), ratio, nearPlane, 5000.0f);
+		nodeRenderContext.projectionMatrix = glm::perspective(glm::radians(browEdit->config.fov), ratio, nearPlane, farPlane);
 	}
 	if (cinematicPlay && rsw->cinematicTracks.size() > 0)
 	{
@@ -495,6 +500,11 @@ void MapView::render(BrowEdit* browEdit)
 			cameraRot.x = glm::clamp(cameraRot.x, 0.0f, 90.0f);
 		}
 
+		if (cameraRot.y >= 360.0f)
+			cameraRot.y -= 360.0f;
+		if (cameraRot.y < 0.0f)
+			cameraRot.y += 360.0f;
+
 		nodeRenderContext.viewMatrix = glm::mat4(1.0f);
 		nodeRenderContext.viewMatrix = glm::translate(nodeRenderContext.viewMatrix, glm::vec3(0, 0, -cameraDistance));
 		nodeRenderContext.viewMatrix = glm::rotate(nodeRenderContext.viewMatrix, glm::radians(cameraRot.x), glm::vec3(1, 0, 0));
@@ -567,6 +577,7 @@ void MapView::render(BrowEdit* browEdit)
 		}
 	}
 	map->rootNode->getComponent<WaterRenderer>()->enabled = viewWater;
+	map->rootNode->getComponent<RswEffectRenderer>()->enabled = viewEffects;
 
 	nodeRenderContext.mapView = this;
 	nodeRenderContext.time = (float)glfwGetTime();
@@ -685,6 +696,8 @@ void MapView::render(BrowEdit* browEdit)
 				auto evilsPawRenderer = newNode.first->getComponent<EvilsPawRenderer>();
 				if (evilsPawRenderer)
 					evilsPawRenderer->gnd = gnd;
+				if (lubWindRenderer)
+					lubWindRenderer->gnd = gnd;
 				if (newNode.first->getComponent<BillboardRenderer>())
 					newNode.first->getComponent<BillboardRenderer>()->gnd = gnd;
 
@@ -955,6 +968,21 @@ bool MapView::drawCameraWidget()
 	return false;
 }
 
+
+void MapView::calculateFps()
+{
+	frameCount++;
+	float currentTime = (float)glfwGetTime();
+	float elapsed = currentTime - lastTime;
+
+	if (elapsed >= 1.0) {
+		fps = frameCount / elapsed;
+
+		// Reset counters
+		frameCount = 0;
+		lastTime = currentTime;
+	}
+}
 
 void MapView::focusSelection()
 {

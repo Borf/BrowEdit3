@@ -11,6 +11,10 @@
 #include <browedit/ModelEditor.h>
 class Action;
 class Lightmapper;
+class ObjectPickerAll;
+class ObjectPickerStr;
+class ObjectPickerLub;
+class ObjectPickerRswEffect;
 using json = nlohmann::json;
 
 class Map;
@@ -88,14 +92,13 @@ public:
 
 class BrowEdit
 {
+public:
 	gl::Texture* backgroundTexture;
-
 	gl::Texture* lightTexture;
 	gl::Texture* effectTexture;
 	gl::Texture* soundTexture;
 	gl::Texture* prefabTexture;
 
-public:
 	std::vector<Map*> maps;
 	std::list<MapView> mapViews; //list, because vector reallocates mapviews when pushing back, which breaks activeMapview pointer
 	ModelEditor modelEditor;
@@ -251,6 +254,13 @@ public:
 
 	bool heightDoodle = false;
 
+	struct {
+		ObjectPickerAll* objectPickerAll;
+		ObjectPickerStr* objectPickerStr;
+		ObjectPickerLub* objectPickerLub;
+		ObjectPickerRswEffect* objectPickerRswEffect;
+	} pickers;
+
 	std::map<std::string, std::vector<std::string>> tagList; // tag -> [ file ], utf8
 	std::map<std::string, std::vector<std::string>> tagListReverse; // file -> [ tag ], kr
 	struct
@@ -342,9 +352,6 @@ public:
 	void showObjectEditToolsWindow();
 	void showObjectProperties();
 	void showUndoWindow();
-	void showObjectWindow();
-	void showStrPickerWindow();
-	void showLubEffectPickerWindow();
 	void showHeightWindow();
 	void showGatWindow();
 	void showWallWindow();
@@ -359,6 +366,9 @@ public:
 	void showCinematicModeWindow();
 	void showWaterEditWindow();
 	void showSkyMapEditWindow();
+
+	void buildTreeNodes(util::FileIO::Node* node, std::string parent);
+	void startTreeNode(const char* nodeName, const std::string& path);
 
 	void copyTiles();
 	void copyGat();

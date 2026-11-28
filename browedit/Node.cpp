@@ -14,6 +14,7 @@
 #include <browedit/components/Rsw.h>
 #include <browedit/components/RsmRenderer.h>
 #include <browedit/components/BillboardRenderer.h>
+#include <browedit/components/RswEffectRenderer.h>
 
 
 Node::Node(const std::string& name, Node* parent) : name(name), parent(parent)
@@ -192,7 +193,7 @@ void Node::onRename(Map* map)
 
 }
 
-void Node::addComponentsFromJson(const nlohmann::json& data)
+void Node::addComponentsFromJson(const nlohmann::json& data, Map* map)
 {
 	for (auto c : data)
 	{
@@ -222,10 +223,18 @@ void Node::addComponentsFromJson(const nlohmann::json& data)
 		if (c["type"] == "rsweffect")
 		{
 			auto rswEffect = new RswEffect();
+			rswEffect->isTemporaryNode = true;
 			from_json(c, *rswEffect);
 			this->addComponent(rswEffect);
 			this->addComponent(new BillboardRenderer("data\\effect.png", "data\\effect_selected.png"));
 			this->addComponent(new CubeCollider(5));
+
+			if (!rswEffect->renderer) {
+				auto renderer = map->rootNode->getComponent<RswEffectRenderer>();
+
+				if (renderer)
+					renderer->registerEffect(rswEffect);
+			}
 		}
 		if (c["type"] == "lubeffect")
 		{

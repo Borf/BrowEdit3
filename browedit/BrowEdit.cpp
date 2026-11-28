@@ -32,6 +32,10 @@
 #include <browedit/util/Console.h>
 #include <browedit/util/ResourceManager.h>
 #include <browedit/util/glfw_keycodes_to_string.h>
+#include <browedit/windows/ObjectPickerAll.h>
+#include <browedit/windows/ObjectPickerStr.h>
+#include <browedit/windows/ObjectPickerLub.h>
+#include <browedit/windows/ObjectPickerRswEffect.h>
 
 #define Q(x) #x
 #define QUOTE(x) Q(x)
@@ -250,9 +254,19 @@ void BrowEdit::run()
 		if (windowData.undoVisible)
 			showUndoWindow();
 		if (windowData.objectWindowVisible && editMode == EditMode::Object) {
-			showLubEffectPickerWindow();
-			showStrPickerWindow();
-			showObjectWindow();
+			if (pickers.objectPickerAll == nullptr)
+				pickers.objectPickerAll = new ObjectPickerAll(this);
+			if (pickers.objectPickerStr == nullptr)
+				pickers.objectPickerStr = new ObjectPickerStr(this);
+			if (pickers.objectPickerLub == nullptr)
+				pickers.objectPickerLub = new ObjectPickerLub(this);
+			if (pickers.objectPickerRswEffect == nullptr)
+				pickers.objectPickerRswEffect = new ObjectPickerRswEffect(this);
+
+			pickers.objectPickerRswEffect->showWindow();
+			pickers.objectPickerLub->showWindow();
+			pickers.objectPickerStr->showWindow();
+			pickers.objectPickerAll->showWindow();
 		}
 		if (editMode == EditMode::Object)
 			showObjectEditToolsWindow();
