@@ -324,8 +324,8 @@ int RswEffectRenderer::OnCreateTexture(const char* path, std::uint32_t* width, s
 
 	*width = texture->width;
 	*height = texture->height;
-	*textureWidth = texture->potWidth;
-	*textureHeight = texture->potHeight;
+	*textureWidth = texture->textureWidth;
+	*textureHeight = texture->textureHeight;
 	return texture->getId();
 }
 

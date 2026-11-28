@@ -227,8 +227,8 @@ void StrRenderer::render(NodeRenderContext& context)
 		// TODO: power of two textures handling
 		// The client uses a power of two texture buffer, so we should emulate that.
 		if (texture->powerOfTwo) {
-			float sx = texture->width / (float)texture->potWidth;
-			float sy = texture->height / (float)texture->potHeight;
+			float sx = texture->width / (float)texture->textureWidth;
+			float sy = texture->height / (float)texture->textureHeight;
 			uv0x *= sx;
 			uv0y *= sy;
 			uv1x *= sx;

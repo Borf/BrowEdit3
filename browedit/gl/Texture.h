@@ -27,8 +27,8 @@ namespace gl
 
 		bool powerOfTwo = false;
 		bool textureArray = false;
-		int potWidth = -1;
-		int potHeight = -1;
+		int textureWidth = -1;
+		int textureHeight = -1;
 
 		static inline bool defaultEnableMipmap = true;
 

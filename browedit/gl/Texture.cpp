@@ -122,28 +122,32 @@ namespace gl
 
 		if (powerOfTwo) {
 			// Get power-of-two dimensions.
-			potWidth = 1;
-			while (potWidth < imWidth)
-				potWidth <<= 1;
+			textureWidth = 1;
+			while (textureWidth < imWidth)
+				textureWidth <<= 1;
 
-			potHeight = 1;
-			while (potHeight < imHeight)
-				potHeight <<= 1;
+			textureHeight = 1;
+			while (textureHeight < imHeight)
+				textureHeight <<= 1;
 
-			if (potWidth != imWidth || potHeight != imHeight)
+			if (textureWidth != imWidth || textureHeight != imHeight)
 			{
-				unsigned char* padded = new unsigned char[potWidth * potHeight * 4]();
+				unsigned char* padded = new unsigned char[textureWidth * textureHeight * 4]();
 
 				for (int y = 0; y < imHeight; ++y)
 				{
-					memcpy(padded + y * potWidth * 4, data + y * imWidth * 4, imWidth * 4);
+					memcpy(padded + y * textureWidth * 4, data + y * imWidth * 4, imWidth * 4);
 				}
 
 				data = padded;
 				freeData = true;
-				imWidth = potWidth;
-				imHeight = potHeight;
+				imWidth = textureWidth;
+				imHeight = textureHeight;
 			}
+		}
+		else {
+			textureWidth = imWidth;
+			textureHeight = imHeight;
 		}
 
 		if (ids == nullptr)
