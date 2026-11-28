@@ -367,9 +367,6 @@ public:
 	void showWaterEditWindow();
 	void showSkyMapEditWindow();
 
-	void buildTreeNodes(util::FileIO::Node* node, std::string parent);
-	void startTreeNode(const char* nodeName, const std::string& path);
-
 	void copyTiles();
 	void copyGat();
 	void pasteTiles();
