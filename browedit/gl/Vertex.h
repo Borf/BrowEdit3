@@ -198,3 +198,16 @@
 			set(t, index);
 		}
 	};
+
+	class VertexP4C1S1T2 : public Vert<3 + 1 + 1 + 2>
+	{
+	public:
+		VertexP4C1S1T2(const glm::vec4& pos, unsigned int color, unsigned int specular, const glm::vec2& t)
+		{
+			int index = 0;
+			set(pos, index);
+			set(*reinterpret_cast<float*>(&color), index);
+			set(*reinterpret_cast<float*>(&specular), index);
+			set(t, index);
+		}
+	};

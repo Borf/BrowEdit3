@@ -405,3 +405,35 @@ glm::vec3 Gat::getPos(int x, int y, int index, float fac)
 
 	return glm::vec3(0, 0,0);
 }
+
+float Gat::getHeight(float x, float z)
+{
+	const float zoom = 5;
+	//	1. cell 의 결정
+	int MapCenterX = (int)((x + (width)*zoom / 2) / zoom);
+	int MapCenterY = (int)((z + (height)*zoom / 2) / zoom);
+
+	if (!inMap(glm::ivec2(MapCenterX, MapCenterY)))
+		return 0;
+
+	//	2. cell 의 정보 얻기
+	auto cell = cubes[MapCenterX][MapCenterY];
+
+	//	3. 좌우 중점계산
+	float ofsX = (x + (width)*zoom / 2) - MapCenterX * zoom;
+	float ofsY = (z + (height)*zoom / 2) - MapCenterY * zoom;
+	float leftY, rightY;
+
+	leftY = cell->heights[0] + ((cell->heights[2] - cell->heights[0]) * ofsY) / zoom;
+	rightY = cell->heights[1] + ((cell->heights[3] - cell->heights[1]) * ofsY) / zoom;
+
+	return leftY + ((rightY - leftY) * ofsX) / zoom;
+}
+
+void Gat::getServerCoord(float cx, float cz, int& sx, int& sy)
+{
+	const float zoom = 5;
+
+	sx = (int)glm::floor(cx / zoom + width / 2);
+	sy = (int)glm::floor(cz / zoom + height / 2);
+}

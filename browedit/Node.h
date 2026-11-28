@@ -37,7 +37,7 @@ public:
 	void makeNameUnique(Node* rootNode);
 
 	void onRename(Map* map);
-	void addComponentsFromJson(const nlohmann::json& data);
+	void addComponentsFromJson(const nlohmann::json& data, Map* map);
 	
 	template<class T>
 	T* getComponent()

@@ -452,7 +452,7 @@ void Map::pasteSelection(BrowEdit* browEdit)
 			for (auto n : clipboard)
 			{
 				auto newNode = new Node(n["name"].get<std::string>());
-				newNode->addComponentsFromJson(n["components"]);
+				newNode->addComponentsFromJson(n["components"], this);
 				glm::vec3 pos(0.0f);
 				if (newNode->getComponent<RswObject>())
 					pos = newNode->getComponent<RswObject>()->position;

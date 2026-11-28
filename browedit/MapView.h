@@ -93,6 +93,8 @@ public:
 	glm::vec3 cameraCenter;
 	glm::vec2 cameraRot = glm::vec2(45.0f, 0.0f);
 	float cameraDistance = 500;
+	float nearPlane = -5000.0f;
+	float farPlane = 5000.0f;
 	bool hovered = false;
 
 	struct {
@@ -109,6 +111,10 @@ public:
 	bool cameraAnimating = false;
 	glm::vec2 cameraTargetRot;
 	glm::vec3 cameraTargetPos;
+
+	float lastTime = 0.0f;
+	int frameCount = 0;
+	float fps = 0.0f;
 
 	bool snapToGrid = false;
 	bool gridLocal = true;
@@ -212,7 +218,7 @@ public:
 	void gatEdit_adjustToGround(BrowEdit* browEdit);
 	
 	bool drawCameraWidget();
-
+	void calculateFps();
 
 	void rebuildObjectModeGrid();
 	void rebuildObjectRotateModeGrid();

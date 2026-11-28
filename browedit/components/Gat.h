@@ -29,6 +29,8 @@ public:
 	void connectLow(Map* map, BrowEdit* browEdit, const std::vector<glm::ivec2>& tiles);
 
 	glm::vec3 getPos(int cubeX, int cubeY, int index, float fac = 0);
+	float getHeight(float x, float z);
+	void getServerCoord(float x, float z, int& sx, int& sy);
 	inline bool inMap(const glm::ivec2& t) { return t.x >= 0 && t.x < width&& t.y >= 0 && t.y < height; }
 
 	std::vector<glm::vec3> getMapQuads();

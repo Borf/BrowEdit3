@@ -30,6 +30,7 @@ public:
 	gl::FBO* fbo;
 	gl::FBO* outlineFbo;
 	MapView* mapView;
+	void* data = nullptr;
 
 	std::map<Node*, std::map<Renderer::RenderContext*, std::vector<Renderer*>>> renderers;
 	std::map<Node*, std::vector<Renderer::RenderContext*>> ordered;

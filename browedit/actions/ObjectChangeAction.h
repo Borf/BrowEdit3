@@ -6,6 +6,7 @@
 #include <browedit/components/RsmRenderer.h>
 #include <browedit/components/GndRenderer.h>
 #include <browedit/components/WaterRenderer.h>
+#include <browedit/components/Rsw.h>
 
 template<class T>
 class ObjectChangeAction : public Action
@@ -44,6 +45,9 @@ public:
 					mv.waterGridDirty = true;
 				}
 		}
+		auto rswEffect = node->getComponent<RswEffect>();
+		if (rswEffect)
+			rswEffect->setDirty();
 		if ((std::string*)ptr == &(node->name))
 			node->onRename(map);
 	}
@@ -66,6 +70,9 @@ public:
 					mv.waterGridDirty = true;
 				}
 		}
+		auto rswEffect = node->getComponent<RswEffect>();
+		if (rswEffect)
+			rswEffect->setDirty();
 		if ((std::string*)ptr == &(node->name))
 			node->onRename(map);
 	}

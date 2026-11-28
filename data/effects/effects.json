@@ -1,0 +1,8417 @@
+{
+    "-1": {
+        "id": "EF_NONE",
+        "desc": "None"
+    },
+    "0": {
+        "id": "EF_HIT1",
+        "desc": "Regular Hit"
+    },
+    "1": {
+        "id": "EF_HIT2",
+        "desc": "Bash"
+    },
+    "2": {
+        "id": "EF_HIT3",
+        "desc": "Melee Skill Hit"
+    },
+    "3": {
+        "id": "EF_HIT4",
+        "desc": "Melee Skill Hit"
+    },
+    "4": {
+        "id": "EF_HIT5",
+        "desc": "Melee Skill Hit"
+    },
+    "5": {
+        "id": "EF_HIT6",
+        "desc": "Melee Skill Hit"
+    },
+    "6": {
+        "id": "EF_ENTRY",
+        "desc": "Being Warped"
+    },
+    "7": {
+        "id": "EF_EXIT",
+        "desc": "Item Heal effect"
+    },
+    "8": {
+        "id": "EF_WARP",
+        "desc": "Yellow Ripple Effect"
+    },
+    "9": {
+        "id": "EF_ENHANCE",
+        "desc": "Different Type of Heal"
+    },
+    "10": {
+        "id": "EF_COIN",
+        "desc": "Mammonite"
+    },
+    "11": {
+        "id": "EF_ENDURE",
+        "desc": "Endure"
+    },
+    "12": {
+        "id": "EF_BEGINSPELL",
+        "desc": "Yellow cast aura"
+    },
+    "13": {
+        "id": "EF_GLASSWALL",
+        "desc": "Blue Box"
+    },
+    "14": {
+        "id": "EF_HEALSP",
+        "desc": "Blue restoring effect"
+    },
+    "15": {
+        "id": "EF_SOULSTRIKE",
+        "desc": "Soul Strike"
+    },
+    "16": {
+        "id": "EF_BASH",
+        "desc": "Hide"
+    },
+    "17": {
+        "id": "EF_MAGNUMBREAK",
+        "desc": "Magnum Break"
+    },
+    "18": {
+        "id": "EF_STEAL",
+        "desc": "Steal"
+    },
+    "19": {
+        "id": "EF_HIDING",
+        "desc": "(Invalid)"
+    },
+    "20": {
+        "id": "EF_PATTACK",
+        "desc": "Envenom/Poison"
+    },
+    "21": {
+        "id": "EF_DETOXICATION",
+        "desc": "Detoxify"
+    },
+    "22": {
+        "id": "EF_SIGHT",
+        "desc": "Sight"
+    },
+    "23": {
+        "id": "EF_STONECURSE",
+        "desc": "Stone Curse"
+    },
+    "24": {
+        "id": "EF_FIREBALL",
+        "desc": "Fire Ball"
+    },
+    "25": {
+        "id": "EF_FIREWALL",
+        "desc": "Fire Wall"
+    },
+    "26": {
+        "id": "EF_ICEARROW",
+        "desc": "A sound (a swipe?)"
+    },
+    "27": {
+        "id": "EF_FROSTDIVER",
+        "desc": "Frost Diver (Traveling to Target)"
+    },
+    "28": {
+        "id": "EF_FROSTDIVER2",
+        "desc": "Frost Diver (Hitting)"
+    },
+    "29": {
+        "id": "EF_LIGHTBOLT",
+        "desc": "Lightning Bolt"
+    },
+    "30": {
+        "id": "EF_THUNDERSTORM",
+        "desc": "Thunder Storm"
+    },
+    "31": {
+        "id": "EF_FIREARROW",
+        "desc": "Weird bubbles launching from feet"
+    },
+    "32": {
+        "id": "EF_NAPALMBEAT",
+        "desc": "Small clustered explosions"
+    },
+    "33": {
+        "id": "EF_RUWACH",
+        "desc": "Ruwach"
+    },
+    "34": {
+        "id": "EF_TELEPORTATION",
+        "desc": "Old Map Exit Animation (unused)"
+    },
+    "35": {
+        "id": "EF_READYPORTAL",
+        "desc": "Old Warp Portal (unused)"
+    },
+    "36": {
+        "id": "EF_PORTAL",
+        "desc": "Old Warp Portal (unused)"
+    },
+    "37": {
+        "id": "EF_INCAGILITY",
+        "desc": "AGI Up"
+    },
+    "38": {
+        "id": "EF_DECAGILITY",
+        "desc": "AGI Down"
+    },
+    "39": {
+        "id": "EF_AQUA",
+        "desc": "Aqua Benedicta"
+    },
+    "40": {
+        "id": "EF_SIGNUM",
+        "desc": "Signum Crucis"
+    },
+    "41": {
+        "id": "EF_ANGELUS",
+        "desc": "Angelus"
+    },
+    "42": {
+        "id": "EF_BLESSING",
+        "desc": "Blessing"
+    },
+    "43": {
+        "id": "EF_INCAGIDEX",
+        "desc": "Dex + Agi Up"
+    },
+    "44": {
+        "id": "EF_SMOKE",
+        "desc": "Little Fog Smoke."
+    },
+    "45": {
+        "id": "EF_FIREFLY",
+        "desc": "Faint Little Ball Things."
+    },
+    "46": {
+        "id": "EF_SANDWIND",
+        "desc": "Sand Wind"
+    },
+    "47": {
+        "id": "EF_TORCH",
+        "desc": "Torch"
+    },
+    "48": {
+        "id": "EF_SPRAYPOND",
+        "desc": "Small Piece of Glass"
+    },
+    "49": {
+        "id": "EF_FIREHIT",
+        "desc": "Firebolt/Wall Hits"
+    },
+    "50": {
+        "id": "EF_FIRESPLASHHIT",
+        "desc": "Spinning Fire Thing"
+    },
+    "51": {
+        "id": "EF_COLDHIT",
+        "desc": "Ice Elemental Hit"
+    },
+    "52": {
+        "id": "EF_WINDHIT",
+        "desc": "Wind Elemental Hit"
+    },
+    "53": {
+        "id": "EF_POISONHIT",
+        "desc": "Puff of Purpulish Smoke?"
+    },
+    "54": {
+        "id": "EF_BEGINSPELL2",
+        "desc": "Cast Initiation Aura (Water Element)"
+    },
+    "55": {
+        "id": "EF_BEGINSPELL3",
+        "desc": "Cast Initiation Aura (Fire Element)"
+    },
+    "56": {
+        "id": "EF_BEGINSPELL4",
+        "desc": "Cast Initiation Aura (Wind Element)"
+    },
+    "57": {
+        "id": "EF_BEGINSPELL5",
+        "desc": "Cast Initiation Aura (Earth Element)"
+    },
+    "58": {
+        "id": "EF_BEGINSPELL6",
+        "desc": "Cast Initiation Aura (Holy Element)"
+    },
+    "59": {
+        "id": "EF_BEGINSPELL7",
+        "desc": "Cast Initiation Aura (Poison Element)"
+    },
+    "60": {
+        "id": "EF_LOCKON",
+        "desc": "Cast target circle"
+    },
+    "61": {
+        "id": "EF_WARPZONE",
+        "desc": "Old Warp Portal (NPC Warp, unused)"
+    },
+    "62": {
+        "id": "EF_SIGHTRASHER",
+        "desc": "Sight Trasher"
+    },
+    "63": {
+        "id": "EF_BARRIER",
+        "desc": "Moonlight Sphere"
+    },
+    "64": {
+        "id": "EF_ARROWSHOT",
+        "desc": "Something Like Puruple/Yellow Light Bullet"
+    },
+    "65": {
+        "id": "EF_INVENOM",
+        "desc": "Something Like Absorb of Power"
+    },
+    "66": {
+        "id": "EF_CURE",
+        "desc": "Cure"
+    },
+    "67": {
+        "id": "EF_PROVOKE",
+        "desc": "Provoke"
+    },
+    "68": {
+        "id": "EF_MVP",
+        "desc": "MVP Banner"
+    },
+    "69": {
+        "id": "EF_SKIDTRAP",
+        "desc": "Skid Trap"
+    },
+    "70": {
+        "id": "EF_BRANDISHSPEAR",
+        "desc": "Brandish Spear"
+    },
+    "71": {
+        "id": "EF_CONE",
+        "desc": "Spiral White balls"
+    },
+    "72": {
+        "id": "EF_SPHERE",
+        "desc": "Bigger Spiral White balls"
+    },
+    "73": {
+        "id": "EF_BOWLINGBASH",
+        "desc": "Blue/White Small Aura"
+    },
+    "74": {
+        "id": "EF_ICEWALL",
+        "desc": "Ice Wall"
+    },
+    "75": {
+        "id": "EF_GLORIA",
+        "desc": "Gloria"
+    },
+    "76": {
+        "id": "EF_MAGNIFICAT",
+        "desc": "Magnificat"
+    },
+    "77": {
+        "id": "EF_RESURRECTION",
+        "desc": "Resurrection"
+    },
+    "78": {
+        "id": "EF_RECOVERY",
+        "desc": "Status Recovery"
+    },
+    "79": {
+        "id": "EF_EARTHSPIKE",
+        "desc": "Earth Spike"
+    },
+    "80": {
+        "id": "EF_SPEARBMR",
+        "desc": "Spear Boomerang"
+    },
+    "81": {
+        "id": "EF_PIERCE",
+        "desc": "Skill hit"
+    },
+    "82": {
+        "id": "EF_TURNUNDEAD",
+        "desc": "Turn Undead"
+    },
+    "83": {
+        "id": "EF_SANCTUARY",
+        "desc": "Sanctuary"
+    },
+    "84": {
+        "id": "EF_IMPOSITIO",
+        "desc": "Impositio Manus"
+    },
+    "85": {
+        "id": "EF_LEXAETERNA",
+        "desc": "Lex Aeterna"
+    },
+    "86": {
+        "id": "EF_ASPERSIO",
+        "desc": "Aspersio"
+    },
+    "87": {
+        "id": "EF_LEXDIVINA",
+        "desc": "Lex Divina"
+    },
+    "88": {
+        "id": "EF_SUFFRAGIUM",
+        "desc": "Suffragium"
+    },
+    "89": {
+        "id": "EF_STORMGUST",
+        "desc": "Storm Gust"
+    },
+    "90": {
+        "id": "EF_LORD",
+        "desc": "Lord of Vermilion"
+    },
+    "91": {
+        "id": "EF_BENEDICTIO",
+        "desc": "B. S. Sacramenti"
+    },
+    "92": {
+        "id": "EF_METEORSTORM",
+        "desc": "Meteor Storm"
+    },
+    "93": {
+        "id": "EF_YUFITEL",
+        "desc": "Jupitel Thunder (Ball)"
+    },
+    "94": {
+        "id": "EF_YUFITELHIT",
+        "desc": "Jupitel Thunder (Hit)"
+    },
+    "95": {
+        "id": "EF_QUAGMIRE",
+        "desc": "Quagmire"
+    },
+    "96": {
+        "id": "EF_FIREPILLAR",
+        "desc": "Fire Pillar"
+    },
+    "97": {
+        "id": "EF_FIREPILLARBOMB",
+        "desc": "Fire Pillar/Land Mine hit"
+    },
+    "98": {
+        "id": "EF_HASTEUP",
+        "desc": "Adrenaline Rush"
+    },
+    "99": {
+        "id": "EF_FLASHER",
+        "desc": "Flasher Trap"
+    },
+    "100": {
+        "id": "EF_REMOVETRAP",
+        "desc": "Yellow ball fountain"
+    },
+    "101": {
+        "id": "EF_REPAIRWEAPON",
+        "desc": "Weapon Repair"
+    },
+    "102": {
+        "id": "EF_CRASHEARTH",
+        "desc": "Hammerfall"
+    },
+    "103": {
+        "id": "EF_PERFECTION",
+        "desc": "Weapon Perfection"
+    },
+    "104": {
+        "id": "EF_MAXPOWER",
+        "desc": "Maximize Power"
+    },
+    "105": {
+        "id": "EF_BLASTMINE",
+        "desc": "(nothing)"
+    },
+    "106": {
+        "id": "EF_BLASTMINEBOMB",
+        "desc": "Blast Mine Trap"
+    },
+    "107": {
+        "id": "EF_CLAYMORE",
+        "desc": "Claymore Trap"
+    },
+    "108": {
+        "id": "EF_FREEZING",
+        "desc": "Freezing Trap"
+    },
+    "109": {
+        "id": "EF_BUBBLE",
+        "desc": "Bailaban Blue bubble Map Effect"
+    },
+    "110": {
+        "id": "EF_GASPUSH",
+        "desc": "Trap Used by Giearth"
+    },
+    "111": {
+        "id": "EF_SPRINGTRAP",
+        "desc": "Spring Trap"
+    },
+    "112": {
+        "id": "EF_KYRIE",
+        "desc": "Kyrie Eleison"
+    },
+    "113": {
+        "id": "EF_MAGNUS",
+        "desc": "Magnus Exorcismus"
+    },
+    "114": {
+        "id": "EF_BOTTOM",
+        "desc": "Old Magnus Exorcismus Map Unit (unused)"
+    },
+    "115": {
+        "id": "EF_BLITZBEAT",
+        "desc": "Blitz Beat"
+    },
+    "116": {
+        "id": "EF_WATERBALL",
+        "desc": "Fling Watersphere"
+    },
+    "117": {
+        "id": "EF_WATERBALL2",
+        "desc": "Waterball"
+    },
+    "118": {
+        "id": "EF_FIREIVY",
+        "desc": "Fling Firesphere"
+    },
+    "119": {
+        "id": "EF_DETECTING",
+        "desc": "Detect"
+    },
+    "120": {
+        "id": "EF_CLOAKING",
+        "desc": "Cloaking"
+    },
+    "121": {
+        "id": "EF_SONICBLOW",
+        "desc": "Sonic Blow (Part 1/2)"
+    },
+    "122": {
+        "id": "EF_SONICBLOWHIT",
+        "desc": "Multi hit effect"
+    },
+    "123": {
+        "id": "EF_GRIMTOOTH",
+        "desc": "Grimtooth Cast"
+    },
+    "124": {
+        "id": "EF_VENOMDUST",
+        "desc": "Venom Dust"
+    },
+    "125": {
+        "id": "EF_ENCHANTPOISON",
+        "desc": "Enchant Poison"
+    },
+    "126": {
+        "id": "EF_POISONREACT",
+        "desc": "Poison React"
+    },
+    "127": {
+        "id": "EF_POISONREACT2",
+        "desc": "Small Posion React"
+    },
+    "128": {
+        "id": "EF_OVERTHRUST",
+        "desc": "Over Thrust"
+    },
+    "129": {
+        "id": "EF_SPLASHER",
+        "desc": "Venom Splasher Explosion"
+    },
+    "130": {
+        "id": "EF_TWOHANDQUICKEN",
+        "desc": "Two-Hand Quicken"
+    },
+    "131": {
+        "id": "EF_AUTOCOUNTER",
+        "desc": "Auto-Counter Hit"
+    },
+    "132": {
+        "id": "EF_GRIMTOOTHATK",
+        "desc": "Grimtooth Hit"
+    },
+    "133": {
+        "id": "EF_FREEZE",
+        "desc": "Ice Effect (Used by NPCs)"
+    },
+    "134": {
+        "id": "EF_FREEZED",
+        "desc": "Ice Effect (Used by NPCs)"
+    },
+    "135": {
+        "id": "EF_ICECRASH",
+        "desc": "Ice Effect (Used by NPCs)"
+    },
+    "136": {
+        "id": "EF_SLOWPOISON",
+        "desc": "Slow Poison"
+    },
+    "137": {
+        "id": "EF_BOTTOM2",
+        "desc": "Old Sanctuary Map Unit (unused)"
+    },
+    "138": {
+        "id": "EF_FIREPILLARON",
+        "desc": "Fire pillar"
+    },
+    "139": {
+        "id": "EF_SANDMAN",
+        "desc": "Sandman Trap"
+    },
+    "140": {
+        "id": "EF_REVIVE",
+        "desc": "Ressurection Aura"
+    },
+    "141": {
+        "id": "EF_PNEUMA",
+        "desc": "Pneuma"
+    },
+    "142": {
+        "id": "EF_HEAVENSDRIVE",
+        "desc": "Heaven's Drive"
+    },
+    "143": {
+        "id": "EF_SONICBLOW2",
+        "desc": "Sonic Blow (Part 2/2)"
+    },
+    "144": {
+        "id": "EF_BRANDISH2",
+        "desc": "Brandish Spear Pre-Hit Effect"
+    },
+    "145": {
+        "id": "EF_SHOCKWAVE",
+        "desc": "Shockwave Trap"
+    },
+    "146": {
+        "id": "EF_SHOCKWAVEHIT",
+        "desc": "Shockwave Trap Hit"
+    },
+    "147": {
+        "id": "EF_EARTHHIT",
+        "desc": "Pierce Hit"
+    },
+    "148": {
+        "id": "EF_PIERCESELF",
+        "desc": "Pierce Cast Animation"
+    },
+    "149": {
+        "id": "EF_BOWLINGSELF",
+        "desc": "Bowling Bash"
+    },
+    "150": {
+        "id": "EF_SPEARSTABSELF",
+        "desc": "Pierce Cast Animation"
+    },
+    "151": {
+        "id": "EF_SPEARBMRSELF",
+        "desc": "Spear Boomerang Cast"
+    },
+    "152": {
+        "id": "EF_HOLYHIT",
+        "desc": "Turn Undead"
+    },
+    "153": {
+        "id": "EF_CONCENTRATION",
+        "desc": "Increase Concentration"
+    },
+    "154": {
+        "id": "EF_REFINEOK",
+        "desc": "Refine Success"
+    },
+    "155": {
+        "id": "EF_REFINEFAIL",
+        "desc": "Refine Fail"
+    },
+    "156": {
+        "id": "EF_JOBCHANGE",
+        "desc": "jobchange.str not found error"
+    },
+    "157": {
+        "id": "EF_LVUP",
+        "desc": "levelup.str not found error"
+    },
+    "158": {
+        "id": "EF_JOBLVUP",
+        "desc": "Job Level Up"
+    },
+    "159": {
+        "id": "EF_TOPRANK",
+        "desc": "PvP circle"
+    },
+    "160": {
+        "id": "EF_PARTY",
+        "desc": "PvP Party Circle"
+    },
+    "161": {
+        "id": "EF_RAIN",
+        "desc": "(Nothing)"
+    },
+    "162": {
+        "id": "EF_SNOW",
+        "desc": "Snow"
+    },
+    "163": {
+        "id": "EF_SAKURA",
+        "desc": "White Sakura Leaves"
+    },
+    "164": {
+        "id": "EF_STATUS_STATE",
+        "desc": "(Nothing)"
+    },
+    "165": {
+        "id": "EF_BANJJAKII",
+        "desc": "Comodo Fireworks Ball"
+    },
+    "166": {
+        "id": "EF_MAKEBLUR",
+        "desc": "Energy Coat (Visual Effect)"
+    },
+    "167": {
+        "id": "EF_TAMINGSUCCESS",
+        "desc": "(Nothing)"
+    },
+    "168": {
+        "id": "EF_TAMINGFAILED",
+        "desc": "(Nothing)"
+    },
+    "169": {
+        "id": "EF_ENERGYCOAT",
+        "desc": "Energy Coat Animation"
+    },
+    "170": {
+        "id": "EF_CARTREVOLUTION",
+        "desc": "Cart Revolution"
+    },
+    "171": {
+        "id": "EF_VENOMDUST2",
+        "desc": "Venom Dust Map Unit"
+    },
+    "172": {
+        "id": "EF_CHANGEDARK",
+        "desc": "Change Element (Dark)"
+    },
+    "173": {
+        "id": "EF_CHANGEFIRE",
+        "desc": "Change Element (Fire)"
+    },
+    "174": {
+        "id": "EF_CHANGECOLD",
+        "desc": "Change Element (Water)"
+    },
+    "175": {
+        "id": "EF_CHANGEWIND",
+        "desc": "Change Element (Wind)"
+    },
+    "176": {
+        "id": "EF_CHANGEFLAME",
+        "desc": "Change Element (Fire)"
+    },
+    "177": {
+        "id": "EF_CHANGEEARTH",
+        "desc": "Change Element (Earth)"
+    },
+    "178": {
+        "id": "EF_CHAINGEHOLY",
+        "desc": "Change Element (Holy)"
+    },
+    "179": {
+        "id": "EF_CHANGEPOISON",
+        "desc": "Change Element (Poison)"
+    },
+    "180": {
+        "id": "EF_HITDARK",
+        "desc": "Darkness Attack"
+    },
+    "181": {
+        "id": "EF_MENTALBREAK",
+        "desc": "Mental Breaker"
+    },
+    "182": {
+        "id": "EF_MAGICALATTHIT",
+        "desc": "Magical Hit"
+    },
+    "183": {
+        "id": "EF_SUI_EXPLOSION",
+        "desc": "Self Destruction"
+    },
+    "184": {
+        "id": "EF_DARKATTACK",
+        "desc": "(Nothing)"
+    },
+    "185": {
+        "id": "EF_SUICIDE",
+        "desc": "(Nothing)"
+    },
+    "186": {
+        "id": "EF_COMBOATTACK1",
+        "desc": "Combo Attack 1"
+    },
+    "187": {
+        "id": "EF_COMBOATTACK2",
+        "desc": "Combo Attack 2"
+    },
+    "188": {
+        "id": "EF_COMBOATTACK3",
+        "desc": "Combo Attack 3"
+    },
+    "189": {
+        "id": "EF_COMBOATTACK4",
+        "desc": "Combo Attack 4"
+    },
+    "190": {
+        "id": "EF_COMBOATTACK5",
+        "desc": "Combo Attack 5"
+    },
+    "191": {
+        "id": "EF_GUIDEDATTACK",
+        "desc": "Guided Attack"
+    },
+    "192": {
+        "id": "EF_POISONATTACK",
+        "desc": "Poison Attack"
+    },
+    "193": {
+        "id": "EF_SILENCEATTACK",
+        "desc": "Silence Attack"
+    },
+    "194": {
+        "id": "EF_STUNATTACK",
+        "desc": "Stun Attack"
+    },
+    "195": {
+        "id": "EF_PETRIFYATTACK",
+        "desc": "Petrify Attack"
+    },
+    "196": {
+        "id": "EF_CURSEATTACK",
+        "desc": "Curse Attack"
+    },
+    "197": {
+        "id": "EF_SLEEPATTACK",
+        "desc": "Sleep Attack"
+    },
+    "198": {
+        "id": "EF_TELEKHIT",
+        "desc": "(Nothing)"
+    },
+    "199": {
+        "id": "EF_PONG",
+        "desc": "Small Popping Bubble Map Effect"
+    },
+    "200": {
+        "id": "EF_LEVEL99",
+        "desc": "Normal level 99 Aura (Middle)"
+    },
+    "201": {
+        "id": "EF_LEVEL99_2",
+        "desc": "Normal level 99 Aura (Bottom)"
+    },
+    "202": {
+        "id": "EF_LEVEL99_3",
+        "desc": "Lv 99 Aura Bubble"
+    },
+    "203": {
+        "id": "EF_GUMGANG",
+        "desc": "Fury (Visual Effect)"
+    },
+    "204": {
+        "id": "EF_POTION1",
+        "desc": "Red Herb/Potion"
+    },
+    "205": {
+        "id": "EF_POTION2",
+        "desc": "Orange Potion"
+    },
+    "206": {
+        "id": "EF_POTION3",
+        "desc": "Yellow Herb/Potion"
+    },
+    "207": {
+        "id": "EF_POTION4",
+        "desc": "White Herb/Potion"
+    },
+    "208": {
+        "id": "EF_POTION5",
+        "desc": "Blue Herb/Potion"
+    },
+    "209": {
+        "id": "EF_POTION6",
+        "desc": "Green Herb/Potion"
+    },
+    "210": {
+        "id": "EF_POTION7",
+        "desc": "Yellow Circle Healing Effect"
+    },
+    "211": {
+        "id": "EF_POTION8",
+        "desc": "Blue Circle Healing Effect"
+    },
+    "212": {
+        "id": "EF_DARKBREATH",
+        "desc": "Dark Breath"
+    },
+    "213": {
+        "id": "EF_DEFFENDER",
+        "desc": "Defender"
+    },
+    "214": {
+        "id": "EF_KEEPING",
+        "desc": "Keeping"
+    },
+    "215": {
+        "id": "EF_SUMMONSLAVE",
+        "desc": "Summon Slave"
+    },
+    "216": {
+        "id": "EF_BLOODDRAIN",
+        "desc": "Blood Drain"
+    },
+    "217": {
+        "id": "EF_ENERGYDRAIN",
+        "desc": "Energy Drain"
+    },
+    "218": {
+        "id": "EF_POTION_CON",
+        "desc": "Concentration Potion"
+    },
+    "219": {
+        "id": "EF_POTION_",
+        "desc": "Awakening Potion"
+    },
+    "220": {
+        "id": "EF_POTION_BERSERK",
+        "desc": "Berserk Potion"
+    },
+    "221": {
+        "id": "EF_POTIONPILLAR",
+        "desc": "Intense light beam"
+    },
+    "222": {
+        "id": "EF_DEFENDER",
+        "desc": "Defender (Crusader)"
+    },
+    "223": {
+        "id": "EF_GANBANTEIN",
+        "desc": "Holy Cast Aura"
+    },
+    "224": {
+        "id": "EF_WIND",
+        "desc": "Wind (Map effect)"
+    },
+    "225": {
+        "id": "EF_VOLCANO",
+        "desc": "Volcano casting effect"
+    },
+    "226": {
+        "id": "EF_GRANDCROSS",
+        "desc": "Grand Cross Effect"
+    },
+    "227": {
+        "id": "EF_INTIMIDATE",
+        "desc": "Snatch"
+    },
+    "228": {
+        "id": "EF_CHOOKGI",
+        "desc": "(Nothing)"
+    },
+    "229": {
+        "id": "EF_CLOUD",
+        "desc": "(Nothing)"
+    },
+    "230": {
+        "id": "EF_CLOUD2",
+        "desc": "(Nothing)"
+    },
+    "231": {
+        "id": "EF_MAPPILLAR",
+        "desc": "Map Light Pillar Animation 1"
+    },
+    "232": {
+        "id": "EF_LINELINK",
+        "desc": "Sacrifice (Visual Effect)"
+    },
+    "233": {
+        "id": "EF_CLOUD3",
+        "desc": "Fog"
+    },
+    "234": {
+        "id": "EF_SPELLBREAKER",
+        "desc": "Spell Breaker"
+    },
+    "235": {
+        "id": "EF_DISPELL",
+        "desc": "Dispell"
+    },
+    "236": {
+        "id": "EF_DELUGE",
+        "desc": "Deluge Cast Aura"
+    },
+    "237": {
+        "id": "EF_VIOLENTGALE",
+        "desc": "Violent Gale Cast Aura"
+    },
+    "238": {
+        "id": "EF_LANDPROTECTOR",
+        "desc": "Magnetic Earth Cast Aura"
+    },
+    "239": {
+        "id": "EF_BOTTOM_VO",
+        "desc": "Volcano (Visual Effect)"
+    },
+    "240": {
+        "id": "EF_BOTTOM_DE",
+        "desc": "Deluge (Visual Effect)"
+    },
+    "241": {
+        "id": "EF_BOTTOM_VI",
+        "desc": "Violent Gale (Visual Effect)"
+    },
+    "242": {
+        "id": "EF_BOTTOM_LA",
+        "desc": "Magnetic Earth (Visual Effect)"
+    },
+    "243": {
+        "id": "EF_FASTMOVE",
+        "desc": "(Invalid)"
+    },
+    "244": {
+        "id": "EF_MAGICROD",
+        "desc": "Magic Rod"
+    },
+    "245": {
+        "id": "EF_HOLYCROSS",
+        "desc": "Holy Cross"
+    },
+    "246": {
+        "id": "EF_SHIELDCHARGE",
+        "desc": "Shield Charge"
+    },
+    "247": {
+        "id": "EF_MAPPILLAR2",
+        "desc": "Map Light Pillar Animation 2"
+    },
+    "248": {
+        "id": "EF_PROVIDENCE",
+        "desc": "Resistant Souls"
+    },
+    "249": {
+        "id": "EF_SHIELDBOOMERANG",
+        "desc": "Shield Boomerang"
+    },
+    "250": {
+        "id": "EF_SPEARQUICKEN",
+        "desc": "Spear Quicken"
+    },
+    "251": {
+        "id": "EF_DEVOTION",
+        "desc": "Devotion"
+    },
+    "252": {
+        "id": "EF_REFLECTSHIELD",
+        "desc": "Reflect Shield"
+    },
+    "253": {
+        "id": "EF_ABSORBSPIRITS",
+        "desc": "Absorb Spirit Spheres"
+    },
+    "254": {
+        "id": "EF_STEELBODY",
+        "desc": "Mental Strength (Visual Effect)"
+    },
+    "255": {
+        "id": "EF_FLAMELAUNCHER",
+        "desc": "Elemental Endow (Fire)"
+    },
+    "256": {
+        "id": "EF_FROSTWEAPON",
+        "desc": "Elemental Endow (Water)"
+    },
+    "257": {
+        "id": "EF_LIGHTNINGLOADER",
+        "desc": "Elemental Endow (Wind)"
+    },
+    "258": {
+        "id": "EF_SEISMICWEAPON",
+        "desc": "Elemental Endow (Earth)"
+    },
+    "259": {
+        "id": "EF_MAPPILLAR3",
+        "desc": "Map Light Pillar Animation 3"
+    },
+    "260": {
+        "id": "EF_MAPPILLAR4",
+        "desc": "Map Light Pillar Animation 4"
+    },
+    "261": {
+        "id": "EF_GUMGANG2",
+        "desc": "Fury Cast Animation"
+    },
+    "262": {
+        "id": "EF_TEIHIT1",
+        "desc": "Raging Quadruple Blow"
+    },
+    "263": {
+        "id": "EF_GUMGANG3",
+        "desc": "Raging Quadruple Blow 2"
+    },
+    "264": {
+        "id": "EF_TEIHIT2",
+        "desc": "(Nothing)"
+    },
+    "265": {
+        "id": "EF_TANJI",
+        "desc": "Throw Spirit Sphere"
+    },
+    "266": {
+        "id": "EF_TEIHIT1X",
+        "desc": "Raging Quadruple Blow 3"
+    },
+    "267": {
+        "id": "EF_CHIMTO",
+        "desc": "Occult Impaction"
+    },
+    "268": {
+        "id": "EF_STEALCOIN",
+        "desc": "Steal Coin"
+    },
+    "269": {
+        "id": "EF_STRIPWEAPON",
+        "desc": "Divest Weapon"
+    },
+    "270": {
+        "id": "EF_STRIPSHIELD",
+        "desc": "Divest Shield"
+    },
+    "271": {
+        "id": "EF_STRIPARMOR",
+        "desc": "Divest Armor"
+    },
+    "272": {
+        "id": "EF_STRIPHELM",
+        "desc": "Divest Helm"
+    },
+    "273": {
+        "id": "EF_CHAINCOMBO",
+        "desc": "Raging Quadruple Blow 4"
+    },
+    "274": {
+        "id": "EF_RG_COIN",
+        "desc": "Steal Coin Animation"
+    },
+    "275": {
+        "id": "EF_BACKSTAP",
+        "desc": "Back Stab Animation"
+    },
+    "276": {
+        "id": "EF_TEIHIT3",
+        "desc": "Raging Thrust"
+    },
+    "277": {
+        "id": "EF_BOTTOM_DISSONANCE",
+        "desc": "Dissoance Map Unit"
+    },
+    "278": {
+        "id": "EF_BOTTOM_LULLABY",
+        "desc": "Lullaby Map Unit"
+    },
+    "279": {
+        "id": "EF_BOTTOM_RICHMANKIM",
+        "desc": "Mr Kim a Rich Man Map Unit"
+    },
+    "280": {
+        "id": "EF_BOTTOM_ETERNALCHAOS",
+        "desc": "Eternal Chaos Map Unit"
+    },
+    "281": {
+        "id": "EF_BOTTOM_DRUMBATTLEFIELD",
+        "desc": "A Drum on the Battlefield Map Unit"
+    },
+    "282": {
+        "id": "EF_BOTTOM_RINGNIBELUNGEN",
+        "desc": "The Ring Of Nibelungen Map Unit"
+    },
+    "283": {
+        "id": "EF_BOTTOM_ROKISWEIL",
+        "desc": "Loki's Veil Map Unit"
+    },
+    "284": {
+        "id": "EF_BOTTOM_INTOABYSS",
+        "desc": "Into the Abyss Map Unit"
+    },
+    "285": {
+        "id": "EF_BOTTOM_SIEGFRIED",
+        "desc": "Invunerable Siegfriend Map Unit"
+    },
+    "286": {
+        "id": "EF_BOTTOM_WHISTLE",
+        "desc": "A Wistle Map Unit"
+    },
+    "287": {
+        "id": "EF_BOTTOM_ASSASSINCROSS",
+        "desc": "Assassin Cross of Sunset Map Unit"
+    },
+    "288": {
+        "id": "EF_BOTTOM_POEMBRAGI",
+        "desc": "A Poem of Bragi Map Unit"
+    },
+    "289": {
+        "id": "EF_BOTTOM_APPLEIDUN",
+        "desc": "The Apple Of Idun Map Unit"
+    },
+    "290": {
+        "id": "EF_BOTTOM_UGLYDANCE",
+        "desc": "Ugly Dance Map Unit"
+    },
+    "291": {
+        "id": "EF_BOTTOM_HUMMING",
+        "desc": "Humming Map Unit"
+    },
+    "292": {
+        "id": "EF_BOTTOM_DONTFORGETME",
+        "desc": "Please don't Forget Me Map Unit"
+    },
+    "293": {
+        "id": "EF_BOTTOM_FORTUNEKISS",
+        "desc": "Fortune's Kiss Map Unit"
+    },
+    "294": {
+        "id": "EF_BOTTOM_SERVICEFORYOU",
+        "desc": "Service For You Map Unit"
+    },
+    "295": {
+        "id": "EF_TALK_FROSTJOKE",
+        "desc": "Frost Joke"
+    },
+    "296": {
+        "id": "EF_TALK_SCREAM",
+        "desc": "Scream"
+    },
+    "297": {
+        "id": "EF_POKJUK",
+        "desc": "Fire Works (Visual Effect)"
+    },
+    "298": {
+        "id": "EF_THROWITEM",
+        "desc": "Acid Terror Animnation"
+    },
+    "299": {
+        "id": "EF_THROWITEM2",
+        "desc": "(Nothing)"
+    },
+    "300": {
+        "id": "EF_CHEMICALPROTECTION",
+        "desc": "Chemical Protection"
+    },
+    "301": {
+        "id": "EF_POKJUK_SOUND",
+        "desc": "Fire Works (Sound Effect)"
+    },
+    "302": {
+        "id": "EF_DEMONSTRATION",
+        "desc": "Bomb"
+    },
+    "303": {
+        "id": "EF_CHEMICAL2",
+        "desc": "(Unused)"
+    },
+    "304": {
+        "id": "EF_TELEPORTATION2",
+        "desc": "Teleportation Animation"
+    },
+    "305": {
+        "id": "EF_PHARMACY_OK",
+        "desc": "Pharmacy Success"
+    },
+    "306": {
+        "id": "EF_PHARMACY_FAIL",
+        "desc": "Pharmacy Failed"
+    },
+    "307": {
+        "id": "EF_FORESTLIGHT",
+        "desc": "Forest Light 1"
+    },
+    "308": {
+        "id": "EF_THROWITEM3",
+        "desc": "Throw Stone"
+    },
+    "309": {
+        "id": "EF_FIRSTAID",
+        "desc": "First Aid"
+    },
+    "310": {
+        "id": "EF_SPRINKLESAND",
+        "desc": "Sprinkle Sand"
+    },
+    "311": {
+        "id": "EF_LOUD",
+        "desc": "Crazy Uproar"
+    },
+    "312": {
+        "id": "EF_HEAL",
+        "desc": "Heal Effect"
+    },
+    "313": {
+        "id": "EF_HEAL2",
+        "desc": "Heal Effect 2"
+    },
+    "314": {
+        "id": "EF_EXIT2",
+        "desc": "Old Map Exit effect (Unused)"
+    },
+    "315": {
+        "id": "EF_GLASSWALL2",
+        "desc": "Safety Wall"
+    },
+    "316": {
+        "id": "EF_READYPORTAL2",
+        "desc": "Warp Portal Animation 1"
+    },
+    "317": {
+        "id": "EF_PORTAL2",
+        "desc": "Warp Portal Animation 2"
+    },
+    "318": {
+        "id": "EF_BOTTOM_MAG",
+        "desc": "Magnus Exorcisimus Map Unit"
+    },
+    "319": {
+        "id": "EF_BOTTOM_SANC",
+        "desc": "Sanctuary Map Unit"
+    },
+    "320": {
+        "id": "EF_HEAL3",
+        "desc": "Offensive Heal"
+    },
+    "321": {
+        "id": "EF_WARPZONE2",
+        "desc": "Warp NPC"
+    },
+    "322": {
+        "id": "EF_FORESTLIGHT2",
+        "desc": "Forest Light 2"
+    },
+    "323": {
+        "id": "EF_FORESTLIGHT3",
+        "desc": "Forest Light 3"
+    },
+    "324": {
+        "id": "EF_FORESTLIGHT4",
+        "desc": "Forest Light 4"
+    },
+    "325": {
+        "id": "EF_HEAL4",
+        "desc": "Heal Effect 4"
+    },
+    "326": {
+        "id": "EF_FOOT",
+        "desc": "Chase Walk Left Foot"
+    },
+    "327": {
+        "id": "EF_FOOT2",
+        "desc": "Chse Walk Right Foot"
+    },
+    "328": {
+        "id": "EF_BEGINASURA",
+        "desc": "Monk Asura Strike"
+    },
+    "329": {
+        "id": "EF_TRIPLEATTACK",
+        "desc": "Triple Strike"
+    },
+    "330": {
+        "id": "EF_HITLINE",
+        "desc": "Combo Finish"
+    },
+    "331": {
+        "id": "EF_HPTIME",
+        "desc": "Natural HP Regeneration"
+    },
+    "332": {
+        "id": "EF_SPTIME",
+        "desc": "Natural SP Regeneration"
+    },
+    "333": {
+        "id": "EF_MAPLE",
+        "desc": "Autumn Leaves"
+    },
+    "334": {
+        "id": "EF_BLIND",
+        "desc": "Blind"
+    },
+    "335": {
+        "id": "EF_POISON",
+        "desc": "Poison"
+    },
+    "336": {
+        "id": "EF_GUARD",
+        "desc": "Kyrie Eleison/Parrying Shield"
+    },
+    "337": {
+        "id": "EF_JOBLVUP50",
+        "desc": "Class Change"
+    },
+    "338": {
+        "id": "EF_ANGEL2",
+        "desc": "Super Novice/Taekwon Level Up Angel"
+    },
+    "339": {
+        "id": "EF_MAGNUM2",
+        "desc": "Spiral Pierce"
+    },
+    "340": {
+        "id": "EF_CALLZONE",
+        "desc": "(Nothing)"
+    },
+    "341": {
+        "id": "EF_PORTAL3",
+        "desc": "Wedding Warp Portal"
+    },
+    "342": {
+        "id": "EF_COUPLECASTING",
+        "desc": "Wedding Skill"
+    },
+    "343": {
+        "id": "EF_HEARTCASTING",
+        "desc": "Another Merry Skill"
+    },
+    "344": {
+        "id": "EF_ENTRY2",
+        "desc": "Character map entry effect"
+    },
+    "345": {
+        "id": "EF_SAINTWING",
+        "desc": "Wings (Animated)"
+    },
+    "346": {
+        "id": "EF_SPHEREWIND",
+        "desc": "Like Moonlight But Blue"
+    },
+    "347": {
+        "id": "EF_COLORPAPER",
+        "desc": "Wedding Ceremony"
+    },
+    "348": {
+        "id": "EF_LIGHTSPHERE",
+        "desc": "Like 1000 Blade trepassing"
+    },
+    "349": {
+        "id": "EF_WATERFALL",
+        "desc": "Waterfall (Horizonatal)"
+    },
+    "350": {
+        "id": "EF_WATERFALL_90",
+        "desc": "Waterfall (Vertical)"
+    },
+    "351": {
+        "id": "EF_WATERFALL_SMALL",
+        "desc": "Small Waterfall (Horizonatal)"
+    },
+    "352": {
+        "id": "EF_WATERFALL_SMALL_90",
+        "desc": "Small Waterfall (Vertical)"
+    },
+    "353": {
+        "id": "EF_WATERFALL_T2",
+        "desc": "Dark Waterfall (Horizonatal)"
+    },
+    "354": {
+        "id": "EF_WATERFALL_T2_90",
+        "desc": "Dark Waterfall (Vertical)"
+    },
+    "355": {
+        "id": "EF_WATERFALL_SMALL_T2",
+        "desc": "Dark Small Waterfall (Horizonatal)"
+    },
+    "356": {
+        "id": "EF_WATERFALL_SMALL_T2_90",
+        "desc": "Dark Small Waterfall (Vertical)"
+    },
+    "357": {
+        "id": "EF_MINI_TETRIS",
+        "desc": "(Nothing)"
+    },
+    "358": {
+        "id": "EF_GHOST",
+        "desc": "Niflheim Ghost"
+    },
+    "359": {
+        "id": "EF_BAT",
+        "desc": "Niflheim Bat Slow"
+    },
+    "360": {
+        "id": "EF_BAT2",
+        "desc": "Niflheim Bat Fast"
+    },
+    "361": {
+        "id": "EF_SOULBREAKER",
+        "desc": "Soul Destroyer"
+    },
+    "362": {
+        "id": "EF_LEVEL99_4",
+        "desc": "Trancendant Level 99 Aura 1"
+    },
+    "363": {
+        "id": "EF_VALLENTINE",
+        "desc": "Valentine Day Heart With Wings"
+    },
+    "364": {
+        "id": "EF_VALLENTINE2",
+        "desc": "Valentine Day Heart"
+    },
+    "365": {
+        "id": "EF_PRESSURE",
+        "desc": "Gloria Domini"
+    },
+    "366": {
+        "id": "EF_BASH3D",
+        "desc": "Martyr's Reckoning"
+    },
+    "367": {
+        "id": "EF_AURABLADE",
+        "desc": "Aura Blade"
+    },
+    "368": {
+        "id": "EF_REDBODY",
+        "desc": "Berserk"
+    },
+    "369": {
+        "id": "EF_LKCONCENTRATION",
+        "desc": "Concentration"
+    },
+    "370": {
+        "id": "EF_BOTTOM_GOSPEL",
+        "desc": "Gospel Map Unit"
+    },
+    "371": {
+        "id": "EF_ANGEL",
+        "desc": "Level Up"
+    },
+    "372": {
+        "id": "EF_DEVIL",
+        "desc": "Death"
+    },
+    "373": {
+        "id": "EF_DRAGONSMOKE",
+        "desc": "House Smoke"
+    },
+    "374": {
+        "id": "EF_BOTTOM_BASILICA",
+        "desc": "Basilica"
+    },
+    "375": {
+        "id": "EF_ASSUMPTIO",
+        "desc": "Assumptio (Visual Effect)"
+    },
+    "376": {
+        "id": "EF_HITLINE2",
+        "desc": "Palm Strike"
+    },
+    "377": {
+        "id": "EF_BASH3D2",
+        "desc": "Matyr's Reckoning 2"
+    },
+    "378": {
+        "id": "EF_ENERGYDRAIN2",
+        "desc": "Soul Drain (1st Part)"
+    },
+    "379": {
+        "id": "EF_TRANSBLUEBODY",
+        "desc": "Soul Drain (2nd Part)"
+    },
+    "380": {
+        "id": "EF_MAGICCRASHER",
+        "desc": "Magic Crasher"
+    },
+    "381": {
+        "id": "EF_LIGHTSPHERE2",
+        "desc": "Blue Starburst (Unknown use)"
+    },
+    "382": {
+        "id": "EF_LIGHTBLADE",
+        "desc": "(Nothing)"
+    },
+    "383": {
+        "id": "EF_ENERGYDRAIN3",
+        "desc": "Health Conversion"
+    },
+    "384": {
+        "id": "EF_LINELINK2",
+        "desc": "Soul Change (Sound Effect)"
+    },
+    "385": {
+        "id": "EF_LINKLIGHT",
+        "desc": "Soul Change (Visual Effect)"
+    },
+    "386": {
+        "id": "EF_TRUESIGHT",
+        "desc": "True Sight"
+    },
+    "387": {
+        "id": "EF_FALCONASSAULT",
+        "desc": "Falcon Assault"
+    },
+    "388": {
+        "id": "EF_TRIPLEATTACK2",
+        "desc": "Focused Arrow Strike (Sound Effect)"
+    },
+    "389": {
+        "id": "EF_PORTAL4",
+        "desc": "Wind Walk"
+    },
+    "390": {
+        "id": "EF_MELTDOWN",
+        "desc": "Shattering Strike"
+    },
+    "391": {
+        "id": "EF_CARTBOOST",
+        "desc": "Cart Boost"
+    },
+    "392": {
+        "id": "EF_REJECTSWORD",
+        "desc": "Reject Sword"
+    },
+    "393": {
+        "id": "EF_TRIPLEATTACK3",
+        "desc": "Arrow Vulcan"
+    },
+    "394": {
+        "id": "EF_SPHEREWIND2",
+        "desc": "Sheltering Bliss"
+    },
+    "395": {
+        "id": "EF_LINELINK3",
+        "desc": "Marionette Control (Sound Effect)"
+    },
+    "396": {
+        "id": "EF_PINKBODY",
+        "desc": "Marionette Control (Visual Effect)"
+    },
+    "397": {
+        "id": "EF_LEVEL99_5",
+        "desc": "Trancended 99 Aura (Middle)"
+    },
+    "398": {
+        "id": "EF_LEVEL99_6",
+        "desc": "Trancended 99 Aura (Bottom)"
+    },
+    "399": {
+        "id": "EF_BASH3D3",
+        "desc": "Head Crush"
+    },
+    "400": {
+        "id": "EF_BASH3D4",
+        "desc": "Joint Beat"
+    },
+    "401": {
+        "id": "EF_NAPALMVALCAN",
+        "desc": "Napalm Vulcan Sound"
+    },
+    "402": {
+        "id": "EF_PORTAL5",
+        "desc": "Dangerous Soul Collect"
+    },
+    "403": {
+        "id": "EF_MAGICCRASHER2",
+        "desc": "Mind Breaker"
+    },
+    "404": {
+        "id": "EF_BOTTOM_SPIDER",
+        "desc": "Fiber Lock"
+    },
+    "405": {
+        "id": "EF_BOTTOM_FOGWALL",
+        "desc": "Wall Of Fog"
+    },
+    "406": {
+        "id": "EF_SOULBURN",
+        "desc": "Soul Burn"
+    },
+    "407": {
+        "id": "EF_SOULCHANGE",
+        "desc": "Soul Change"
+    },
+    "408": {
+        "id": "EF_BABY",
+        "desc": "Mom, Dad, I love you! (Baby Skill)"
+    },
+    "409": {
+        "id": "EF_SOULBREAKER2",
+        "desc": "Meteor Assault"
+    },
+    "410": {
+        "id": "EF_RAINBOW",
+        "desc": "Rainbow"
+    },
+    "411": {
+        "id": "EF_PEONG",
+        "desc": "Leap"
+    },
+    "412": {
+        "id": "EF_TANJI2",
+        "desc": "Like Throw Spirit Sphere"
+    },
+    "413": {
+        "id": "EF_PRESSEDBODY",
+        "desc": "Axe Kick"
+    },
+    "414": {
+        "id": "EF_SPINEDBODY",
+        "desc": "Round Kick"
+    },
+    "415": {
+        "id": "EF_KICKEDBODY",
+        "desc": "Counter Kick"
+    },
+    "416": {
+        "id": "EF_AIRTEXTURE",
+        "desc": "(Nothing)"
+    },
+    "417": {
+        "id": "EF_HITBODY",
+        "desc": "Flash"
+    },
+    "418": {
+        "id": "EF_DOUBLEGUMGANG",
+        "desc": "Warmth Lightning"
+    },
+    "419": {
+        "id": "EF_REFLECTBODY",
+        "desc": "Kaite (Visual Effect)"
+    },
+    "420": {
+        "id": "EF_BABYBODY",
+        "desc": "Eswoo (Small) (Visual Effect)"
+    },
+    "421": {
+        "id": "EF_BABYBODY2",
+        "desc": "Eswoo (Alt. Small) (Visual Effect)"
+    },
+    "422": {
+        "id": "EF_GIANTBODY",
+        "desc": "Eswoo (Normal) (Visual Effect)"
+    },
+    "423": {
+        "id": "EF_GIANTBODY2",
+        "desc": "Eswoo (Alt. Normal) (Visual Effect)"
+    },
+    "424": {
+        "id": "EF_ASURABODY",
+        "desc": "Spirit Link (Visual Effect)"
+    },
+    "425": {
+        "id": "EF_4WAYBODY",
+        "desc": "Esma Hit (Visual Effect)"
+    },
+    "426": {
+        "id": "EF_QUAKEBODY",
+        "desc": "Sprint Collision (Visual Effect)"
+    },
+    "427": {
+        "id": "EF_ASURABODY_MONSTER",
+        "desc": "(Nothing)"
+    },
+    "428": {
+        "id": "EF_HITLINE3",
+        "desc": "(Nothing)"
+    },
+    "429": {
+        "id": "EF_HITLINE4",
+        "desc": "Taekwon Kick Hit 1"
+    },
+    "430": {
+        "id": "EF_HITLINE5",
+        "desc": "Taekwon Kick Hit 2"
+    },
+    "431": {
+        "id": "EF_HITLINE6",
+        "desc": "Taekwon Kick Hit 3"
+    },
+    "432": {
+        "id": "EF_ELECTRIC",
+        "desc": "Solar, Lunar and Stellar Perception (Visual Effect)"
+    },
+    "433": {
+        "id": "EF_ELECTRIC2",
+        "desc": "Solar, Lunar and Stellar Opposition (Visual Effect)"
+    },
+    "434": {
+        "id": "EF_HITLINE7",
+        "desc": "Taekwon Kick Hit 4"
+    },
+    "435": {
+        "id": "EF_STORMKICK",
+        "desc": "Whirlwind Kick"
+    },
+    "436": {
+        "id": "EF_HALFSPHERE",
+        "desc": "White Barrier (Unused)"
+    },
+    "437": {
+        "id": "EF_ATTACKENERGY",
+        "desc": "White barrier 2 (Unused)"
+    },
+    "438": {
+        "id": "EF_ATTACKENERGY2",
+        "desc": "Kaite Reflect Animation"
+    },
+    "439": {
+        "id": "EF_CHEMICAL3",
+        "desc": "Flying Side Kick"
+    },
+    "440": {
+        "id": "EF_ASSUMPTIO2",
+        "desc": "Assumptio (Animation)"
+    },
+    "441": {
+        "id": "EF_BLUECASTING",
+        "desc": "Comfort Skills Cast Aura"
+    },
+    "442": {
+        "id": "EF_RUN",
+        "desc": "Foot Prints caused by Sprint."
+    },
+    "443": {
+        "id": "EF_STOPRUN",
+        "desc": "(Nothing)"
+    },
+    "444": {
+        "id": "EF_STOPEFFECT",
+        "desc": "Sprint Stop Animation"
+    },
+    "445": {
+        "id": "EF_JUMPBODY",
+        "desc": "High Jump (Jump)"
+    },
+    "446": {
+        "id": "EF_LANDBODY",
+        "desc": "High Jump (Return Down)"
+    },
+    "447": {
+        "id": "EF_FOOT3",
+        "desc": "Running Left Foot"
+    },
+    "448": {
+        "id": "EF_FOOT4",
+        "desc": "Running Right Foot"
+    },
+    "449": {
+        "id": "EF_TAE_READY",
+        "desc": "KA-Spell (1st Part)"
+    },
+    "450": {
+        "id": "EF_GRANDCROSS2",
+        "desc": "Darkcross"
+    },
+    "451": {
+        "id": "EF_SOULSTRIKE2",
+        "desc": "Dark Strike"
+    },
+    "452": {
+        "id": "EF_YUFITEL2",
+        "desc": "Something Like Jupitel Thunder"
+    },
+    "453": {
+        "id": "EF_NPC_STOP",
+        "desc": "Paralized"
+    },
+    "454": {
+        "id": "EF_DARKCASTING",
+        "desc": "Like Blind"
+    },
+    "455": {
+        "id": "EF_GUMGANGNPC",
+        "desc": "Another Warmth Lightning"
+    },
+    "456": {
+        "id": "EF_AGIUP",
+        "desc": "Power Up"
+    },
+    "457": {
+        "id": "EF_JUMPKICK",
+        "desc": "Flying Side Kick (2nd Part)"
+    },
+    "458": {
+        "id": "EF_QUAKEBODY2",
+        "desc": "Running/Sprint (running into a wall)"
+    },
+    "459": {
+        "id": "EF_STORMKICK1",
+        "desc": "Brown tornado that spins sprite (unused)"
+    },
+    "460": {
+        "id": "EF_STORMKICK2",
+        "desc": "Green tornado (unused)"
+    },
+    "461": {
+        "id": "EF_STORMKICK3",
+        "desc": "Blue tornado (unused)"
+    },
+    "462": {
+        "id": "EF_STORMKICK4",
+        "desc": "Kaupe Dodge Effect"
+    },
+    "463": {
+        "id": "EF_STORMKICK5",
+        "desc": "Kaupe Dodge Effect"
+    },
+    "464": {
+        "id": "EF_STORMKICK6",
+        "desc": "White tornado (unused)"
+    },
+    "465": {
+        "id": "EF_STORMKICK7",
+        "desc": "Purple tornado (unused)"
+    },
+    "466": {
+        "id": "EF_SPINEDBODY2",
+        "desc": "Another Round Kick"
+    },
+    "467": {
+        "id": "EF_BEGINASURA1",
+        "desc": "Warm/Mild Wind (Earth)"
+    },
+    "468": {
+        "id": "EF_BEGINASURA2",
+        "desc": "Warm/Mild Wind (Wind)"
+    },
+    "469": {
+        "id": "EF_BEGINASURA3",
+        "desc": "Warm/Mild Wind (Water)"
+    },
+    "470": {
+        "id": "EF_BEGINASURA4",
+        "desc": "Warm/Mild Wind (Fire)"
+    },
+    "471": {
+        "id": "EF_BEGINASURA5",
+        "desc": "Warm/Mild Wind (Undead)"
+    },
+    "472": {
+        "id": "EF_BEGINASURA6",
+        "desc": "Warm/Mild Wind (Shadow)"
+    },
+    "473": {
+        "id": "EF_BEGINASURA7",
+        "desc": "Warm/Mild Wind (Holy)"
+    },
+    "474": {
+        "id": "EF_AURABLADE2",
+        "desc": "(Nothing)"
+    },
+    "475": {
+        "id": "EF_DEVIL1",
+        "desc": "Demon of The Sun Moon And Stars (Level 1)"
+    },
+    "476": {
+        "id": "EF_DEVIL2",
+        "desc": "Demon of The Sun Moon And Stars (Level 2)"
+    },
+    "477": {
+        "id": "EF_DEVIL3",
+        "desc": "Demon of The Sun Moon And Stars (Level 3)"
+    },
+    "478": {
+        "id": "EF_DEVIL4",
+        "desc": "Demon of The Sun Moon And Stars (Level 4)"
+    },
+    "479": {
+        "id": "EF_DEVIL5",
+        "desc": "Demon of The Sun Moon And Stars (Level 5)"
+    },
+    "480": {
+        "id": "EF_DEVIL6",
+        "desc": "Demon of The Sun Moon And Stars (Level 6)"
+    },
+    "481": {
+        "id": "EF_DEVIL7",
+        "desc": "Demon of The Sun Moon And Stars (Level 7)"
+    },
+    "482": {
+        "id": "EF_DEVIL8",
+        "desc": "Demon of The Sun Moon And Stars (Level 8)"
+    },
+    "483": {
+        "id": "EF_DEVIL9",
+        "desc": "Demon of The Sun Moon And Stars (Level 9)"
+    },
+    "484": {
+        "id": "EF_DEVIL10",
+        "desc": "Demon of The Sun Moon And Stars (Level 10)"
+    },
+    "485": {
+        "id": "EF_DOUBLEGUMGANG2",
+        "desc": "Mental Strength Lightning but White"
+    },
+    "486": {
+        "id": "EF_DOUBLEGUMGANG3",
+        "desc": "Mental Strength Lightning"
+    },
+    "487": {
+        "id": "EF_BLACKDEVIL",
+        "desc": "Demon of The Sun Moon And Stars Ground Effect"
+    },
+    "488": {
+        "id": "EF_FLOWERCAST",
+        "desc": "Comfort Skills"
+    },
+    "489": {
+        "id": "EF_FLOWERCAST2",
+        "desc": "(Nothing)"
+    },
+    "490": {
+        "id": "EF_FLOWERCAST3",
+        "desc": "(Nothing)"
+    },
+    "491": {
+        "id": "EF_MOCHI",
+        "desc": "Element Potions"
+    },
+    "492": {
+        "id": "EF_LAMADAN",
+        "desc": "Cooking Foods"
+    },
+    "493": {
+        "id": "EF_EDP",
+        "desc": "Enchant Deadly Poison"
+    },
+    "494": {
+        "id": "EF_SHIELDBOOMERANG2",
+        "desc": "Throwing Tomahawk"
+    },
+    "495": {
+        "id": "EF_RG_COIN2",
+        "desc": "Full Strip Sound"
+    },
+    "496": {
+        "id": "EF_GUARD2",
+        "desc": "Preserve"
+    },
+    "497": {
+        "id": "EF_SLIM",
+        "desc": "Twilight Alchemy 1"
+    },
+    "498": {
+        "id": "EF_SLIM2",
+        "desc": "Twilight Alchemy 2"
+    },
+    "499": {
+        "id": "EF_SLIM3",
+        "desc": "Twilight Alchemy 3"
+    },
+    "500": {
+        "id": "EF_CHEMICALBODY",
+        "desc": "Player Become Blue with Blue Aura"
+    },
+    "501": {
+        "id": "EF_CASTSPIN",
+        "desc": "Chase Walk Animation"
+    },
+    "502": {
+        "id": "EF_PIERCEBODY",
+        "desc": "Player Become Yellow with Yellow Aura"
+    },
+    "503": {
+        "id": "EF_SOULLINK",
+        "desc": "Soul Link Word"
+    },
+    "504": {
+        "id": "EF_CHOOKGI2",
+        "desc": "(Nothing)"
+    },
+    "505": {
+        "id": "EF_MEMORIZE",
+        "desc": "Memorize"
+    },
+    "506": {
+        "id": "EF_SOULLIGHT",
+        "desc": "(Nothing)"
+    },
+    "507": {
+        "id": "EF_MAPAE",
+        "desc": "Authoritative Badge"
+    },
+    "508": {
+        "id": "EF_ITEMPOKJUK",
+        "desc": "Fire Cracker"
+    },
+    "509": {
+        "id": "EF_05VAL",
+        "desc": "Valentine Day Hearth (Wings)"
+    },
+    "510": {
+        "id": "EF_BEGINASURA11",
+        "desc": "Champion Asura Strike"
+    },
+    "511": {
+        "id": "EF_NIGHT",
+        "desc": "(Nothing)"
+    },
+    "512": {
+        "id": "EF_CHEMICAL2DASH",
+        "desc": "Chain Crush Combo"
+    },
+    "513": {
+        "id": "EF_GROUNDSAMPLE",
+        "desc": "Area Cast"
+    },
+    "514": {
+        "id": "EF_GI_EXPLOSION",
+        "desc": "Really Big Circle"
+    },
+    "515": {
+        "id": "EF_CLOUD4",
+        "desc": "Einbroch Fog"
+    },
+    "516": {
+        "id": "EF_CLOUD5",
+        "desc": "Airship Cloud"
+    },
+    "517": {
+        "id": "EF_BOTTOM_HERMODE",
+        "desc": "(Nothing)"
+    },
+    "518": {
+        "id": "EF_CARTTER",
+        "desc": "Cart Termination"
+    },
+    "519": {
+        "id": "EF_ITEMFAST",
+        "desc": "Speed Down Potion"
+    },
+    "520": {
+        "id": "EF_SHIELDBOOMERANG3",
+        "desc": "Shield Bumerang"
+    },
+    "521": {
+        "id": "EF_DOUBLECASTBODY",
+        "desc": "Player Become Red with Red Aura"
+    },
+    "522": {
+        "id": "EF_GRAVITATION",
+        "desc": "Gravitation Field"
+    },
+    "523": {
+        "id": "EF_TAROTCARD1",
+        "desc": "Tarot Card of Fate (The Fool)"
+    },
+    "524": {
+        "id": "EF_TAROTCARD2",
+        "desc": "Tarot Card of Fate (The Magician)"
+    },
+    "525": {
+        "id": "EF_TAROTCARD3",
+        "desc": "Tarot Card of Fate (The High Priestess)"
+    },
+    "526": {
+        "id": "EF_TAROTCARD4",
+        "desc": "Tarot Card of Fate (The Chariot)"
+    },
+    "527": {
+        "id": "EF_TAROTCARD5",
+        "desc": "Tarot Card of Fate (Strength)"
+    },
+    "528": {
+        "id": "EF_TAROTCARD6",
+        "desc": "Tarot Card of Fate (The Lovers)"
+    },
+    "529": {
+        "id": "EF_TAROTCARD7",
+        "desc": "Tarot Card of Fate (The Wheel of Fortune)"
+    },
+    "530": {
+        "id": "EF_TAROTCARD8",
+        "desc": "Tarot Card of Fate (The Hanged Man)"
+    },
+    "531": {
+        "id": "EF_TAROTCARD9",
+        "desc": "Tarot Card of Fate (Death)"
+    },
+    "532": {
+        "id": "EF_TAROTCARD10",
+        "desc": "Tarot Card of Fate (Temperance)"
+    },
+    "533": {
+        "id": "EF_TAROTCARD11",
+        "desc": "Tarot Card of Fate (The Devil)"
+    },
+    "534": {
+        "id": "EF_TAROTCARD12",
+        "desc": "Tarot Card of Fate (The Tower)"
+    },
+    "535": {
+        "id": "EF_TAROTCARD13",
+        "desc": "Tarot Card of Fate (The Star)"
+    },
+    "536": {
+        "id": "EF_TAROTCARD14",
+        "desc": "Tarot Card of Fate (The Sun)"
+    },
+    "537": {
+        "id": "EF_ACIDDEMON",
+        "desc": "Acid Demonstration"
+    },
+    "538": {
+        "id": "EF_GREENBODY",
+        "desc": "Player Become Green with Green Aura"
+    },
+    "539": {
+        "id": "EF_THROWITEM4",
+        "desc": "Throw Random Bottle"
+    },
+    "540": {
+        "id": "EF_BABYBODY_BACK",
+        "desc": "Instant Small->Normal"
+    },
+    "541": {
+        "id": "EF_THROWITEM5",
+        "desc": "(Nothing)"
+    },
+    "542": {
+        "id": "EF_BLUEBODY",
+        "desc": "KA-Spell (1st Part)"
+    },
+    "543": {
+        "id": "EF_HATED",
+        "desc": "Kahii"
+    },
+    "544": {
+        "id": "EF_REDLIGHTBODY",
+        "desc": "Warmth Red Sprite"
+    },
+    "545": {
+        "id": "EF_RO2YEAR",
+        "desc": "Sound And... PUFF Client Crash :P"
+    },
+    "546": {
+        "id": "EF_SMA_READY",
+        "desc": "Kaupe"
+    },
+    "547": {
+        "id": "EF_STIN",
+        "desc": "Estin"
+    },
+    "548": {
+        "id": "EF_RED_HIT",
+        "desc": "Instant Red Sprite"
+    },
+    "549": {
+        "id": "EF_BLUE_HIT",
+        "desc": "Instant Blue Sprite"
+    },
+    "550": {
+        "id": "EF_QUAKEBODY3",
+        "desc": "Another Effect like Running Hit"
+    },
+    "551": {
+        "id": "EF_SMA",
+        "desc": "Effect Like Estun but with Circle"
+    },
+    "552": {
+        "id": "EF_SMA2",
+        "desc": "(Nothing)"
+    },
+    "553": {
+        "id": "EF_STIN2",
+        "desc": "Esma"
+    },
+    "554": {
+        "id": "EF_HITTEXTURE",
+        "desc": "Large White Cloud"
+    },
+    "555": {
+        "id": "EF_STIN3",
+        "desc": "Estun"
+    },
+    "556": {
+        "id": "EF_SMA3",
+        "desc": "(Nothing)"
+    },
+    "557": {
+        "id": "EF_BLUEFALL",
+        "desc": "Juperos Energy Waterfall (Horizontal)"
+    },
+    "558": {
+        "id": "EF_BLUEFALL_90",
+        "desc": "Juperos Energy Waterfall (Vertical)"
+    },
+    "559": {
+        "id": "EF_FASTBLUEFALL",
+        "desc": "Juperos Energy Waterfall Fast (Horizontal)"
+    },
+    "560": {
+        "id": "EF_FASTBLUEFALL_90",
+        "desc": "Juperos Energy Waterfall Fast (Vertical)"
+    },
+    "561": {
+        "id": "EF_BIG_PORTAL",
+        "desc": "Juperos Warp"
+    },
+    "562": {
+        "id": "EF_BIG_PORTAL2",
+        "desc": "Juperos Warp"
+    },
+    "563": {
+        "id": "EF_SCREEN_QUAKE",
+        "desc": "Earthquake Effect (Juperos Elevator)"
+    },
+    "564": {
+        "id": "EF_HOMUNCASTING",
+        "desc": "Wedding Cast"
+    },
+    "565": {
+        "id": "EF_HFLIMOON1",
+        "desc": "Filir Moonlight Lvl 1"
+    },
+    "566": {
+        "id": "EF_HFLIMOON2",
+        "desc": "Filir Moonlight Lvl 2"
+    },
+    "567": {
+        "id": "EF_HFLIMOON3",
+        "desc": "Filir Moonlight Lvl 3"
+    },
+    "568": {
+        "id": "EF_HO_UP",
+        "desc": "Another Job Level Up"
+    },
+    "569": {
+        "id": "EF_HAMIDEFENCE",
+        "desc": "Amistr Bulwark"
+    },
+    "570": {
+        "id": "EF_HAMICASTLE",
+        "desc": "Amistr Castling"
+    },
+    "571": {
+        "id": "EF_HAMIBLOOD",
+        "desc": "Amistr Bloodlust"
+    },
+    "572": {
+        "id": "EF_HATED2",
+        "desc": "Warmth Soul"
+    },
+    "573": {
+        "id": "EF_TWILIGHT1",
+        "desc": "Twilight Alchemy 1"
+    },
+    "574": {
+        "id": "EF_TWILIGHT2",
+        "desc": "Twilight Alchemy 2"
+    },
+    "575": {
+        "id": "EF_TWILIGHT3",
+        "desc": "Twilight Alchemy 3"
+    },
+    "576": {
+        "id": "EF_ITEM_THUNDER",
+        "desc": "Box Effect (Thunder)"
+    },
+    "577": {
+        "id": "EF_ITEM_CLOUD",
+        "desc": "Box Effect (Cloud)"
+    },
+    "578": {
+        "id": "EF_ITEM_CURSE",
+        "desc": "Box Effect (Curse)"
+    },
+    "579": {
+        "id": "EF_ITEM_ZZZ",
+        "desc": "Box Effect (Sleep)"
+    },
+    "580": {
+        "id": "EF_ITEM_RAIN",
+        "desc": "Box Effect (Rain)"
+    },
+    "581": {
+        "id": "EF_ITEM_LIGHT",
+        "desc": "Box Effect (Sunlight)"
+    },
+    "582": {
+        "id": "EF_ANGEL3",
+        "desc": "Another Super Novice/Taekwon Angel"
+    },
+    "583": {
+        "id": "EF_M01",
+        "desc": "Warmth Hit"
+    },
+    "584": {
+        "id": "EF_M02",
+        "desc": "Full Buster"
+    },
+    "585": {
+        "id": "EF_M03",
+        "desc": "5 Medium Size Explosion"
+    },
+    "586": {
+        "id": "EF_M04",
+        "desc": "Somatology Lab Mobs Aura"
+    },
+    "587": {
+        "id": "EF_M05",
+        "desc": "Big Purple Flame"
+    },
+    "588": {
+        "id": "EF_M06",
+        "desc": "Little Red Flame"
+    },
+    "589": {
+        "id": "EF_M07",
+        "desc": "Eswoo"
+    },
+    "590": {
+        "id": "EF_KAIZEL",
+        "desc": "Running Stop"
+    },
+    "591": {
+        "id": "EF_KAAHI",
+        "desc": "(Nothing)"
+    },
+    "592": {
+        "id": "EF_CLOUD6",
+        "desc": "Thanatos Tower Bloody Clouds"
+    },
+    "593": {
+        "id": "EF_FOOD01",
+        "desc": "Food Effect (STR)"
+    },
+    "594": {
+        "id": "EF_FOOD02",
+        "desc": "Food Effect (INT)"
+    },
+    "595": {
+        "id": "EF_FOOD03",
+        "desc": "Food Effect (VIT)"
+    },
+    "596": {
+        "id": "EF_FOOD04",
+        "desc": "Food Effect (AGI)"
+    },
+    "597": {
+        "id": "EF_FOOD05",
+        "desc": "Food Effect (DEX)"
+    },
+    "598": {
+        "id": "EF_FOOD06",
+        "desc": "Food Effect (LUK)"
+    },
+    "599": {
+        "id": "EF_SHRINK",
+        "desc": "Cast Time Sound and Flashing Animation on Player"
+    },
+    "600": {
+        "id": "EF_THROWITEM6",
+        "desc": "Throw Venom Knife"
+    },
+    "601": {
+        "id": "EF_SIGHT2",
+        "desc": "Sight Blaster"
+    },
+    "602": {
+        "id": "EF_QUAKEBODY4",
+        "desc": "Close Confine (Grab Effect)"
+    },
+    "603": {
+        "id": "EF_FIREHIT2",
+        "desc": "Spinning fire ball (like 50, but smaller)"
+    },
+    "604": {
+        "id": "EF_NPC_STOP2",
+        "desc": "Close Confine (Ground Effect)"
+    },
+    "605": {
+        "id": "EF_NPC_STOP2_DEL",
+        "desc": "(Nothing)"
+    },
+    "606": {
+        "id": "EF_FVOICE",
+        "desc": "Pang Voice (Visual Effect)"
+    },
+    "607": {
+        "id": "EF_WINK",
+        "desc": "Wink of Charm (Visual Effect)"
+    },
+    "608": {
+        "id": "EF_COOKING_OK",
+        "desc": "Cooking Success"
+    },
+    "609": {
+        "id": "EF_COOKING_FAIL",
+        "desc": "Cooking Failed"
+    },
+    "610": {
+        "id": "EF_TEMP_OK",
+        "desc": "Success"
+    },
+    "611": {
+        "id": "EF_TEMP_FAIL",
+        "desc": "Failed"
+    },
+    "612": {
+        "id": "EF_HAPGYEOK",
+        "desc": "Korean Words and /no1 Emoticon"
+    },
+    "613": {
+        "id": "EF_THROWITEM7",
+        "desc": "Throw Shuriken"
+    },
+    "614": {
+        "id": "EF_THROWITEM8",
+        "desc": "Throw Kunai"
+    },
+    "615": {
+        "id": "EF_THROWITEM9",
+        "desc": "Throw Fumma Shuriken"
+    },
+    "616": {
+        "id": "EF_THROWITEM10",
+        "desc": "Throw Money"
+    },
+    "617": {
+        "id": "EF_BUNSINJYUTSU",
+        "desc": "Illusionary Shadow"
+    },
+    "618": {
+        "id": "EF_KOUENKA",
+        "desc": "Crimson Fire Bolossom"
+    },
+    "619": {
+        "id": "EF_HYOUSENSOU",
+        "desc": "Lightning Spear Of Ice"
+    },
+    "620": {
+        "id": "EF_BOTTOM_SUITON",
+        "desc": "Water Escape Technique"
+    },
+    "621": {
+        "id": "EF_STIN4",
+        "desc": "Wind Blade"
+    },
+    "622": {
+        "id": "EF_THUNDERSTORM2",
+        "desc": "Lightning Crash"
+    },
+    "623": {
+        "id": "EF_CHEMICAL4",
+        "desc": "Piercing Shot"
+    },
+    "624": {
+        "id": "EF_STIN5",
+        "desc": "Kamaitachi"
+    },
+    "625": {
+        "id": "EF_MADNESS_BLUE",
+        "desc": "Madness Canceller"
+    },
+    "626": {
+        "id": "EF_MADNESS_RED",
+        "desc": "Adjustment"
+    },
+    "627": {
+        "id": "EF_RG_COIN3",
+        "desc": "Disarm (Sound Effect)"
+    },
+    "628": {
+        "id": "EF_BASH3D5",
+        "desc": "Dust"
+    },
+    "629": {
+        "id": "EF_CHOOKGI3",
+        "desc": "(Nothing)"
+    },
+    "630": {
+        "id": "EF_KIRIKAGE",
+        "desc": "Shadow Slash"
+    },
+    "631": {
+        "id": "EF_TATAMI",
+        "desc": "Reverse Tatami Map Unit"
+    },
+    "632": {
+        "id": "EF_KASUMIKIRI",
+        "desc": "Mist Slash"
+    },
+    "633": {
+        "id": "EF_ISSEN",
+        "desc": "Final Strike"
+    },
+    "634": {
+        "id": "EF_KAEN",
+        "desc": "Crimson Fire Formation"
+    },
+    "635": {
+        "id": "EF_BAKU",
+        "desc": "Dragon Fire Formation"
+    },
+    "636": {
+        "id": "EF_HYOUSYOURAKU",
+        "desc": "Falling Ice Pillar"
+    },
+    "637": {
+        "id": "EF_DESPERADO",
+        "desc": "Desperado"
+    },
+    "638": {
+        "id": "EF_LIGHTNING_S",
+        "desc": "Ground Drift Grenade"
+    },
+    "639": {
+        "id": "EF_BLIND_S",
+        "desc": "Ground Drift Grenade"
+    },
+    "640": {
+        "id": "EF_POISON_S",
+        "desc": "Ground Drift Grenade"
+    },
+    "641": {
+        "id": "EF_FREEZING_S",
+        "desc": "Ground Drift Grenade"
+    },
+    "642": {
+        "id": "EF_FLARE_S",
+        "desc": "Ground Drift Grenade"
+    },
+    "643": {
+        "id": "EF_RAPIDSHOWER",
+        "desc": "Rapid Shower"
+    },
+    "644": {
+        "id": "EF_MAGICALBULLET",
+        "desc": "Magic Bullet"
+    },
+    "645": {
+        "id": "EF_SPREADATTACK",
+        "desc": "Spread Attack"
+    },
+    "646": {
+        "id": "EF_TRACKCASTING",
+        "desc": "Tracking (Shown While Casting)"
+    },
+    "647": {
+        "id": "EF_TRACKING",
+        "desc": "Tracking"
+    },
+    "648": {
+        "id": "EF_TRIPLEACTION",
+        "desc": "Triple Action"
+    },
+    "649": {
+        "id": "EF_BULLSEYE",
+        "desc": "Bull's Eye"
+    },
+    "650": {
+        "id": "EF_MAP_MAGICZONE",
+        "desc": "Ice Cave Level 4 Circle"
+    },
+    "651": {
+        "id": "EF_MAP_MAGICZONE2",
+        "desc": "Ice Cave Level 4 Big Circle"
+    },
+    "652": {
+        "id": "EF_DAMAGE1",
+        "desc": "Like Regeneration Number but Red with a Sound"
+    },
+    "653": {
+        "id": "EF_DAMAGE1_2",
+        "desc": "Like Regeneration Number but Red"
+    },
+    "654": {
+        "id": "EF_DAMAGE1_3",
+        "desc": "Like Regeneration Number but Purple"
+    },
+    "655": {
+        "id": "EF_UNDEADBODY",
+        "desc": "Mobs Skill (Change Undead Element)"
+    },
+    "656": {
+        "id": "EF_UNDEADBODY_DEL",
+        "desc": "Last animation before Change Undead Element finish"
+    },
+    "657": {
+        "id": "EF_GREEN_NUMBER",
+        "desc": "(Nothing)"
+    },
+    "658": {
+        "id": "EF_BLUE_NUMBER",
+        "desc": "(Nothing)"
+    },
+    "659": {
+        "id": "EF_RED_NUMBER",
+        "desc": "(Nothing)"
+    },
+    "660": {
+        "id": "EF_PURPLE_NUMBER",
+        "desc": "(Nothing)"
+    },
+    "661": {
+        "id": "EF_BLACK_NUMBER",
+        "desc": "(Nothing)"
+    },
+    "662": {
+        "id": "EF_WHITE_NUMBER",
+        "desc": "(Nothing)"
+    },
+    "663": {
+        "id": "EF_YELLOW_NUMBER",
+        "desc": "(Nothing)"
+    },
+    "664": {
+        "id": "EF_PINK_NUMBER",
+        "desc": "(Nothing)"
+    },
+    "665": {
+        "id": "EF_BUBBLE_DROP",
+        "desc": "Little Blue Ball Falling From the Sky"
+    },
+    "666": {
+        "id": "EF_NPC_EARTHQUAKE",
+        "desc": "Earthquake"
+    },
+    "667": {
+        "id": "EF_DA_SPACE",
+        "desc": "(Nothing)"
+    },
+    "668": {
+        "id": "EF_DRAGONFEAR",
+        "desc": "Dragonfear"
+    },
+    "669": {
+        "id": "EF_BLEEDING",
+        "desc": "Wide Bleeding"
+    },
+    "670": {
+        "id": "EF_WIDECONFUSE",
+        "desc": "Dragon fear (Visual Effect)"
+    },
+    "671": {
+        "id": "EF_BOTTOM_RUNNER",
+        "desc": "The Japan Earth Symbol (like 'Seven Wind Lv1', but on the ground)"
+    },
+    "672": {
+        "id": "EF_BOTTOM_TRANSFER",
+        "desc": "The Japan Wind Symbol (like 'Seven Wind Lv2', but on the ground)"
+    },
+    "673": {
+        "id": "EF_CRYSTAL_BLUE",
+        "desc": "Map turns Blue (like Soul Link)"
+    },
+    "674": {
+        "id": "EF_BOTTOM_EVILLAND",
+        "desc": "Evil Land Cell"
+    },
+    "675": {
+        "id": "EF_GUARD3",
+        "desc": "Like Parrying/Kyrie Eleison barrier but Yellow with small Cross in every barrier piece"
+    },
+    "676": {
+        "id": "EF_NPC_SLOWCAST",
+        "desc": "Slow Casting"
+    },
+    "677": {
+        "id": "EF_CRITICALWOUND",
+        "desc": "Critical Wounds/Bleeding Attack"
+    },
+    "678": {
+        "id": "EF_GREEN99_3",
+        "desc": "White 99 Aura Bubbles"
+    },
+    "679": {
+        "id": "EF_GREEN99_5",
+        "desc": "Green Aura (Middle)"
+    },
+    "680": {
+        "id": "EF_GREEN99_6",
+        "desc": "Green Aura (Bottom)"
+    },
+    "681": {
+        "id": "EF_MAPSPHERE",
+        "desc": "Dimensional Gorge Map Effect"
+    },
+    "682": {
+        "id": "EF_POK_LOVE",
+        "desc": "I Love You Banner"
+    },
+    "683": {
+        "id": "EF_POK_WHITE",
+        "desc": "Happy White Day Banner"
+    },
+    "684": {
+        "id": "EF_POK_VALEN",
+        "desc": "Happy Valentine Day Banner"
+    },
+    "685": {
+        "id": "EF_POK_BIRTH",
+        "desc": "Happy Birthday Banner"
+    },
+    "686": {
+        "id": "EF_POK_CHRISTMAS",
+        "desc": "Merry Christmas Banner"
+    },
+    "687": {
+        "id": "EF_MAP_MAGICZONE3",
+        "desc": "Cast Circle-Like effect 1"
+    },
+    "688": {
+        "id": "EF_MAP_MAGICZONE4",
+        "desc": "Cast Circle-Like effect 2"
+    },
+    "689": {
+        "id": "EF_DUST",
+        "desc": "Endless Tower Map Effect"
+    },
+    "690": {
+        "id": "EF_TORCH_RED",
+        "desc": "Burning Flame (Red)"
+    },
+    "691": {
+        "id": "EF_TORCH_GREEN",
+        "desc": "Burning Flame (Green)"
+    },
+    "692": {
+        "id": "EF_MAP_GHOST",
+        "desc": "Unknown Aura Bubbles (Small ghosts)"
+    },
+    "693": {
+        "id": "EF_GLOW1",
+        "desc": "Translucent yellow circle"
+    },
+    "694": {
+        "id": "EF_GLOW2",
+        "desc": "Translucent green circle"
+    },
+    "695": {
+        "id": "EF_GLOW4",
+        "desc": "Rotating green light"
+    },
+    "696": {
+        "id": "EF_TORCH_PURPLE",
+        "desc": "The same of 690 and 691 but Blue/Purple"
+    },
+    "697": {
+        "id": "EF_CLOUD7",
+        "desc": "(Nothing)"
+    },
+    "698": {
+        "id": "EF_CLOUD8",
+        "desc": "(Nothing)"
+    },
+    "699": {
+        "id": "EF_FLOWERLEAF",
+        "desc": "Fall of powder from the sky and raise of some leaf"
+    },
+    "700": {
+        "id": "EF_MAPSPHERE2",
+        "desc": "Big Colored Green Sphere."
+    },
+    "701": {
+        "id": "EF_GLOW11",
+        "desc": "Huge Blue Sphere"
+    },
+    "702": {
+        "id": "EF_GLOW12",
+        "desc": "Little Colored Violet Sphere"
+    },
+    "703": {
+        "id": "EF_CIRCLELIGHT",
+        "desc": "Light Infiltration with fall of pownder"
+    },
+    "704": {
+        "id": "EF_ITEM315",
+        "desc": "Client Error (mobile_ef02.str)"
+    },
+    "705": {
+        "id": "EF_ITEM316",
+        "desc": "Client Error (mobile_ef01.str)"
+    },
+    "706": {
+        "id": "EF_ITEM317",
+        "desc": "Client Error (mobile_ef03.str)"
+    },
+    "707": {
+        "id": "EF_ITEM318",
+        "desc": "Client Crash :P"
+    },
+    "708": {
+        "id": "EF_STORM_MIN",
+        "desc": "Storm Gust (same as 89)"
+    },
+    "709": {
+        "id": "EF_POK_JAP",
+        "desc": "A Firework that split in 4 mini fireworks"
+    },
+    "710": {
+        "id": "EF_MAP_GREENLIGHT",
+        "desc": "A Sphere like Effect 701 but Green, and a bit more larger"
+    },
+    "711": {
+        "id": "EF_MAP_MAGICWALL",
+        "desc": "A big violet wall"
+    },
+    "712": {
+        "id": "EF_MAP_GREENLIGHT2",
+        "desc": "A Little Flame Sphere"
+    },
+    "713": {
+        "id": "EF_YELLOWFLY1",
+        "desc": "A lot of Very Small and Yellow Sphere"
+    },
+    "714": {
+        "id": "EF_YELLOWFLY2",
+        "desc": "(Nothing)"
+    },
+    "715": {
+        "id": "EF_BOTTOM_BLUE",
+        "desc": "Little blue Basilica"
+    },
+    "716": {
+        "id": "EF_BOTTOM_BLUE2",
+        "desc": "Same as 715"
+    },
+    "717": {
+        "id": "EF_WEWISH",
+        "desc": "Christmas Carol (copy of Angelus)"
+    },
+    "718": {
+        "id": "EF_FIREPILLARON2",
+        "desc": "Judex (Visual Effect)"
+    },
+    "719": {
+        "id": "EF_FORESTLIGHT5",
+        "desc": "Renovatio (light beam)"
+    },
+    "720": {
+        "id": "EF_SOULBREAKER3",
+        "desc": "Yellow version of Soul Breaker"
+    },
+    "721": {
+        "id": "EF_ADO_STR",
+        "desc": "Adoramus (lightning bolt)"
+    },
+    "722": {
+        "id": "EF_IGN_STR",
+        "desc": "Ignition Break (big explosion)"
+    },
+    "723": {
+        "id": "EF_CHIMTO2",
+        "desc": "Hundred Spear (sound effect)"
+    },
+    "724": {
+        "id": "EF_WINDCUTTER",
+        "desc": "Green version of Detecting"
+    },
+    "725": {
+        "id": "EF_DETECT2",
+        "desc": "Oratorio (like Detecting)"
+    },
+    "726": {
+        "id": "EF_FROSTMYSTY",
+        "desc": "Frost Misty (blue vapor and bubbles)"
+    },
+    "727": {
+        "id": "EF_CRIMSON_STR",
+        "desc": "Crimson Rock"
+    },
+    "728": {
+        "id": "EF_HELL_STR",
+        "desc": "Small fire (part of Hell Inferno)"
+    },
+    "729": {
+        "id": "EF_SPR_MASH",
+        "desc": "Marsh of Abyss (like Close Confine)"
+    },
+    "730": {
+        "id": "EF_SPR_SOULE",
+        "desc": "Small, cartoony explosion (part of Soul Expansion)"
+    },
+    "731": {
+        "id": "EF_DHOWL_STR",
+        "desc": "Dragon Howling (blinking, expanding circle)"
+    },
+    "732": {
+        "id": "EF_EARTHWALL",
+        "desc": "Spike from the ground"
+    },
+    "733": {
+        "id": "EF_SOULBREAKER4",
+        "desc": "Fluffy Ball flying by"
+    },
+    "734": {
+        "id": "EF_CHAINL_STR",
+        "desc": "Chain Lightning"
+    },
+    "735": {
+        "id": "EF_CHOOKGI_FIRE",
+        "desc": "(Nothing)"
+    },
+    "736": {
+        "id": "EF_CHOOKGI_WIND",
+        "desc": "(Nothing)"
+    },
+    "737": {
+        "id": "EF_CHOOKGI_WATER",
+        "desc": "(Nothing)"
+    },
+    "738": {
+        "id": "EF_CHOOKGI_GROUND",
+        "desc": "(Nothing)"
+    },
+    "739": {
+        "id": "EF_MAGENTA_TRAP",
+        "desc": "Old Magenta Trap"
+    },
+    "740": {
+        "id": "EF_COBALT_TRAP",
+        "desc": "Old Cobald Trap"
+    },
+    "741": {
+        "id": "EF_MAIZE_TRAP",
+        "desc": "Old Maize Trap"
+    },
+    "742": {
+        "id": "EF_VERDURE_TRAP",
+        "desc": "Old Verdure Trap"
+    },
+    "743": {
+        "id": "EF_NORMAL_TRAP",
+        "desc": "White Ranger Trap"
+    },
+    "744": {
+        "id": "EF_CLOAKING2",
+        "desc": "Camouflage"
+    },
+    "745": {
+        "id": "EF_AIMED_STR",
+        "desc": "Aimed Bolt (crosshairs)"
+    },
+    "746": {
+        "id": "EF_ARROWSTORM_STR",
+        "desc": "Arrow Storm"
+    },
+    "747": {
+        "id": "EF_LAULAMUS_STR",
+        "desc": "Falling white feathers"
+    },
+    "748": {
+        "id": "EF_LAUAGNUS_STR",
+        "desc": "Falling blue feathers"
+    },
+    "749": {
+        "id": "EF_MILSHIELD_STR",
+        "desc": "Millennium Shield"
+    },
+    "750": {
+        "id": "EF_CONCENTRATION2",
+        "desc": "Detonator (blue sparkles)"
+    },
+    "751": {
+        "id": "EF_FIREBALL2",
+        "desc": "Releasing summoned warlock spheres"
+    },
+    "752": {
+        "id": "EF_BUNSINJYUTSU2",
+        "desc": "Like Energy Coat, but not as dark"
+    },
+    "753": {
+        "id": "EF_CLEARTIME",
+        "desc": "Clearance"
+    },
+    "754": {
+        "id": "EF_GLASSWALL3",
+        "desc": "Green warp portal (root of Epiclesis)"
+    },
+    "755": {
+        "id": "EF_ORATIO",
+        "desc": "Oratio (spinning blue symbol)"
+    },
+    "756": {
+        "id": "EF_POTION_BERSERK2",
+        "desc": "Enchant Blade (like Berserk Potion)"
+    },
+    "757": {
+        "id": "EF_CIRCLEPOWER",
+        "desc": "Third Class Aura (Middle)"
+    },
+    "758": {
+        "id": "EF_ROLLING1",
+        "desc": "Rolling Cutter - Spin Count 1"
+    },
+    "759": {
+        "id": "EF_ROLLING2",
+        "desc": "Rolling Cutter - Spin Count 2"
+    },
+    "760": {
+        "id": "EF_ROLLING3",
+        "desc": "Rolling Cutter - Spin Count 3"
+    },
+    "761": {
+        "id": "EF_ROLLING4",
+        "desc": "Rolling Cutter - Spin Count 4"
+    },
+    "762": {
+        "id": "EF_ROLLING5",
+        "desc": "Rolling Cutter - Spin Count 5"
+    },
+    "763": {
+        "id": "EF_ROLLING6",
+        "desc": "Rolling Cutter - Spin Count 6"
+    },
+    "764": {
+        "id": "EF_ROLLING7",
+        "desc": "Rolling Cutter - Spin Count 7"
+    },
+    "765": {
+        "id": "EF_ROLLING8",
+        "desc": "Rolling Cutter - Spin Count 8"
+    },
+    "766": {
+        "id": "EF_ROLLING9",
+        "desc": "Rolling Cutter - Spin Count 9"
+    },
+    "767": {
+        "id": "EF_ROLLING10",
+        "desc": "Rolling Cutter - Spin Count 10"
+    },
+    "768": {
+        "id": "EF_PURPLEBODY",
+        "desc": "Blinking"
+    },
+    "769": {
+        "id": "EF_STIN6",
+        "desc": "Cross Ripper Slasher (flying knives)"
+    },
+    "770": {
+        "id": "EF_RG_COIN4",
+        "desc": "Strip sound"
+    },
+    "771": {
+        "id": "EF_POISONWAV",
+        "desc": "Poison sound"
+    },
+    "772": {
+        "id": "EF_POISONSMOKE",
+        "desc": "Poison particles"
+    },
+    "773": {
+        "id": "EF_GUMGANG4",
+        "desc": "Expanding purple aura (part of Phantom Menace)"
+    },
+    "774": {
+        "id": "EF_SHIELDBOOMERANG4",
+        "desc": "Axe Boomerang"
+    },
+    "775": {
+        "id": "EF_CASTSPIN2",
+        "desc": "Spinning character sprite"
+    },
+    "776": {
+        "id": "EF_VULCANWAV",
+        "desc": "Like Desperado sound effect"
+    },
+    "777": {
+        "id": "EF_AGIUP2",
+        "desc": "Faded light from the ground [S]"
+    },
+    "778": {
+        "id": "EF_DETECT3",
+        "desc": "Expanding white aura (like Clearance)"
+    },
+    "779": {
+        "id": "EF_AGIUP3",
+        "desc": "Faded light from the ground [S]"
+    },
+    "780": {
+        "id": "EF_DETECT4",
+        "desc": "Expanding red aura (from Infrared Scan)"
+    },
+    "781": {
+        "id": "EF_ELECTRIC3",
+        "desc": "Magnetic Field (purple chains)"
+    },
+    "782": {
+        "id": "EF_GUARD4",
+        "desc": "All-around shield [S]"
+    },
+    "783": {
+        "id": "EF_BOTTOM_BARRIER",
+        "desc": "Yellow shaft of light"
+    },
+    "784": {
+        "id": "EF_BOTTOM_STEALTH",
+        "desc": "White shaft of light"
+    },
+    "785": {
+        "id": "EF_REPAIRTIME",
+        "desc": "Upward flying wrenches"
+    },
+    "786": {
+        "id": "EF_NC_ANAL",
+        "desc": "Symbol with bleeping sound [S]"
+    },
+    "787": {
+        "id": "EF_FIRETHROW",
+        "desc": "Flare Launcher (line of fire)"
+    },
+    "788": {
+        "id": "EF_VENOMIMPRESS",
+        "desc": "Venom Impress (green skull)"
+    },
+    "789": {
+        "id": "EF_FROSTMISTY",
+        "desc": "Freezing Status Effect (two ancillas)"
+    },
+    "790": {
+        "id": "EF_BURNING",
+        "desc": "Burning Status Effect (flame symbol)"
+    },
+    "791": {
+        "id": "EF_COLDTHROW",
+        "desc": "Two ice shots"
+    },
+    "792": {
+        "id": "EF_MAKEHALLU",
+        "desc": "Upward streaming white particles"
+    },
+    "793": {
+        "id": "EF_HALLUTIME",
+        "desc": "Same, but more brief"
+    },
+    "794": {
+        "id": "EF_INFRAREDSCAN",
+        "desc": "Infrared Scan (red lasers)"
+    },
+    "795": {
+        "id": "EF_CRASHAXE",
+        "desc": "Power Swing (axe crash)"
+    },
+    "796": {
+        "id": "EF_GTHUNDER",
+        "desc": "Spinning blue triangles"
+    },
+    "797": {
+        "id": "EF_STONERING",
+        "desc": "Stapo"
+    },
+    "798": {
+        "id": "EF_INTIMIDATE2",
+        "desc": "Red triangles (like Intimidate)"
+    },
+    "799": {
+        "id": "EF_STASIS",
+        "desc": "Stasis (expanding blue mist) [S]"
+    },
+    "800": {
+        "id": "EF_REDLINE",
+        "desc": "Hell Inferno (red lights)"
+    },
+    "801": {
+        "id": "EF_FROSTDIVER3",
+        "desc": "Jack Frost unit (ice spikes)"
+    },
+    "802": {
+        "id": "EF_BOTTOM_BASILICA2",
+        "desc": "White Imprison"
+    },
+    "803": {
+        "id": "EF_RECOGNIZED",
+        "desc": "Recognized Spell"
+    },
+    "804": {
+        "id": "EF_TETRA",
+        "desc": "Tetra Vortex [S]"
+    },
+    "805": {
+        "id": "EF_TETRACASTING",
+        "desc": "Tetra Vortex cast animation (blinking colors)"
+    },
+    "806": {
+        "id": "EF_FIREBALL3",
+        "desc": "Flying by as fast as a rocket"
+    },
+    "807": {
+        "id": "EF_INTIMIDATE3",
+        "desc": "Kidnapping sound"
+    },
+    "808": {
+        "id": "EF_RECOGNIZED2",
+        "desc": "Like Recognized Spell, but one symbol"
+    },
+    "809": {
+        "id": "EF_CLOAKING3",
+        "desc": "Shadowy filter [S]"
+    },
+    "810": {
+        "id": "EF_INTIMIDATE4",
+        "desc": "Damp thud sound [S]"
+    },
+    "811": {
+        "id": "EF_STRETCH",
+        "desc": "Body Painting"
+    },
+    "812": {
+        "id": "EF_BLACKBODY",
+        "desc": "Black expanding aura"
+    },
+    "813": {
+        "id": "EF_ENERVATION",
+        "desc": "Masquerade - Enervation"
+    },
+    "814": {
+        "id": "EF_ENERVATION2",
+        "desc": "Masquerade - Groomy"
+    },
+    "815": {
+        "id": "EF_ENERVATION3",
+        "desc": "Masquerade - Ignorance"
+    },
+    "816": {
+        "id": "EF_ENERVATION4",
+        "desc": "Masquerade - Laziness"
+    },
+    "817": {
+        "id": "EF_ENERVATION5",
+        "desc": "Masquerade - Unlucky"
+    },
+    "818": {
+        "id": "EF_ENERVATION6",
+        "desc": "Masquerade - Weakness"
+    },
+    "819": {
+        "id": "EF_LINELINK4",
+        "desc": "(Nothing)"
+    },
+    "820": {
+        "id": "EF_RG_COIN5",
+        "desc": "Strip Accessory"
+    },
+    "821": {
+        "id": "EF_WATERFALL_ANI",
+        "desc": "Waterfall"
+    },
+    "822": {
+        "id": "EF_BOTTOM_MANHOLE",
+        "desc": "Dimension Door (spinning blue aura)"
+    },
+    "823": {
+        "id": "EF_MANHOLE",
+        "desc": "in-the-manhole effect"
+    },
+    "824": {
+        "id": "EF_MAKEFEINT",
+        "desc": "Some filter"
+    },
+    "825": {
+        "id": "EF_FORESTLIGHT6",
+        "desc": "Dimension Door (aura + blue light)"
+    },
+    "826": {
+        "id": "EF_DARKCASTING2",
+        "desc": "Expanding black casting anim."
+    },
+    "827": {
+        "id": "EF_BOTTOM_ANI",
+        "desc": "Chaos Panic (spinning brown aura)"
+    },
+    "828": {
+        "id": "EF_BOTTOM_MAELSTROM",
+        "desc": "Maelstrom (spinning pink aura)"
+    },
+    "829": {
+        "id": "EF_BOTTOM_BLOODYLUST",
+        "desc": "Bloody Lust (spinning red aura)"
+    },
+    "830": {
+        "id": "EF_BEGINSPELL_N1",
+        "desc": "Blue aura (Arch Bishop cast animation)"
+    },
+    "831": {
+        "id": "EF_BEGINSPELL_N2",
+        "desc": "Blue cone [S]"
+    },
+    "832": {
+        "id": "EF_HEAL_N",
+        "desc": "Sonic Wave"
+    },
+    "833": {
+        "id": "EF_CHOOKGI_N",
+        "desc": "(Nothing)"
+    },
+    "834": {
+        "id": "EF_JOBLVUP50_2",
+        "desc": "Light shooting away circlish"
+    },
+    "835": {
+        "id": "EF_CHEMICAL2DASH2",
+        "desc": "Fastness yellow-reddish"
+    },
+    "836": {
+        "id": "EF_CHEMICAL2DASH3",
+        "desc": "Fastness yellow-pinkish"
+    },
+    "837": {
+        "id": "EF_ROLLINGCAST",
+        "desc": "Casting [S]"
+    },
+    "838": {
+        "id": "EF_WATER_BELOW",
+        "desc": "Watery aura"
+    },
+    "839": {
+        "id": "EF_WATER_FADE",
+        "desc": "[Client Error]"
+    },
+    "840": {
+        "id": "EF_BEGINSPELL_N3",
+        "desc": "Red cone"
+    },
+    "841": {
+        "id": "EF_BEGINSPELL_N4",
+        "desc": "Green cone"
+    },
+    "842": {
+        "id": "EF_BEGINSPELL_N5",
+        "desc": "Yellow cone"
+    },
+    "843": {
+        "id": "EF_BEGINSPELL_N6",
+        "desc": "White cone"
+    },
+    "844": {
+        "id": "EF_BEGINSPELL_N7",
+        "desc": "Purple cone"
+    },
+    "845": {
+        "id": "EF_BEGINSPELL_N8",
+        "desc": "light-bluish turquoise cone"
+    },
+    "846": {
+        "id": "EF_WATER_SMOKE",
+        "desc": "(Nothing)"
+    },
+    "847": {
+        "id": "EF_DANCE1",
+        "desc": "Gloomy Day (white/red light rays)"
+    },
+    "848": {
+        "id": "EF_DANCE2",
+        "desc": "Gloomy Day (white/blue light rays)"
+    },
+    "849": {
+        "id": "EF_LINKPARTICLE",
+        "desc": "(Nothing)"
+    },
+    "850": {
+        "id": "EF_SOULLIGHT2",
+        "desc": "(Nothing)"
+    },
+    "851": {
+        "id": "EF_SPR_PARTICLE",
+        "desc": "Green mushy-foggy stuff (dull)"
+    },
+    "852": {
+        "id": "EF_SPR_PARTICLE2",
+        "desc": "Green mushy-foggy stuff (bright)"
+    },
+    "853": {
+        "id": "EF_SPR_PLANT",
+        "desc": "Bright green flower area"
+    },
+    "854": {
+        "id": "EF_CHEMICAL_V",
+        "desc": "Blue beam of light with notes"
+    },
+    "855": {
+        "id": "EF_SHOOTPARTICLE",
+        "desc": "(Nothing)"
+    },
+    "856": {
+        "id": "EF_BOT_REVERB",
+        "desc": "Reverberation (red eighth notes)"
+    },
+    "857": {
+        "id": "EF_RAIN_PARTICLE",
+        "desc": "Severe Rainstorm (falling red and blue beams)"
+    },
+    "858": {
+        "id": "EF_CHEMICAL_V2",
+        "desc": "Deep Sleep Lullaby (two red beams and music notes)"
+    },
+    "859": {
+        "id": "EF_SECRA",
+        "desc": "Holograph of text (blue)"
+    },
+    "860": {
+        "id": "EF_BOT_REVERB2",
+        "desc": "Distorted note (blue)"
+    },
+    "861": {
+        "id": "EF_CIRCLEPOWER2",
+        "desc": "Green aura (from Circle of Life's Melody)"
+    },
+    "862": {
+        "id": "EF_SECRA2",
+        "desc": "Randomize Spell (holograph of text)"
+    },
+    "863": {
+        "id": "EF_CHEMICAL_V3",
+        "desc": "Dominion Impulse (two spears of light)"
+    },
+    "864": {
+        "id": "EF_ENERVATION7",
+        "desc": "Gloomy Day (colorful lines)"
+    },
+    "865": {
+        "id": "EF_CIRCLEPOWER3",
+        "desc": "Blue aura (from Song of Mana)"
+    },
+    "866": {
+        "id": "EF_SPR_PLANT2",
+        "desc": "Dance with a Warg (Wargs)"
+    },
+    "867": {
+        "id": "EF_CIRCLEPOWER4",
+        "desc": "Yellow aura (from Dance with a Warg)"
+    },
+    "868": {
+        "id": "EF_SPR_PLANT3",
+        "desc": "Song of Mana (Violies)"
+    },
+    "869": {
+        "id": "EF_RG_COIN6",
+        "desc": "Strip sound [S]"
+    },
+    "870": {
+        "id": "EF_SPR_PLANT4",
+        "desc": "Ghostly Succubuses of fire"
+    },
+    "871": {
+        "id": "EF_CIRCLEPOWER5",
+        "desc": "Red aura (from Lerad's Dew)"
+    },
+    "872": {
+        "id": "EF_SPR_PLANT5",
+        "desc": "Lerad's Dew (Minerals)"
+    },
+    "873": {
+        "id": "EF_CIRCLEPOWER6",
+        "desc": "Stargate-wormhole stuff (bright purple)"
+    },
+    "874": {
+        "id": "EF_SPR_PLANT6",
+        "desc": "Melody of Sink (Ktullanuxes)"
+    },
+    "875": {
+        "id": "EF_CIRCLEPOWER7",
+        "desc": "Stargate-wormhole stuff (bright turquoise)"
+    },
+    "876": {
+        "id": "EF_SPR_PLANT7",
+        "desc": "Warcry of Beyond (Garms)"
+    },
+    "877": {
+        "id": "EF_CIRCLEPOWER8",
+        "desc": "Stargate-wormhole stuff (white)"
+    },
+    "878": {
+        "id": "EF_SPR_PLANT8",
+        "desc": "Unlimited Humming Voice (Miyabi Ningyos)"
+    },
+    "879": {
+        "id": "EF_HEARTASURA",
+        "desc": "Siren's Voice (heart-like)"
+    },
+    "880": {
+        "id": "EF_BEGINSPELL_150",
+        "desc": "Bluish castish cone"
+    },
+    "881": {
+        "id": "EF_LEVEL99_150",
+        "desc": "Blue aura"
+    },
+    "882": {
+        "id": "EF_PRIMECHARGE",
+        "desc": "Whirl of fireflies (red)"
+    },
+    "883": {
+        "id": "EF_GLASSWALL4",
+        "desc": "Epiclesis (transparent green tree)"
+    },
+    "884": {
+        "id": "EF_GRADIUS_LASER",
+        "desc": "Green beam"
+    },
+    "885": {
+        "id": "EF_BASH3D6",
+        "desc": "Blue light beams"
+    },
+    "886": {
+        "id": "EF_GUMGANG5",
+        "desc": "Blue castish cone"
+    },
+    "887": {
+        "id": "EF_HITLINE8",
+        "desc": "Wavy sparks"
+    },
+    "888": {
+        "id": "EF_ELECTRIC4",
+        "desc": "Earth Shaker (same as 432)"
+    },
+    "889": {
+        "id": "EF_TEIHIT1T",
+        "desc": "Fast light beams"
+    },
+    "890": {
+        "id": "EF_SPINMOVE",
+        "desc": "Rotation"
+    },
+    "891": {
+        "id": "EF_FIREBALL4",
+        "desc": "Magic shots [S]"
+    },
+    "892": {
+        "id": "EF_TRIPLEATTACK4",
+        "desc": "Fastness with hitting sound[S]"
+    },
+    "893": {
+        "id": "EF_CHEMICAL3S",
+        "desc": "Blue-white light passing by"
+    },
+    "894": {
+        "id": "EF_GROUNDSHAKE",
+        "desc": "(Nothing)"
+    },
+    "895": {
+        "id": "EF_DQ9_CHARGE",
+        "desc": "Big wheel of flat light beams"
+    },
+    "896": {
+        "id": "EF_DQ9_CHARGE2",
+        "desc": "Still sun shaped lightning aura"
+    },
+    "897": {
+        "id": "EF_DQ9_CHARGE3",
+        "desc": "Animated sun shaped lightning aura"
+    },
+    "898": {
+        "id": "EF_DQ9_CHARGE4",
+        "desc": "Animated, curvy sun shaped lightning aura"
+    },
+    "899": {
+        "id": "EF_BLUELINE",
+        "desc": "White/red light shots from below"
+    },
+    "900": {
+        "id": "EF_SELFSCROLL",
+        "desc": "Animated, slow curvy sun shaped lightning aura"
+    },
+    "901": {
+        "id": "EF_SPR_LIGHTPRINT",
+        "desc": "Explosion"
+    },
+    "902": {
+        "id": "EF_PNG_TEST",
+        "desc": "Floating bedtable texture"
+    },
+    "903": {
+        "id": "EF_BEGINSPELL_YB",
+        "desc": "Castish flamey cone"
+    },
+    "904": {
+        "id": "EF_CHEMICAL2DASH4",
+        "desc": "Yellow/pink lights passing by"
+    },
+    "905": {
+        "id": "EF_GROUNDSHAKE2",
+        "desc": "Expanding circle"
+    },
+    "906": {
+        "id": "EF_PRESSURE2",
+        "desc": "Shield Press (falling shield)"
+    },
+    "907": {
+        "id": "EF_RG_COIN7",
+        "desc": "Chainy, metalish sound [S]"
+    },
+    "908": {
+        "id": "EF_PRIMECHARGE2",
+        "desc": "Prestige (sphere of yellow particles)"
+    },
+    "909": {
+        "id": "EF_PRIMECHARGE3",
+        "desc": "Banding (sphere of red particles)"
+    },
+    "910": {
+        "id": "EF_PRIMECHARGE4",
+        "desc": "Inspiration (sphere of blue particles)"
+    },
+    "911": {
+        "id": "EF_GREENCASTING",
+        "desc": "Green castish animation [S]"
+    },
+    "912": {
+        "id": "EF_WALLOFTHORN",
+        "desc": "Wall of Thorns unit (green fog cloud)"
+    },
+    "913": {
+        "id": "EF_FIREBALL5",
+        "desc": "Magic projectiles"
+    },
+    "914": {
+        "id": "EF_THROWITEM11",
+        "desc": "(Nothing)"
+    },
+    "915": {
+        "id": "EF_SPR_PLANT9",
+        "desc": "Crazy Weed"
+    },
+    "916": {
+        "id": "EF_DEMONICFIRE",
+        "desc": "Demonic Fire"
+    },
+    "917": {
+        "id": "EF_DEMONICFIRE2",
+        "desc": "More angry, demonic flames"
+    },
+    "918": {
+        "id": "EF_DEMONICFIRE3",
+        "desc": "Fire Insignia (demonic flames)"
+    },
+    "919": {
+        "id": "EF_HELLSPLANT",
+        "desc": "Hell's Plant (green snapping plant)"
+    },
+    "920": {
+        "id": "EF_FIREWALL2",
+        "desc": "Fire Walk unit"
+    },
+    "921": {
+        "id": "EF_VACUUM",
+        "desc": "Vacuum Extreme (whirlwind)"
+    },
+    "922": {
+        "id": "EF_SPR_PLANT10",
+        "desc": "Psychic Wave"
+    },
+    "923": {
+        "id": "EF_SPR_LIGHTPRINT2",
+        "desc": "Poison Buster"
+    },
+    "924": {
+        "id": "EF_POISONSMOKE2",
+        "desc": "Poisoning animation"
+    },
+    "925": {
+        "id": "EF_MAKEHALLU2",
+        "desc": "Some filter"
+    },
+    "926": {
+        "id": "EF_SHOCKWAVE2",
+        "desc": "Electric Walk unit"
+    },
+    "927": {
+        "id": "EF_SPR_PLANT11",
+        "desc": "Earth Grave (speary roots)"
+    },
+    "928": {
+        "id": "EF_COLDTHROW2",
+        "desc": "Ice cloud projectiles"
+    },
+    "929": {
+        "id": "EF_DEMONICFIRE4",
+        "desc": "Warmer (field of flames)"
+    },
+    "930": {
+        "id": "EF_PRESSURE3",
+        "desc": "Varetyr Spear (falling spear)"
+    },
+    "931": {
+        "id": "EF_LINKPARTICLE2",
+        "desc": "(Nothing)"
+    },
+    "932": {
+        "id": "EF_SOULLIGHT3",
+        "desc": "Firefly"
+    },
+    "933": {
+        "id": "EF_CHAREFFECT",
+        "desc": "[Client Crash]"
+    },
+    "934": {
+        "id": "EF_GUMGANG6",
+        "desc": "White, castishly expanding cone"
+    },
+    "935": {
+        "id": "EF_FIREBALL6",
+        "desc": "Green magic projectile"
+    },
+    "936": {
+        "id": "EF_GUMGANG7",
+        "desc": "Red, castishly expanding cone"
+    },
+    "937": {
+        "id": "EF_GUMGANG8",
+        "desc": "Yellow, castishly expanding cone"
+    },
+    "938": {
+        "id": "EF_GUMGANG9",
+        "desc": "Dark-red, castishly expanding cone"
+    },
+    "939": {
+        "id": "EF_BOTTOM_DE2",
+        "desc": "Blue, conish aura"
+    },
+    "940": {
+        "id": "EF_COLDSTATUS",
+        "desc": "Snow flake"
+    },
+    "941": {
+        "id": "EF_SPR_LIGHTPRINT3",
+        "desc": "Explosion of red, demonic fire"
+    },
+    "942": {
+        "id": "EF_WATERBALL3",
+        "desc": "Expanding, white dome"
+    },
+    "943": {
+        "id": "EF_HEAL_N2",
+        "desc": "Green, fluffy projectile"
+    },
+    "944": {
+        "id": "EF_RAIN_PARTICLE2",
+        "desc": "Falling gems"
+    },
+    "945": {
+        "id": "EF_CLOUD9",
+        "desc": "(Nothing)"
+    },
+    "946": {
+        "id": "EF_YELLOWFLY3",
+        "desc": "Floating lights"
+    },
+    "947": {
+        "id": "EF_EL_GUST",
+        "desc": "Blue lightning sphere"
+    },
+    "948": {
+        "id": "EF_EL_BLAST",
+        "desc": "Two blue lightning spheres"
+    },
+    "949": {
+        "id": "EF_EL_AQUAPLAY",
+        "desc": "Flat, spinning diamond"
+    },
+    "950": {
+        "id": "EF_EL_UPHEAVAL",
+        "desc": "Circling, planetlike spheres"
+    },
+    "951": {
+        "id": "EF_EL_WILD_STORM",
+        "desc": "Three lightning spheres"
+    },
+    "952": {
+        "id": "EF_EL_CHILLY_AIR",
+        "desc": "Flat, spinning gem and two lightning spheres"
+    },
+    "953": {
+        "id": "EF_EL_CURSED_SOIL",
+        "desc": "Spinning, planetlike spheres"
+    },
+    "954": {
+        "id": "EF_EL_COOLER",
+        "desc": "Two lightblue glowing spheres"
+    },
+    "955": {
+        "id": "EF_EL_TROPIC",
+        "desc": "Three spinning flame spheres"
+    },
+    "956": {
+        "id": "EF_EL_PYROTECHNIC",
+        "desc": "Flame"
+    },
+    "957": {
+        "id": "EF_EL_PETROLOGY",
+        "desc": "Spinning planetlike sphere"
+    },
+    "958": {
+        "id": "EF_EL_HEATER",
+        "desc": "Two flames"
+    },
+    "959": {
+        "id": "EF_POISON_MIST",
+        "desc": "Purple flame"
+    },
+    "960": {
+        "id": "EF_ERASER_CUTTER",
+        "desc": "Small yellow explosion"
+    },
+    "961": {
+        "id": "EF_SILENT_BREEZE",
+        "desc": "Cartoony whirlwind"
+    },
+    "962": {
+        "id": "EF_MAGMA_FLOW",
+        "desc": "Rising fire"
+    },
+    "963": {
+        "id": "EF_GRAYBODY",
+        "desc": "Dark filter (like Stone Curse)"
+    },
+    "964": {
+        "id": "EF_LAVA_SLIDE",
+        "desc": "Same as 920"
+    },
+    "965": {
+        "id": "EF_SONIC_CLAW",
+        "desc": "Small white explosion"
+    },
+    "966": {
+        "id": "EF_TINDER_BREAKER",
+        "desc": "Bone crack"
+    },
+    "967": {
+        "id": "EF_MIDNIGHT_FRENZY",
+        "desc": "Another little explosion"
+    },
+    "968": {
+        "id": "EF_MACRO"
+    },
+    "969": {
+        "id": "EF_CHEMICAL_ALLRANGE"
+    },
+    "970": {
+        "id": "EF_TETRA_FIRE"
+    },
+    "971": {
+        "id": "EF_TETRA_WATER"
+    },
+    "972": {
+        "id": "EF_TETRA_WIND"
+    },
+    "973": {
+        "id": "EF_TETRA_GROUND"
+    },
+    "974": {
+        "id": "EF_EMITTER"
+    },
+    "975": {
+        "id": "EF_VOLCANIC_ASH"
+    },
+    "976": {
+        "id": "EF_LEVEL99_ORB1"
+    },
+    "977": {
+        "id": "EF_LEVEL99_ORB2"
+    },
+    "978": {
+        "id": "EF_LEVEL150"
+    },
+    "979": {
+        "id": "EF_LEVEL150_SUB"
+    },
+    "980": {
+        "id": "EF_THROWITEM4_1"
+    },
+    "981": {
+        "id": "EF_THROW_HAPPOKUNAI"
+    },
+    "982": {
+        "id": "EF_THROW_MULTIPLE_COIN"
+    },
+    "983": {
+        "id": "EF_THROW_BAKURETSU"
+    },
+    "984": {
+        "id": "EF_ROTATE_HUUMARANKA"
+    },
+    "985": {
+        "id": "EF_ROTATE_BG"
+    },
+    "986": {
+        "id": "EF_ROTATE_LINE_GRAY"
+    },
+    "987": {
+        "id": "EF_2011RWC"
+    },
+    "988": {
+        "id": "EF_2011RWC2"
+    },
+    "989": {
+        "id": "EF_KAIHOU"
+    },
+    "990": {
+        "id": "EF_GROUND_EXPLOSION"
+    },
+    "991": {
+        "id": "EF_KG_KAGEHUMI"
+    },
+    "992": {
+        "id": "EF_KO_ZENKAI_WATER"
+    },
+    "993": {
+        "id": "EF_KO_ZENKAI_LAND"
+    },
+    "994": {
+        "id": "EF_KO_ZENKAI_FIRE"
+    },
+    "995": {
+        "id": "EF_KO_ZENKAI_WIND"
+    },
+    "996": {
+        "id": "EF_KO_JYUMONJIKIRI"
+    },
+    "997": {
+        "id": "EF_KO_SETSUDAN"
+    },
+    "998": {
+        "id": "EF_RED_CROSS"
+    },
+    "999": {
+        "id": "EF_KO_IZAYOI"
+    },
+    "1000": {
+        "id": "EF_ROTATE_LINE_BLUE"
+    },
+    "1001": {
+        "id": "EF_KG_KYOMU"
+    },
+    "1002": {
+        "id": "EF_KO_HUUMARANKA"
+    },
+    "1003": {
+        "id": "EF_BLUELIGHTBODY"
+    },
+    "1004": {
+        "id": "EF_KAGEMUSYA"
+    },
+    "1005": {
+        "id": "EF_OB_GENSOU"
+    },
+    "1006": {
+        "id": "EF_NO100_FIRECRACKER"
+    },
+    "1007": {
+        "id": "EF_KO_MAKIBISHI"
+    },
+    "1008": {
+        "id": "EF_KAIHOU1"
+    },
+    "1009": {
+        "id": "EF_AKAITSUKI"
+    },
+    "1010": {
+        "id": "EF_ZANGETSU"
+    },
+    "1011": {
+        "id": "EF_GENSOU"
+    },
+    "1012": {
+        "id": "EF_HAT_EFFECT"
+    },
+    "1013": {
+        "id": "EF_CHERRYBLOSSOM"
+    },
+    "1014": {
+        "id": "EF_EVENT_CLOUD"
+    },
+    "1015": {
+        "id": "EF_RUN_MAKE_OK"
+    },
+    "1016": {
+        "id": "EF_RUN_MAKE_FAILURE"
+    },
+    "1017": {
+        "id": "EF_MIRESULT_MAKE_OK"
+    },
+    "1018": {
+        "id": "EF_MIRESULT_MAKE_FAIL"
+    },
+    "1019": {
+        "id": "EF_ALL_RAY_OF_PROTECTION"
+    },
+    "1020": {
+        "id": "EF_VENOMFOG"
+    },
+    "1021": {
+        "id": "EF_DUSTSTORM"
+    },
+    "1022": {
+        "id": "EF_LEVEL160"
+    },
+    "1023": {
+        "id": "EF_LEVEL160_SUB"
+    },
+    "1024": {
+        "id": "EF_MAPCHAIN"
+    },
+    "1025": {
+        "id": "EF_MAGIC_FLOOR"
+    },
+    "1026": {
+        "id": "EF_ICEMINE"
+    },
+    "1027": {
+        "id": "EF_FLAMECORSS"
+    },
+    "1028": {
+        "id": "EF_ICEMINE_1"
+    },
+    "1029": {
+        "id": "EF_DANCE_BLADE_ATK"
+    },
+    "1030": {
+        "id": "EF_DARKPIERCING"
+    },
+    "1031": {
+        "id": "EF_INVINCIBLEOFF2"
+    },
+    "1032": {
+        "id": "EF_MAXPAIN"
+    },
+    "1033": {
+        "id": "EF_DEATHSUMMON"
+    },
+    "1034": {
+        "id": "EF_MOONSTAR"
+    },
+    "1035": {
+        "id": "EF_STRANGELIGHTS"
+    },
+    "1036": {
+        "id": "EF_SUPER_STAR"
+    },
+    "1037": {
+        "id": "EF_YELLOBODY"
+    },
+    "1038": {
+        "id": "EF_COLORPAPER2"
+    },
+    "1039": {
+        "id": "EF_EVILS_PAW"
+    },
+    "1040": {
+        "id": "EF_GC_DARKCROW"
+    },
+    "1041": {
+        "id": "EF_RK_DRAGONBREATH_WATER"
+    },
+    "1042": {
+        "id": "EF_ALL_FULL_THROTTLE"
+    },
+    "1043": {
+        "id": "EF_SR_FLASHCOMBO"
+    },
+    "1044": {
+        "id": "EF_RK_LUXANIMA"
+    },
+    "1045": {
+        "id": "EF_CLOUD10"
+    },
+    "1046": {
+        "id": "EF_SO_ELEMENTAL_SHIELD"
+    },
+    "1047": {
+        "id": "EF_AB_OFFERTORIUM"
+    },
+    "1048": {
+        "id": "EF_WL_TELEKINESIS_INTENSE"
+    },
+    "1049": {
+        "id": "EF_GN_ILLUSIONDOPING"
+    },
+    "1050": {
+        "id": "EF_NC_MAGMA_ERUPTION"
+    },
+    "1051": {
+        "id": "EF_LG_KINGS_GRACE"
+    },
+    "1052": {
+        "id": "EF_BLOODDRAIN2"
+    },
+    "1053": {
+        "id": "EF_NPC_WIDEWEB"
+    },
+    "1054": {
+        "id": "EF_NPC_BURNT"
+    },
+    "1055": {
+        "id": "EF_NPC_CHILL"
+    },
+    "1056": {
+        "id": "EF_RA_UNLIMIT"
+    },
+    "1057": {
+        "id": "EF_AB_OFFERTORIUM_RING"
+    },
+    "1058": {
+        "id": "EF_SC_ESCAPE"
+    },
+    "1059": {
+        "id": "EF_WM_FRIGG_SONG"
+    },
+    "1060": {
+        "id": "EF_FLICKER"
+    },
+    "1061": {
+        "id": "EF_C_MAKER"
+    },
+    "1062": {
+        "id": "EF_HAMMER_OF_GOD"
+    },
+    "1063": {
+        "id": "EF_MASS_SPIRAL"
+    },
+    "1064": {
+        "id": "EF_FIRE_RAIN"
+    },
+    "1065": {
+        "id": "EF_WHITEBODY"
+    },
+    "1066": {
+        "id": "EF_BANISHING_BUSTER"
+    },
+    "1067": {
+        "id": "EF_SLUGSHOT"
+    },
+    "1068": {
+        "id": "EF_D_TAIL"
+    },
+    "1069": {
+        "id": "EF_BIND_TRAP1"
+    },
+    "1070": {
+        "id": "EF_BIND_TRAP2"
+    },
+    "1071": {
+        "id": "EF_BIND_TRAP3"
+    },
+    "1072": {
+        "id": "EF_JUMPBODY1"
+    },
+    "1073": {
+        "id": "EF_ANIMATED_EMITTER"
+    },
+    "1074": {
+        "id": "EF_RL_EXPLOSION"
+    },
+    "1075": {
+        "id": "EF_C_MAKER_1"
+    },
+    "1076": {
+        "id": "EF_QD_SHOT"
+    },
+    "1077": {
+        "id": "EF_P_ALTER"
+    },
+    "1078": {
+        "id": "EF_S_STORM"
+    },
+    "1079": {
+        "id": "EF_MUSIC_HAT"
+    },
+    "1080": {
+        "id": "EF_CLOUD_KILL"
+    },
+    "1081": {
+        "id": "EF_ESCAPE"
+    },
+    "1082": {
+        "id": "EF_XENO_SLASHER"
+    },
+    "1083": {
+        "id": "EF_FLOWERSMOKE"
+    },
+    "1084": {
+        "id": "EF_FSTONE"
+    },
+    "1085": {
+        "id": "EF_QSCARABA"
+    },
+    "1086": {
+        "id": "EF_LJOSALFAR"
+    },
+    "1087": {
+        "id": "EF_HAPPINESSSTAR"
+    },
+    "1088": {
+        "id": "EF_POWER_OF_GAIA"
+    },
+    "1089": {
+        "id": "EF_MAPLE_FALLS"
+    },
+    "1090": {
+        "id": "EF_MARKING_USE_CHANGEMONSTER"
+    },
+    "1091": {
+        "id": "EF_MAGICAL_FEATHER"
+    },
+    "1092": {
+        "id": "EF_MERMAID_LONGING"
+    },
+    "1093": {
+        "id": "EF_GIFT_OF_SNOW"
+    },
+    "1094": {
+        "id": "EF_ACH_COMPLETE"
+    },
+    "1095": {
+        "id": "EF_TIME_ACCESSORY"
+    },
+    "1096": {
+        "id": "EF_SPRITEMABLE"
+    },
+    "1097": {
+        "id": "EF_TUNAPARTY"
+    },
+    "1098": {
+        "id": "EF_FRESHSHRIMP"
+    },
+    "1099": {
+        "id": "EF_UNK_1099"
+    },
+    "1100": {
+        "id": "EF_UNK_1100"
+    },
+    "1101": {
+        "id": "EF_SU_SV_STEMSPEAR"
+    },
+    "1102": {
+        "id": "EF_SU_TUNABELLY"
+    },
+    "1103": {
+        "id": "EF_SU_SCRATCH"
+    },
+    "1104": {
+        "id": "EF_SU_CN_POWDERING"
+    },
+    "1105": {
+        "id": "EF_SU_BITE"
+    },
+    "1106": {
+        "id": "EF_UNK_1106"
+    },
+    "1107": {
+        "id": "EF_SU_SCAROFTAROU"
+    },
+    "1108": {
+        "id": "EF_SU_ARCLOUSEDASH"
+    },
+    "1109": {
+        "id": "EF_SU_PICKYPECK"
+    },
+    "1110": {
+        "id": "EF_SU_SV_ROOTTWIST"
+    },
+    "1111": {
+        "id": "EF_UNK_1111"
+    },
+    "1112": {
+        "id": "EF_UNK_1112"
+    },
+    "1113": {
+        "id": "EF_UNK_1113"
+    },
+    "1114": {
+        "id": "EF_WARNING_PLANE"
+    },
+    "1115": {
+        "id": "EF_SU_CN_METEOR"
+    },
+    "1116": {
+        "id": "EF_SU_BUNCHOFSHRIMP"
+    },
+    "1117": {
+        "id": "EF_UNK_1117"
+    },
+    "1118": {
+        "id": "EF_UNK_1118"
+    },
+    "1119": {
+        "id": "EF_BITE_SCAR"
+    },
+    "1120": {
+        "id": "EF_SU_LUNATIC_CARROT_BEAT"
+    },
+    "1121": {
+        "id": "EF_WIDE_CRITICAL_WOUND"
+    },
+    "1122": {
+        "id": "EF_SU_SOUL_ATTACK"
+    },
+    "1123": {
+        "id": "EF_SU_GROOMING"
+    },
+    "1124": {
+        "id": "EF_SU_CHATTERING"
+    },
+    "1125": {
+        "id": "EF_SU_LOPE"
+    },
+    "1126": {
+        "id": "EF_SU_HISS"
+    },
+    "1127": {
+        "id": "EF_SU_POWEROFFLOCK"
+    },
+    "1128": {
+        "id": "EF_UNK_1128"
+    },
+    "1129": {
+        "id": "EF_SU_SVG_SPIRIT"
+    },
+    "1130": {
+        "id": "EF_BAKURETSU_HADOU"
+    },
+    "1131": {
+        "id": "EF_SU_SPIRIT_OF_LIFE"
+    },
+    "1132": {
+        "id": "EF_SU_STOOP"
+    },
+    "1133": {
+        "id": "EF_FIREDANCE"
+    },
+    "1134": {
+        "id": "EF_RICHS_COIN_A"
+    },
+    "1135": {
+        "id": "EF_RL_B_TRAP"
+    },
+    "1136": {
+        "id": "EF_RL_ANTI_MATERIAL_BLAST"
+    },
+    "1137": {
+        "id": "EF_E_CHAIN"
+    },
+    "1138": {
+        "id": "EF_HEAT_BARREL"
+    },
+    "1139": {
+        "id": "EF_H_MINE"
+    },
+    "1140": {
+        "id": "EF_FALLEN_ANGEL"
+    },
+    "1141": {
+        "id": "EF_WE_ONEFOREVER"
+    },
+    "1142": {
+        "id": "EF_WE_CHEERUP"
+    },
+    "1143": {
+        "id": "EF_UNK_1143"
+    },
+    "1144": {
+        "id": "EF_UNK_1144"
+    },
+    "1145": {
+        "id": "EF_RL_HAMMER_OF_GOD"
+    },
+    "1146": {
+        "id": "EF_UNK_1146"
+    },
+    "1147": {
+        "id": "EF_POPCORN"
+    },
+    "1148": {
+        "id": "EF_RL_R_TRIP"
+    },
+    "1149": {
+        "id": "EF_IMMUNE_PROPERTY"
+    },
+    "1150": {
+        "id": "EF_MOVE_COORDINATE"
+    },
+    "1151": {
+        "id": "EF_IMMUNE_PROPERTY_NOTHING"
+    },
+    "1152": {
+        "id": "EF_IMMUNE_PROPERTY_WATER"
+    },
+    "1153": {
+        "id": "EF_IMMUNE_PROPERTY_GROUND"
+    },
+    "1154": {
+        "id": "EF_IMMUNE_PROPERTY_FIRE"
+    },
+    "1155": {
+        "id": "EF_IMMUNE_PROPERTY_WIND"
+    },
+    "1156": {
+        "id": "EF_IMMUNE_PROPERTY_POISON"
+    },
+    "1157": {
+        "id": "EF_IMMUNE_PROPERTY_SAINT"
+    },
+    "1158": {
+        "id": "EF_IMMUNE_PROPERTY_DARKNESS"
+    },
+    "1159": {
+        "id": "EF_IMMUNE_PROPERTY_TELEKINESIS"
+    },
+    "1160": {
+        "id": "EF_IMMUNE_PROPERTY_UNDEAD"
+    },
+    "1161": {
+        "id": "EF_QUAGMIRE_VISUAL"
+    },
+    "1162": {
+        "id": "EF_LORD_OF_VERMILLION_VISUAL"
+    },
+    "1163": {
+        "id": "EF_METEOR_STORM_VISUAL"
+    },
+    "1164": {
+        "id": "EF_UNK_1164"
+    },
+    "1165": {
+        "id": "EF_UNK_1165"
+    },
+    "1166": {
+        "id": "EF_UNK_1166"
+    },
+    "1167": {
+        "id": "EF_UNK_1167"
+    },
+    "1168": {
+        "id": "EF_UNK_1168"
+    },
+    "1169": {
+        "id": "EF_UNK_1169"
+    },
+    "1170": {
+        "id": "EF_UNK_1170"
+    },
+    "1171": {
+        "id": "EF_UNK_1171"
+    },
+    "1172": {
+        "id": "EF_UNK_1172"
+    },
+    "1173": {
+        "id": "EF_UNK_1173"
+    },
+    "1174": {
+        "id": "EF_UNK_1174"
+    },
+    "1175": {
+        "id": "EF_UNK_1175"
+    },
+    "1176": {
+        "id": "EF_UNK_1176"
+    },
+    "1177": {
+        "id": "EF_UNK_1177"
+    },
+    "1178": {
+        "id": "EF_UNK_1178"
+    },
+    "1179": {
+        "id": "EF_UNK_1179"
+    },
+    "1180": {
+        "id": "EF_UNK_1180"
+    },
+    "1181": {
+        "id": "EF_UNK_1181"
+    },
+    "1182": {
+        "id": "EF_UNK_1182"
+    },
+    "1183": {
+        "id": "EF_UNK_1183"
+    },
+    "1184": {
+        "id": "EF_UNK_1184"
+    },
+    "1185": {
+        "id": "EF_WARPZONE3"
+    },
+    "1186": {
+        "id": "EF_DROPITEM_PINK"
+    },
+    "1187": {
+        "id": "EF_UNK_1187"
+    },
+    "1188": {
+        "id": "EF_UNK_1188"
+    },
+    "1189": {
+        "id": "EF_DROPITEM_YELLOW"
+    },
+    "1190": {
+        "id": "EF_DROPITEM_PURPLE"
+    },
+    "1191": {
+        "id": "EF_UNK_1191"
+    },
+    "1192": {
+        "id": "EF_RANDOM_OPT_YELLOW"
+    },
+    "1193": {
+        "id": "EF_UNK_1193"
+    },
+    "1194": {
+        "id": "EF_UNK_1194"
+    },
+    "1195": {
+        "id": "EF_AUTOSHADOWSPELL_ACTIVE"
+    },
+    "1196": {
+        "id": "EF_NEW_CLOUD_KILL"
+    },
+    "1197": {
+        "id": "EF_LIGHTSPHERE_SUN"
+    },
+    "1198": {
+        "id": "EF_LIGHTSPHERE_MOON"
+    },
+    "1199": {
+        "id": "EF_LIGHTSPHERE_STAR"
+    },
+    "1200": {
+        "id": "EF_THUNDER_PLAZMA_BLAST"
+    },
+    "1201": {
+        "id": "EF_UNK_1201"
+    },
+    "1202": {
+        "id": "EF_NOVAEXPLOSING"
+    },
+    "1203": {
+        "id": "EF_STAR_EMPEROR"
+    },
+    "1204": {
+        "id": "EF_SMA_BLACK"
+    },
+    "1205": {
+        "id": "EF_SMA_BLACK2"
+    },
+    "1206": {
+        "id": "EF_STIN_BLACK"
+    },
+    "1207": {
+        "id": "EF_PEONG_BLACK"
+    },
+    "1208": {
+        "id": "EF_ENERGYDRAIN_BLACK"
+    },
+    "1209": {
+        "id": "EF_BLINK_BODY"
+    },
+    "1210": {
+        "id": "EF_LINELINK5"
+    },
+    "1211": {
+        "id": "EF_SUBJECT_AURA_1211"
+    },
+    "1212": {
+        "id": "EF_SUBJECT_AURA_1212"
+    },
+    "1213": {
+        "id": "EF_SUBJECT_AURA_1213"
+    },
+    "1214": {
+        "id": "EF_SUN_STANCE"
+    },
+    "1215": {
+        "id": "EF_LUNAR_STANCE"
+    },
+    "1216": {
+        "id": "EF_STAR_STANCE"
+    },
+    "1217": {
+        "id": "EF_UNIVERSE_STANCE"
+    },
+    "1218": {
+        "id": "EF_SOLARBURST"
+    },
+    "1219": {
+        "id": "EF_SJ_DOCUMENT"
+    },
+    "1220": {
+        "id": "EF_FALLING_STAR"
+    },
+    "1221": {
+        "id": "EF_FLASH_KICK"
+    },
+    "1222": {
+        "id": "EF_SOUL_UNITY"
+    },
+    "1223": {
+        "id": "EF_STORMKICK8"
+    },
+    "1224": {
+        "id": "EF_SOLAR_EXPLOSION"
+    },
+    "1225": {
+        "id": "EF_SOUL_COLLECT"
+    },
+    "1226": {
+        "id": "EF_LEVEL185"
+    },
+    "1227": {
+        "id": "EF_LEVEL185_SUB"
+    },
+    "1228": {
+        "id": "EF_SOUL_GOLEM"
+    },
+    "1229": {
+        "id": "EF_NEWMOON_KICK"
+    },
+    "1230": {
+        "id": "EF_FULLMOON_KICK"
+    },
+    "1231": {
+        "id": "EF_BOOK_OF_DIMENSION"
+    },
+    "1232": {
+        "id": "EF_BOOK_OF_CREATINGSTAR"
+    },
+    "1233": {
+        "id": "EF_CURSE_EXPLOSION"
+    },
+    "1234": {
+        "id": "EF_SOUL_REAPER"
+    },
+    "1235": {
+        "id": "EF_SOUL_SHADOW"
+    },
+    "1236": {
+        "id": "EF_SOUL_FAIRY"
+    },
+    "1237": {
+        "id": "EF_SOUL_FALCON"
+    },
+    "1238": {
+        "id": "EF_SOUL_CURSE"
+    },
+    "1239": {
+        "id": "EF_PROMINENCE_KICK"
+    },
+    "1240": {
+        "id": "EF_SOUL_REAPER_COLLECT"
+    },
+    "1241": {
+        "id": "EF_UNK_1241"
+    },
+    "1242": {
+        "id": "EF_SOUL_EXPLOSION"
+    },
+    "1243": {
+        "id": "EF_SOUL_REVOLVE"
+    },
+    "1244": {
+        "id": "EF_TEST_EFFECT_00"
+    },
+    "1245": {
+        "id": "EF_TEST_EFFECT_01"
+    },
+    "1246": {
+        "id": "EF_TEST_EFFECT_02"
+    },
+    "1247": {
+        "id": "EF_TEST_EFFECT_03"
+    },
+    "1248": {
+        "id": "EF_TEST_EFFECT_04"
+    },
+    "1249": {
+        "id": "EF_TEST_EFFECT_05"
+    },
+    "1250": {
+        "id": "EF_TEST_EFFECT_06"
+    },
+    "1251": {
+        "id": "EF_TEST_EFFECT_07"
+    },
+    "1252": {
+        "id": "EF_TEST_EFFECT_08"
+    },
+    "1253": {
+        "id": "EF_TEST_EFFECT_09"
+    },
+    "1254": {
+        "id": "EF_NEW_METEORSTORM"
+    },
+    "1255": {
+        "id": "EF_NEW_METEORSTORM_BOTTOM"
+    },
+    "1256": {
+        "id": "EF_UNK_1256"
+    },
+    "1257": {
+        "id": "EF_UNK_1257"
+    },
+    "1258": {
+        "id": "EF_NEW_ADORAMUS"
+    },
+    "1259": {
+        "id": "EF_NEW_ADORAMUS_BOTTOM"
+    },
+    "1260": {
+        "id": "EF_TETRA_VORTEX_CAST"
+    },
+    "1261": {
+        "id": "EF_TETRA_VORTEX_CORE"
+    },
+    "1262": {
+        "id": "EF_TETRA_VORTEX_BALL_1"
+    },
+    "1263": {
+        "id": "EF_TETRA_VORTEX_BALL_2"
+    },
+    "1264": {
+        "id": "EF_TETRA_VORTEX_BALL_3"
+    },
+    "1265": {
+        "id": "EF_TETRA_VORTEX_BALL_4"
+    },
+    "1266": {
+        "id": "EF_TETRA_VORTEX_FIRE_EXP"
+    },
+    "1267": {
+        "id": "EF_TETRA_VORTEX_WATER_EXP"
+    },
+    "1268": {
+        "id": "EF_TETRA_VORTEX_WIND_EXP"
+    },
+    "1269": {
+        "id": "EF_TETRA_VORTEX_EARTH_EXP"
+    },
+    "1270": {
+        "id": "EF_TETRA_VORTEX_FIRE_GROUND"
+    },
+    "1271": {
+        "id": "EF_TETRA_VORTEX_WATER_GROUND"
+    },
+    "1272": {
+        "id": "EF_TETRA_VORTEX_WIND_GROUND"
+    },
+    "1273": {
+        "id": "EF_TETRA_VORTEX_EARTH_GROUND"
+    },
+    "1274": {
+        "id": "EF_NEW_CRIMSONROCK"
+    },
+    "1275": {
+        "id": "EF_NEW_CRIMSONROCK_BOTTOM"
+    },
+    "1276": {
+        "id": "EF_NEW_SEVERERAINSTORM"
+    },
+    "1277": {
+        "id": "EF_TETRA_VORTEX_CORE_GROUND"
+    },
+    "1278": {
+        "id": "EF_TETRA_VORTEX_FIRE_SUB"
+    },
+    "1279": {
+        "id": "EF_TETRA_VORTEX_WATER_SUB"
+    },
+    "1280": {
+        "id": "EF_TETRA_VORTEX_WIND_SUB"
+    },
+    "1281": {
+        "id": "EF_TETRA_VORTEX_EARTH_SUB"
+    },
+    "1282": {
+        "id": "EF_NEW_DIAMONDDUST"
+    },
+    "1283": {
+        "id": "EF_NEW_DIAMONDDUST_BOTTOM"
+    },
+    "1284": {
+        "id": "EF_NEW_DIAMONDDUST_CAST"
+    },
+    "1285": {
+        "id": "EF_NEW_SEVERERAINSTORM_CAST"
+    },
+    "1286": {
+        "id": "EF_NEW_SEVERERAINSTORM_HIT"
+    },
+    "1287": {
+        "id": "EF_NEW_SECRAMENT"
+    },
+    "1288": {
+        "id": "EF_NEW_PSYCHICWAVE"
+    },
+    "1289": {
+        "id": "EF_NEW_PSYCHICWAVE_BOTTOM"
+    },
+    "1290": {
+        "id": "EF_NEW_PSYCHICWAVE_CAST"
+    },
+    "1291": {
+        "id": "EF_UNK_1291"
+    },
+    "1292": {
+        "id": "EF_UNK_1292"
+    },
+    "1293": {
+        "id": "EF_NEW_ARROWSTORM_00"
+    },
+    "1294": {
+        "id": "EF_NEW_ARROWSTORM_01"
+    },
+    "1295": {
+        "id": "EF_NEW_SECRAMENT_AURA"
+    },
+    "1296": {
+        "id": "EF_NEW_TRIANGLESHOT"
+    },
+    "1297": {
+        "id": "EF_NEW_TRIANGLESHOT_BOTTOM"
+    },
+    "1298": {
+        "id": "EF_NEW_CRIMSONROCK_SUB"
+    },
+    "1299": {
+        "id": "EF_NEW_ROLLINGCUTTER"
+    },
+    "1300": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_01"
+    },
+    "1301": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_02"
+    },
+    "1302": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_03"
+    },
+    "1303": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_04"
+    },
+    "1304": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_05"
+    },
+    "1305": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_06"
+    },
+    "1306": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_07"
+    },
+    "1307": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_08"
+    },
+    "1308": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_09"
+    },
+    "1309": {
+        "id": "EF_NEW_ROLLINGCUTTER_COUNT_10"
+    },
+    "1310": {
+        "id": "EF_NEW_RAMPAGEBLASTER"
+    },
+    "1311": {
+        "id": "EF_NEW_RAMPAGEBLASTER_BOTTOM"
+    },
+    "1312": {
+        "id": "EF_NEW_FEINTBOMB"
+    },
+    "1313": {
+        "id": "EF_NEW_FEINTBOMB_BOTTOM"
+    },
+    "1314": {
+        "id": "EF_NEW_CROSSRIPPERSLASHER"
+    },
+    "1315": {
+        "id": "EF_NEW_CROSSRIPPERSLASHER_00"
+    },
+    "1316": {
+        "id": "EF_NEW_CROSSRIPPERSLASHER_01"
+    },
+    "1317": {
+        "id": "EF_NEW_CROSSRIPPERSLASHER_03"
+    },
+    "1318": {
+        "id": "EF_NEW_CROSSRIPPERSLASHER_05"
+    },
+    "1319": {
+        "id": "EF_NEW_CROSSRIPPERSLASHER_06"
+    },
+    "1320": {
+        "id": "EF_NEW_CROSSRIPPERSLASHER_07"
+    },
+    "1321": {
+        "id": "EF_NEW_CROSSRIPPERSLASHER_09"
+    },
+    "1322": {
+        "id": "EF_NEW_CROSSRIPPERSLASHER_11"
+    },
+    "1323": {
+        "id": "EF_NEW_TIGERCANNON"
+    },
+    "1324": {
+        "id": "EF_NEW_TRIANGLESHOT_ARROW"
+    },
+    "1325": {
+        "id": "EF_UNK_1325"
+    },
+    "1326": {
+        "id": "EF_UNK_1326"
+    },
+    "1327": {
+        "id": "EF_UNK_1327"
+    },
+    "1328": {
+        "id": "EF_UNK_1328"
+    },
+    "1329": {
+        "id": "EF_UNK_1329"
+    },
+    "1330": {
+        "id": "EF_UNK_1330"
+    },
+    "1331": {
+        "id": "EF_UNK_1331"
+    },
+    "1332": {
+        "id": "EF_UNK_1332"
+    },
+    "1333": {
+        "id": "EF_UNK_1333"
+    },
+    "1334": {
+        "id": "EF_UNK_1334"
+    },
+    "1335": {
+        "id": "EF_UNK_1335"
+    },
+    "1336": {
+        "id": "EF_UNK_1336"
+    },
+    "1337": {
+        "id": "EF_UNK_1337"
+    },
+    "1338": {
+        "id": "EF_UNK_1338"
+    },
+    "1339": {
+        "id": "EF_UNK_1339"
+    },
+    "1340": {
+        "id": "EF_UNK_1340"
+    },
+    "1341": {
+        "id": "EF_UNK_1341"
+    },
+    "1342": {
+        "id": "EF_UNK_1342"
+    },
+    "1343": {
+        "id": "EF_UNK_1343"
+    },
+    "1344": {
+        "id": "EF_UNK_1344"
+    },
+    "1345": {
+        "id": "EF_UNK_1345"
+    },
+    "1346": {
+        "id": "EF_UNK_1346"
+    },
+    "1347": {
+        "id": "EF_NEW_ARMSCANNON_01_UP"
+    },
+    "1348": {
+        "id": "EF_NEW_ARMSCANNON_01_DOWN"
+    },
+    "1349": {
+        "id": "EF_NEW_ARMSCANNON_05_UP"
+    },
+    "1350": {
+        "id": "EF_NEW_ARMSCANNON_05_DOWN"
+    },
+    "1351": {
+        "id": "EF_NEW_ARMSCANNON_07_UP"
+    },
+    "1352": {
+        "id": "EF_NEW_ARMSCANNON_07_DOWN"
+    },
+    "1353": {
+        "id": "EF_NEW_ARMSCANNON_11_UP"
+    },
+    "1354": {
+        "id": "EF_NEW_ARMSCANNON_11_DOWN"
+    },
+    "1355": {
+        "id": "EF_NEW_ARMSCANNON_EXPLOSION"
+    },
+    "1356": {
+        "id": "EF_NEW_ARMSCANNON_EXPLOSION_BOTTOM"
+    },
+    "1357": {
+        "id": "EF_NEW_CART_CANNON"
+    },
+    "1358": {
+        "id": "EF_NEW_CART_CANNON_EXPLOSION"
+    },
+    "1359": {
+        "id": "EF_NEW_CART_CANNON_EXPLOSION_BOTTOM"
+    },
+    "1360": {
+        "id": "EF_NEW_CART_CANNON_FIRE"
+    },
+    "1361": {
+        "id": "EF_NEW_CART_CANNON_FIRE_BOTTOM"
+    },
+    "1362": {
+        "id": "EF_QSCARABA_VISUAL"
+    },
+    "1363": {
+        "id": "EF_NEW_AXETORNADO"
+    },
+    "1364": {
+        "id": "EF_NEW_AXETORNADO_BOTTOM"
+    },
+    "1365": {
+        "id": "EF_NEW_CART_TORNADO"
+    },
+    "1366": {
+        "id": "EF_NEW_CART_TORNADO_BOTTOM"
+    },
+    "1367": {
+        "id": "EF_HELP_ANGEL"
+    },
+    "1368": {
+        "id": "EF_HELP_ANGEL_BOTTOM"
+    },
+    "1369": {
+        "id": "EF_NEW_BANISHINGPOINT_TARGET"
+    },
+    "1370": {
+        "id": "EF_NEW_BANISHINGPOINT_TARGET_BOTTOM"
+    },
+    "1371": {
+        "id": "EF_NEW_BANISHINGPOINT_CAST"
+    },
+    "1372": {
+        "id": "EF_NEW_BANISHINGPOINT_CAST_BOTTOM"
+    },
+    "1373": {
+        "id": "EF_NEW_BANISHINGPOINT_01"
+    },
+    "1374": {
+        "id": "EF_NEW_BANISHINGPOINT_05"
+    },
+    "1375": {
+        "id": "EF_NEW_BANISHINGPOINT_07"
+    },
+    "1376": {
+        "id": "EF_NEW_BANISHINGPOINT_11"
+    },
+    "1377": {
+        "id": "EF_VALKYRIE_WING"
+    },
+    "1378": {
+        "id": "EF_NEW_DRAGONBREATH_BOMB"
+    },
+    "1379": {
+        "id": "EF_NEW_DRAGONBREATH_BOMB_BOTTOM"
+    },
+    "1380": {
+        "id": "EF_NEW_DRAGONBREATH_01"
+    },
+    "1381": {
+        "id": "EF_NEW_DRAGONBREATH_05"
+    },
+    "1382": {
+        "id": "EF_NEW_DRAGONBREATH_07"
+    },
+    "1383": {
+        "id": "EF_NEW_DRAGONBREATH_11"
+    },
+    "1384": {
+        "id": "EF_NEW_ARMSCANNON_CAST"
+    },
+    "1385": {
+        "id": "EF_NEW_ARMSCANNON_CAST_BOTTOM"
+    },
+    "1386": {
+        "id": "EF_NEW_DRAGONBREATH_WATER_BOMB"
+    },
+    "1387": {
+        "id": "EF_NEW_DRAGONBREATH_WATER_BOMB_BOTTOM"
+    },
+    "1388": {
+        "id": "EF_NEW_DRAGONBREATH_WATER_01"
+    },
+    "1389": {
+        "id": "EF_NEW_DRAGONBREATH_WATER_05"
+    },
+    "1390": {
+        "id": "EF_NEW_DRAGONBREATH_WATER_07"
+    },
+    "1391": {
+        "id": "EF_NEW_DRAGONBREATH_WATER_11"
+    },
+    "1392": {
+        "id": "EF_NEW_COUNTER_SLASH"
+    },
+    "1393": {
+        "id": "EF_NEW_COUNTER_SLASH_BOTTOM"
+    },
+    "1394": {
+        "id": "EF_NEW_FATAL_MENACE"
+    },
+    "1395": {
+        "id": "EF_NEW_FATAL_MENACE_BOTTOM"
+    },
+    "1396": {
+        "id": "EF_NEW_FATAL_MENACE_CAST"
+    },
+    "1397": {
+        "id": "EF_NEW_FATAL_MENACE_CAST_BOTTOM"
+    },
+    "1398": {
+        "id": "EF_UNK_1398"
+    },
+    "1399": {
+        "id": "EF_NEW_HEAVENS_DRIVE"
+    },
+    "1400": {
+        "id": "EF_NEW_CANNON_SPEAR_12"
+    },
+    "1401": {
+        "id": "EF_NEW_CANNON_SPEAR_01"
+    },
+    "1402": {
+        "id": "EF_NEW_CANNON_SPEAR_03"
+    },
+    "1403": {
+        "id": "EF_NEW_CANNON_SPEAR_05"
+    },
+    "1404": {
+        "id": "EF_NEW_CANNON_SPEAR_06"
+    },
+    "1405": {
+        "id": "EF_NEW_CANNON_SPEAR_07"
+    },
+    "1406": {
+        "id": "EF_NEW_CANNON_SPEAR_09"
+    },
+    "1407": {
+        "id": "EF_NEW_CANNON_SPEAR_11"
+    },
+    "1408": {
+        "id": "EF_NEW_CANNON_SPEAR_BOTTOM"
+    },
+    "1409": {
+        "id": "EF_NEW_TRIPLEATTACK"
+    },
+    "1410": {
+        "id": "EF_NEW_BASICATTACK"
+    },
+    "1411": {
+        "id": "EF_NEW_CRITICALATTACK"
+    },
+    "1412": {
+        "id": "EF_NEW_RANGEDATTACK"
+    },
+    "1413": {
+        "id": "EF_NEW_COMET"
+    },
+    "1414": {
+        "id": "EF_NEW_COMET_BOTTOM"
+    },
+    "1415": {
+        "id": "EF_NEW_COMET_CAST_BOTTOM"
+    },
+    "1416": {
+        "id": "EF_NEW_COMET_SUB_EXP"
+    },
+    "1417": {
+        "id": "EF_NEW_COMET_SUB_EXP_BOTTOM"
+    },
+    "1418": {
+        "id": "EF_NEW_MOON_SLASH"
+    },
+    "1419": {
+        "id": "EF_C_AMDARAIS_EFFECT"
+    },
+    "1420": {
+        "id": "EF_NEW_GRANDCROSS"
+    },
+    "1421": {
+        "id": "EF_NEW_COMET_CAST"
+    },
+    "1422": {
+        "id": "EF_NEW_CART_CANNON_CAST"
+    },
+    "1423": {
+        "id": "EF_NEW_CART_CANNON_CAST_BOTTOM"
+    },
+    "1424": {
+        "id": "EF_NEW_RAYOFGENESIS"
+    },
+    "1425": {
+        "id": "EF_NEW_RAYOFGENESIS_CAST"
+    },
+    "1426": {
+        "id": "EF_NEW_RAYOFGENESIS_CAST_BOTTOM"
+    },
+    "1427": {
+        "id": "EF_NEW_RAYOFGENESIS_HIT"
+    },
+    "1428": {
+        "id": "EF_MINEFFECT_ADORAMUS"
+    },
+    "1429": {
+        "id": "EF_MINEFFECT_ADORAMUS_BOTTOM"
+    },
+    "1430": {
+        "id": "EF_MINEFFECT_TETRA_CAST"
+    },
+    "1431": {
+        "id": "EF_MINEFFECT_TETRA_CORE"
+    },
+    "1432": {
+        "id": "EF_MINEFFECT_TETRA_FIRE"
+    },
+    "1433": {
+        "id": "EF_MINEFFECT_TETRA_WATER"
+    },
+    "1434": {
+        "id": "EF_MINEFFECT_TETRA_WIND"
+    },
+    "1435": {
+        "id": "EF_MINEFFECT_TETRA_EARTH"
+    },
+    "1436": {
+        "id": "EF_MINEFFECT_TETRA_FIRE_BOTTOM"
+    },
+    "1437": {
+        "id": "EF_MINEFFECT_TETRA_WATER_BOTTOM"
+    },
+    "1438": {
+        "id": "EF_MINEFFECT_TETRA_WIND_BOTTOM"
+    },
+    "1439": {
+        "id": "EF_MINEFFECT_TETRA_EARTH_BOTTOM"
+    },
+    "1440": {
+        "id": "EF_MINEFFECT_TETRA_CORE_BOTTOM"
+    },
+    "1441": {
+        "id": "EF_MINEFFECT_CRIMSONROCK"
+    },
+    "1442": {
+        "id": "EF_MINEFFECT_CRIMSONROCK_BOTTOM"
+    },
+    "1443": {
+        "id": "EF_NEW_JACKFROST_00"
+    },
+    "1444": {
+        "id": "EF_NEW_JACKFROST_01"
+    },
+    "1445": {
+        "id": "EF_NEW_JACKFROST_02"
+    },
+    "1446": {
+        "id": "EF_NEW_JACKFROST_CAST"
+    },
+    "1447": {
+        "id": "EF_NEW_JACKFROST_RUNE"
+    },
+    "1448": {
+        "id": "EF_NEW_JACKFROST_ART"
+    },
+    "1449": {
+        "id": "EF_NEW_FROSTMISTY"
+    },
+    "1450": {
+        "id": "EF_MINEFFECT_DIAMONDDUST"
+    },
+    "1451": {
+        "id": "EF_MINEFFECT_DIAMONDDUST_BOTTOM"
+    },
+    "1452": {
+        "id": "EF_MINEFFECT_DIAMONDDUST_CAST"
+    },
+    "1453": {
+        "id": "EF_MINEFFECT_SECRAMENT"
+    },
+    "1454": {
+        "id": "EF_MINEFFECT_PSYCHICWAVE"
+    },
+    "1455": {
+        "id": "EF_MINEFFECT_PSYCHICWAVE_BOTTOM"
+    },
+    "1456": {
+        "id": "EF_MINEFFECT_PSYCHICWAVE_CAST"
+    },
+    "1457": {
+        "id": "EF_MINEFFECT_ARROWSTORM_00"
+    },
+    "1458": {
+        "id": "EF_MINEFFECT_ARROWSTORM_01"
+    },
+    "1459": {
+        "id": "EF_MINEFFECT_TRIANGLESHOT"
+    },
+    "1460": {
+        "id": "EF_MINEFFECT_TRIANGLESHOT_BOTTOM"
+    },
+    "1461": {
+        "id": "EF_MINEFFECT_RAMPAGEBLASTER"
+    },
+    "1462": {
+        "id": "EF_MINEFFECT_RAMPAGEBLASTER_BOTTOM"
+    },
+    "1463": {
+        "id": "EF_MINEFFECT_FEINTBOMB"
+    },
+    "1464": {
+        "id": "EF_MINEFFECT_FEINTBOMB_BOTTOM"
+    },
+    "1465": {
+        "id": "EF_NEW_EARTHGRAVE_VISUAL"
+    },
+    "1466": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_CAST"
+    },
+    "1467": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_01"
+    },
+    "1468": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_02"
+    },
+    "1469": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_03"
+    },
+    "1470": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_04"
+    },
+    "1471": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_05"
+    },
+    "1472": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_06"
+    },
+    "1473": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_07"
+    },
+    "1474": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_08"
+    },
+    "1475": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_09"
+    },
+    "1476": {
+        "id": "EF_MINEFFECT_ROLLINGCUTTER_10"
+    },
+    "1477": {
+        "id": "EF_MINEFFECT_CROSSRIPPERSLASHER"
+    },
+    "1478": {
+        "id": "EF_MINEFFECT_CROSSRIPPERSLASHER_12"
+    },
+    "1479": {
+        "id": "EF_MINEFFECT_CROSSRIPPERSLASHER_01"
+    },
+    "1480": {
+        "id": "EF_MINEFFECT_CROSSRIPPERSLASHER_03"
+    },
+    "1481": {
+        "id": "EF_MINEFFECT_CROSSRIPPERSLASHER_05"
+    },
+    "1482": {
+        "id": "EF_MINEFFECT_CROSSRIPPERSLASHER_06"
+    },
+    "1483": {
+        "id": "EF_MINEFFECT_CROSSRIPPERSLASHER_07"
+    },
+    "1484": {
+        "id": "EF_MINEFFECT_CROSSRIPPERSLASHER_09"
+    },
+    "1485": {
+        "id": "EF_MINEFFECT_CROSSRIPPERSLASHER_11"
+    },
+    "1486": {
+        "id": "EF_MINEFFECT_ARMSCANNON_01"
+    },
+    "1487": {
+        "id": "EF_MINEFFECT_ARMSCANNON_05"
+    },
+    "1488": {
+        "id": "EF_MINEFFECT_ARMSCANNON_07"
+    },
+    "1489": {
+        "id": "EF_MINEFFECT_ARMSCANNON_11"
+    },
+    "1490": {
+        "id": "EF_MINEFFECT_ARMSCANNON_EXPLOSION"
+    },
+    "1491": {
+        "id": "EF_MINEFFECT_ARMSCANNON_EXPLOSION_BOTTOM"
+    },
+    "1492": {
+        "id": "EF_MINEFFECT_ARMSCANNON_CAST"
+    },
+    "1493": {
+        "id": "EF_MINEFFECT_ARMSCANNON_CAST_BOTTOM"
+    },
+    "1494": {
+        "id": "EF_MINEFFECT_AXETORNADO"
+    },
+    "1495": {
+        "id": "EF_MINEFFECT_AXETORNADO_BOTTOM"
+    },
+    "1496": {
+        "id": "EF_MINEFFECT_CART_CANNON_EXPLOSION"
+    },
+    "1497": {
+        "id": "EF_MINEFFECT_CART_CANNON_EXPLOSION_BOTTOM"
+    },
+    "1498": {
+        "id": "EF_MINEFFECT_CART_CANNON_FIRE_BOTTOM"
+    },
+    "1499": {
+        "id": "EF_MINEFFECT_CART_CANNON_CAST"
+    },
+    "1500": {
+        "id": "EF_MINEFFECT_CART_CANNON_CAST_BOTTOM"
+    },
+    "1501": {
+        "id": "EF_MINEFFECT_CART_TORNADO"
+    },
+    "1502": {
+        "id": "EF_MINEFFECT_CART_TORNADO_BOTTOM"
+    },
+    "1503": {
+        "id": "EF_MINEFFECT_BANISHINGPOINT_TARGET"
+    },
+    "1504": {
+        "id": "EF_MINEFFECT_BANISHINGPOINT_TARGET_BOTTOM"
+    },
+    "1505": {
+        "id": "EF_MINEFFECT_BANISHINGPOINT_CAST"
+    },
+    "1506": {
+        "id": "EF_MINEFFECT_BANISHINGPOINT_CAST_BOTTOM"
+    },
+    "1507": {
+        "id": "EF_MINEFFECT_BANISHINGPOINT_01"
+    },
+    "1508": {
+        "id": "EF_MINEFFECT_BANISHINGPOINT_05"
+    },
+    "1509": {
+        "id": "EF_MINEFFECT_BANISHINGPOINT_07"
+    },
+    "1510": {
+        "id": "EF_MINEFFECT_BANISHINGPOINT_11"
+    },
+    "1511": {
+        "id": "EF_MINEFFECT_CANNON_SPEAR_12"
+    },
+    "1512": {
+        "id": "EF_MINEFFECT_CANNON_SPEAR_01"
+    },
+    "1513": {
+        "id": "EF_MINEFFECT_CANNON_SPEAR_03"
+    },
+    "1514": {
+        "id": "EF_MINEFFECT_CANNON_SPEAR_05"
+    },
+    "1515": {
+        "id": "EF_MINEFFECT_CANNON_SPEAR_06"
+    },
+    "1516": {
+        "id": "EF_MINEFFECT_CANNON_SPEAR_07"
+    },
+    "1517": {
+        "id": "EF_MINEFFECT_CANNON_SPEAR_09"
+    },
+    "1518": {
+        "id": "EF_MINEFFECT_CANNON_SPEAR_11"
+    },
+    "1519": {
+        "id": "EF_MINEFFECT_CANNON_SPEAR_BOTTOM"
+    },
+    "1520": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_BOMB"
+    },
+    "1521": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_01"
+    },
+    "1522": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_05"
+    },
+    "1523": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_07"
+    },
+    "1524": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_11"
+    },
+    "1525": {
+        "id": "EF_WHITEIMPRISON_STATE"
+    },
+    "1526": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_WATER_BOMB"
+    },
+    "1527": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_WATER_01"
+    },
+    "1528": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_WATER_05"
+    },
+    "1529": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_WATER_07"
+    },
+    "1530": {
+        "id": "EF_MINEFFECT_DRAGONBREATH_WATER_11"
+    },
+    "1531": {
+        "id": "EF_POK_THUNDER"
+    },
+    "1532": {
+        "id": "EF_MINEFFECT_TIGERCANNON"
+    },
+    "1533": {
+        "id": "EF_MINEFFECT_SEVERERAINSTORM_CAST"
+    },
+    "1534": {
+        "id": "EF_MINEFFECT_COMET"
+    },
+    "1535": {
+        "id": "EF_MINEFFECT_COMET_BOTTOM"
+    },
+    "1536": {
+        "id": "EF_MINEFFECT_COMET_CAST_BOTTOM"
+    },
+    "1537": {
+        "id": "EF_MINEFFECT_COMET_SUB_EXP"
+    },
+    "1538": {
+        "id": "EF_MINEFFECT_COMET_SUB_EXP_BOTTOM"
+    },
+    "1539": {
+        "id": "EF_MINEFFECT_COMET_CAST"
+    },
+    "1540": {
+        "id": "EF_MINEFFECT_JACKFROST_00"
+    },
+    "1541": {
+        "id": "EF_MINEFFECT_JACKFROST_01"
+    },
+    "1542": {
+        "id": "EF_MINEFFECT_JACKFROST_02"
+    },
+    "1543": {
+        "id": "EF_MINEFFECT_JACKFROST_CAST"
+    },
+    "1544": {
+        "id": "EF_MINEFFECT_JACKFROST_RUNE"
+    },
+    "1545": {
+        "id": "EF_NEW_MAGNUM_BREAK"
+    },
+    "1546": {
+        "id": "EF_NEW_POISONSMOKE_1"
+    },
+    "1547": {
+        "id": "EF_NEW_POISONSMOKE_2"
+    },
+    "1548": {
+        "id": "EF_NEW_POISONSMOKE_CAST"
+    },
+    "1549": {
+        "id": "EF_NEW_FEARBREEZE"
+    },
+    "1550": {
+        "id": "EF_NEW_HELLINFERNO"
+    },
+    "1551": {
+        "id": "EF_NEW_HELLINFERNO_BOTTOM"
+    },
+    "1552": {
+        "id": "EF_NEW_HELLINFERNO_CAST_BOTTOM"
+    },
+    "1553": {
+        "id": "EF_NEW_HELLINFERNO_SUB"
+    },
+    "1554": {
+        "id": "EF_NEW_HELLINFERNO_SUB_BOTTOM"
+    },
+    "1555": {
+        "id": "EF_EVILLAND"
+    },
+    "1556": {
+        "id": "EF_NEW_HEAL_BLUE"
+    },
+    "1557": {
+        "id": "EF_NEW_CLEARANCE"
+    },
+    "1558": {
+        "id": "EF_NEW_CLEARANCE_BOTTOM"
+    },
+    "1559": {
+        "id": "EF_NEW_CLEARANCE_CAST"
+    },
+    "1560": {
+        "id": "EF_NEW_HEAL_WHITE"
+    },
+    "1561": {
+        "id": "EF_NEW_VARETYRSPEAR"
+    },
+    "1562": {
+        "id": "EF_NEW_VARETYRSPEAR_BOTTOM"
+    },
+    "1563": {
+        "id": "EF_NEW_VARETYRSPEAR_CAST"
+    },
+    "1564": {
+        "id": "EF_NEW_VARETYRSPEAR_CAST_BOTTOM"
+    },
+    "1565": {
+        "id": "EF_NEW_HEAL_YELLOW"
+    },
+    "1566": {
+        "id": "EF_NEW_CROSSIMPACT"
+    },
+    "1567": {
+        "id": "EF_NEW_CROSSIMPACT_TARGET"
+    },
+    "1568": {
+        "id": "EF_NEW_CROSSIMPACT_HIT"
+    },
+    "1569": {
+        "id": "EF_NEW_REVERBERATION"
+    },
+    "1570": {
+        "id": "EF_NEW_FALLENEMPIRE"
+    },
+    "1571": {
+        "id": "EF_NEW_FALLENEMPIRE_BOTTOM"
+    },
+    "1572": {
+        "id": "EF_NEW_FALLENEMPIRE_HIT"
+    },
+    "1573": {
+        "id": "EF_NEW_GATEOFHELL_CAST"
+    },
+    "1574": {
+        "id": "EF_NEW_GATEOFHELL_TARGET"
+    },
+    "1575": {
+        "id": "EF_NEW_GATEOFHELL"
+    },
+    "1576": {
+        "id": "EF_NEW_HOWLINGOFLION"
+    },
+    "1577": {
+        "id": "EF_NEW_HOWLINGOFLION_BOTTOM"
+    },
+    "1578": {
+        "id": "EF_NEW_HOWLINGOFLION_CAST"
+    },
+    "1579": {
+        "id": "EF_NEW_HOWLINGOFLION_CAST_BOTTOM"
+    },
+    "1580": {
+        "id": "EF_NEW_HOWLINGOFLION_HIT"
+    },
+    "1581": {
+        "id": "EF_NEW_METALLICSOUND"
+    },
+    "1582": {
+        "id": "EF_NEW_METALLICSOUND_BOTTOM"
+    },
+    "1583": {
+        "id": "EF_NEW_METALLICSOUND_HIT"
+    },
+    "1584": {
+        "id": "EF_NEW_METALLICSOUND_LINE"
+    },
+    "1585": {
+        "id": "EF_NEW_REPRODUCE"
+    },
+    "1586": {
+        "id": "EF_NEW_REPRODUCE_BOTTOM"
+    },
+    "1587": {
+        "id": "EF_NEW_SOULEXPANSION_CAST"
+    },
+    "1588": {
+        "id": "EF_NEW_SOULEXPANSION_CAST_BOTTOM"
+    },
+    "1589": {
+        "id": "EF_NEW_SOULEXPANSION_LOOP"
+    },
+    "1590": {
+        "id": "EF_NEW_SOULEXPANSION_LOOP_BOTTOM"
+    },
+    "1591": {
+        "id": "EF_NEW_SOULEXPANSION_HIT"
+    },
+    "1592": {
+        "id": "EF_NEW_SOULEXPANSION_HIT_BOTTOM"
+    },
+    "1593": {
+        "id": "EF_NEW_REVERBERATION_HIT"
+    },
+    "1594": {
+        "id": "EF_NEW_REVERBERATION_NOTE"
+    },
+    "1595": {
+        "id": "EF_NEW_AROMAOIL"
+    },
+    "1596": {
+        "id": "EF_NEW_AROMAOIL_BOTTOM"
+    },
+    "1597": {
+        "id": "EF_NEW_BATHFOAM"
+    },
+    "1598": {
+        "id": "EF_NEW_BATHFOAM_BOTTOM"
+    },
+    "1599": {
+        "id": "EF_TETRA_VORTEX_CORE_REUSE"
+    },
+    "1600": {
+        "id": "EF_GUARD5"
+    },
+    "1601": {
+        "id": "EF_MAGIC_CIRCLE_1"
+    },
+    "1602": {
+        "id": "EF_BIO5_PLANT_GREEN"
+    },
+    "1603": {
+        "id": "EF_BIO5_PLANT_BLUE"
+    },
+    "1604": {
+        "id": "EF_BIO5_PLANT_YELLOW"
+    },
+    "1605": {
+        "id": "EF_BIO5_PLANT_WHITE"
+    },
+    "1606": {
+        "id": "EF_BIO5_PLANT_RED"
+    },
+    "1607": {
+        "id": "EF_GRADE_ENCHANT_INTRO"
+    },
+    "1608": {
+        "id": "EF_GRADE_ENCHANT_SUCCESS"
+    },
+    "1609": {
+        "id": "EF_GRADE_ENCHANT_FAILED"
+    },
+    "1610": {
+        "id": "EF_POK_MAGIC"
+    },
+    "1611": {
+        "id": "EF_BLUE_WAVE_1"
+    },
+    "1612": {
+        "id": "EF_BLUE_WAVE_2"
+    },
+    "1613": {
+        "id": "EF_BLUE_WAVE_3"
+    },
+    "1614": {
+        "id": "EF_RED_WAVE_1"
+    },
+    "1615": {
+        "id": "EF_RED_WAVE_2"
+    },
+    "1616": {
+        "id": "EF_RED_WAVE_3"
+    },
+    "1617": {
+        "id": "EF_BLACKBUBBLE_SMALL"
+    },
+    "1618": {
+        "id": "EF_BLACKBUBBLE_MIDIUM"
+    },
+    "1619": {
+        "id": "EF_BLACKBUBBLE_LARGE"
+    },
+    "1620": {
+        "id": "EF_NEW_WALLOFTHORN_CAST"
+    },
+    "1621": {
+        "id": "EF_NEW_WALLOFTHORN_CAST_BOTTOM"
+    },
+    "1622": {
+        "id": "EF_NEW_EARTHGRAVE_BOTTOM"
+    },
+    "1623": {
+        "id": "EF_NEW_EARTHGRAVE_HIT"
+    },
+    "1624": {
+        "id": "EF_NEW_IGNITIONBREAK"
+    },
+    "1625": {
+        "id": "EF_NEW_IGNITIONBREAK_BOTTOM"
+    },
+    "1626": {
+        "id": "EF_NEW_IGNITIONBREAK_CAST"
+    },
+    "1627": {
+        "id": "EF_NEW_JUDEX_CAST"
+    },
+    "1628": {
+        "id": "EF_NEW_JUDEX_CAST_BOTTOM"
+    },
+    "1629": {
+        "id": "EF_NEW_JUDEX_CAST_LOOP"
+    },
+    "1630": {
+        "id": "EF_NEW_JUDEX_CAST_LOOP_BOTTOM"
+    },
+    "1631": {
+        "id": "EF_NEW_JUDEX_TARGET"
+    },
+    "1632": {
+        "id": "EF_NEW_JUDEX_TARGET_BOTTOM"
+    },
+    "1633": {
+        "id": "EF_NEW_JUDEX_LIGHT"
+    },
+    "1634": {
+        "id": "EF_NEW_JUDEX_LIGHT_BOTTOM"
+    },
+    "1635": {
+        "id": "EF_NEW_CHAINLIGHTNING_CAST"
+    },
+    "1636": {
+        "id": "EF_NEW_CHAINLIGHTNING_CAST_BOTTOM"
+    },
+    "1637": {
+        "id": "EF_NEW_CHAINLIGHTNING_LOCKON"
+    },
+    "1638": {
+        "id": "EF_NEW_CHAINLIGHTNING_TARGET"
+    },
+    "1639": {
+        "id": "EF_NEW_MANDRAGORA"
+    },
+    "1640": {
+        "id": "EF_NEW_MANDRAGORA_BOTTOM"
+    },
+    "1641": {
+        "id": "EF_NEW_MANDRAGORA_CAST"
+    },
+    "1642": {
+        "id": "EF_NEW_SOUNDOFDESTRUCTION_CAST"
+    },
+    "1643": {
+        "id": "EF_NEW_SOUNDOFDESTRUCTION_CAST_BOTTOM"
+    },
+    "1644": {
+        "id": "EF_NEW_SOUNDOFDESTRUCTION_TARGET"
+    },
+    "1645": {
+        "id": "EF_NEW_AIMEDBOLT_01"
+    },
+    "1646": {
+        "id": "EF_NEW_AIMEDBOLT_05"
+    },
+    "1647": {
+        "id": "EF_NEW_AIMEDBOLT_07"
+    },
+    "1648": {
+        "id": "EF_NEW_AIMEDBOLT_11"
+    },
+    "1649": {
+        "id": "EF_NEW_AIMEDBOLT_CAST_BOTTOM"
+    },
+    "1650": {
+        "id": "EF_NEW_AIMEDBOLT_END"
+    },
+    "1651": {
+        "id": "EF_NEW_AIMEDBOLT_TARGET_LOOP"
+    },
+    "1652": {
+        "id": "EF_NEW_UNLIMIT"
+    },
+    "1653": {
+        "id": "EF_NEW_UNLIMIT_BOTTOM"
+    },
+    "1654": {
+        "id": "EF_NEW_EPICLESIS"
+    },
+    "1655": {
+        "id": "EF_NEW_EPICLESIS_AURA"
+    },
+    "1656": {
+        "id": "EF_NEW_EPICLESIS_CAST"
+    },
+    "1657": {
+        "id": "EF_NEW_AXEBOOMERANG"
+    },
+    "1658": {
+        "id": "EF_NEW_AXEBOOMERANG_CAST"
+    },
+    "1659": {
+        "id": "EF_NEW_AXEBOOMERANG_CAST_BOTTOM"
+    },
+    "1660": {
+        "id": "EF_NEW_AXEBOOMERANG_HIT"
+    },
+    "1661": {
+        "id": "EF_HACKANDSLASH"
+    },
+    "1662": {
+        "id": "EF_HACKANDSLASH_BOTTOM"
+    },
+    "1663": {
+        "id": "EF_HACKANDSLASH_HIT"
+    },
+    "1664": {
+        "id": "EF_NEW_SANCTUARY"
+    },
+    "1665": {
+        "id": "EF_NEW_SPELLFIST_FIRE"
+    },
+    "1666": {
+        "id": "EF_NEW_SPELLFIST_FIRE_BOTTOM"
+    },
+    "1667": {
+        "id": "EF_NEW_SPELLFIST_WATER"
+    },
+    "1668": {
+        "id": "EF_NEW_SPELLFIST_WATER_BOTTOM"
+    },
+    "1669": {
+        "id": "EF_NEW_SPELLFIST_WIND"
+    },
+    "1670": {
+        "id": "EF_STORMSLASH_1"
+    },
+    "1671": {
+        "id": "EF_STORMSLASH_2"
+    },
+    "1672": {
+        "id": "EF_STORMSLASH_3"
+    },
+    "1673": {
+        "id": "EF_STORMSLASH_4"
+    },
+    "1674": {
+        "id": "EF_STORMSLASH_5"
+    },
+    "1675": {
+        "id": "EF_NEW_CARTBOOST"
+    },
+    "1676": {
+        "id": "EF_NEW_CARTBOOST_BOTTOM"
+    },
+    "1677": {
+        "id": "EF_NEW_SAFETYWALL"
+    },
+    "1678": {
+        "id": "EF_NEW_SONICWAVE"
+    },
+    "1679": {
+        "id": "EF_NEW_OVERBRAND_01"
+    },
+    "1680": {
+        "id": "EF_NEW_OVERBRAND_03"
+    },
+    "1681": {
+        "id": "EF_NEW_OVERBRAND_05"
+    },
+    "1682": {
+        "id": "EF_NEW_OVERBRAND_06"
+    },
+    "1683": {
+        "id": "EF_NEW_OVERBRAND_07"
+    },
+    "1684": {
+        "id": "EF_NEW_OVERBRAND_09"
+    },
+    "1685": {
+        "id": "EF_NEW_OVERBRAND_11"
+    },
+    "1686": {
+        "id": "EF_NEW_OVERBRAND_12"
+    },
+    "1687": {
+        "id": "EF_NEW_OVERBRAND_CAST"
+    },
+    "1688": {
+        "id": "EF_NEW_OVERBRAND_CAST_BOTTOM"
+    },
+    "1689": {
+        "id": "EF_NEW_OVERBRAND_HIT"
+    },
+    "1690": {
+        "id": "EF_NEW_WINDCUTTER"
+    },
+    "1691": {
+        "id": "EF_NEW_WINDCUTTER_BOTTOM_01"
+    },
+    "1692": {
+        "id": "EF_NEW_WINDCUTTER_BOTTOM_05"
+    },
+    "1693": {
+        "id": "EF_NEW_WINDCUTTER_TARGET"
+    },
+    "1694": {
+        "id": "EF_SERVANTWEAPON"
+    },
+    "1695": {
+        "id": "EF_NEW_SERVANTWEAPON_HIT"
+    },
+    "1696": {
+        "id": "EF_NEW_SERVANTWEAPON_HIT_BOTTOM"
+    },
+    "1697": {
+        "id": "EF_NEW_SERVANTWEAPON_SHOOT_BOTTOM"
+    },
+    "1698": {
+        "id": "EF_NEW_POWERSWING_01"
+    },
+    "1699": {
+        "id": "EF_NEW_POWERSWING_05"
+    },
+    "1700": {
+        "id": "EF_NEW_POWERSWING_07"
+    },
+    "1701": {
+        "id": "EF_NEW_POWERSWING_11"
+    },
+    "1702": {
+        "id": "EF_NEW_POWERSWING_BOTTOM"
+    },
+    "1703": {
+        "id": "EF_NEW_VULCANARM"
+    },
+    "1704": {
+        "id": "EF_NEW_VULCANARM_BOTTOM"
+    },
+    "1705": {
+        "id": "EF_NEW_VULCANARM_SHOTHOLE"
+    },
+    "1706": {
+        "id": "EF_NEW_EARTHDRIVE"
+    },
+    "1707": {
+        "id": "EF_NEW_EARTHDRIVE_BOTTOM"
+    },
+    "1708": {
+        "id": "EF_NEW_EARTHDRIVE_TARGET"
+    },
+    "1709": {
+        "id": "EF_NEW_EARTHDRIVE_CAST"
+    },
+    "1710": {
+        "id": "EF_SERVANT_SIGN"
+    },
+    "1711": {
+        "id": "EF_SERVANT_SIGN_DOWN"
+    },
+    "1712": {
+        "id": "EF_SERVANT_SIGN_DOWN_BOTTOM"
+    },
+    "1713": {
+        "id": "EF_SERVANT_PHANTOM_DOWN"
+    },
+    "1714": {
+        "id": "EF_SERVANT_PHANTOM_HIT"
+    },
+    "1715": {
+        "id": "EF_SERVANT_PHANTOM_HIT_BOTTOM"
+    },
+    "1716": {
+        "id": "EF_SERVANT_PHANTOM_SUB"
+    },
+    "1717": {
+        "id": "EF_SERVANT_PHANTOM_SUB_BOTTOM"
+    },
+    "1718": {
+        "id": "EF_SERVANT_DEMOLITION_COLLECT"
+    },
+    "1719": {
+        "id": "EF_SERVANT_DEMOLITION_HIT"
+    },
+    "1720": {
+        "id": "EF_SERVANT_DEMOLITION_LEFTDOWN"
+    },
+    "1721": {
+        "id": "EF_SERVANT_DEMOLITION_RIGHTDOWN"
+    },
+    "1722": {
+        "id": "EF_DRAGONIC_AURA"
+    },
+    "1723": {
+        "id": "EF_DRAGONIC_AURA_BOTTOM"
+    },
+    "1724": {
+        "id": "EF_DRAGONIC_AURA_HIT"
+    },
+    "1725": {
+        "id": "EF_DRAGONIC_AURA_HIT_BOTTOM"
+    },
+    "1726": {
+        "id": "EF_DRAGONIC_AURA_BUFF"
+    },
+    "1727": {
+        "id": "EF_DRAGONIC_AURA_BUFF_BOTTOM"
+    },
+    "1728": {
+        "id": "EF_MADNESS_CRUSHER"
+    },
+    "1729": {
+        "id": "EF_MADNESS_CRUSHER_BOTTOM"
+    },
+    "1730": {
+        "id": "EF_NEW_AUTOSHADOWSPELL"
+    },
+    "1731": {
+        "id": "EF_NEW_AUTOSHADOWSPELL_BOTTOM"
+    },
+    "1732": {
+        "id": "EF_DESTRUCTIVE_HURRICANE"
+    },
+    "1733": {
+        "id": "EF_DESTRUCTIVE_HURRICANE_BOTTOM"
+    },
+    "1734": {
+        "id": "EF_DESTRUCTIVE_HURRICANE_CAST"
+    },
+    "1735": {
+        "id": "EF_DESTRUCTIVE_HURRICANE_CAST_BOTTOM"
+    },
+    "1736": {
+        "id": "EF_DESTRUCTIVE_HURRICANE_CLIMAX"
+    },
+    "1737": {
+        "id": "EF_DESTRUCTIVE_HURRICANE_HIT"
+    },
+    "1738": {
+        "id": "EF_DEADLY_PROJECTION_CAST"
+    },
+    "1739": {
+        "id": "EF_DEADLY_PROJECTION_CAST_BOTTOM"
+    },
+    "1740": {
+        "id": "EF_DEADLY_PROJECTION_HIT"
+    },
+    "1741": {
+        "id": "EF_DEADLY_PROJECTION"
+    },
+    "1742": {
+        "id": "EF_SOUL_VC_STRIKE_CAST"
+    },
+    "1743": {
+        "id": "EF_SOUL_VC_STRIKE_CAST_BOTTOM"
+    },
+    "1744": {
+        "id": "EF_SOUL_VC_STRIKE_HIT"
+    },
+    "1745": {
+        "id": "EF_ROCKDOWN"
+    },
+    "1746": {
+        "id": "EF_ROCKDOWN_BOTTOM"
+    },
+    "1747": {
+        "id": "EF_ROCKDOWN_CAST"
+    },
+    "1748": {
+        "id": "EF_ROCKDOWN_CAST_BOTTOM"
+    },
+    "1749": {
+        "id": "EF_ROCKDOWN_HIT"
+    },
+    "1750": {
+        "id": "EF_VIGOR_CAST"
+    },
+    "1751": {
+        "id": "EF_VIGOR_BUFF"
+    },
+    "1752": {
+        "id": "EF_UNK_1752"
+    },
+    "1753": {
+        "id": "EF_RAIN_OF_CRYSTAL"
+    },
+    "1754": {
+        "id": "EF_RAIN_OF_CRYSTAL_BOTTOM"
+    },
+    "1755": {
+        "id": "EF_STORM_CANNON"
+    },
+    "1756": {
+        "id": "EF_CRIMSONARROW"
+    },
+    "1757": {
+        "id": "EF_CRIMSON_ARROW_CAST"
+    },
+    "1758": {
+        "id": "EF_CRIMSON_ARROW_CAST_BOTTOM"
+    },
+    "1759": {
+        "id": "EF_CRIMSON_ARROW_HIT"
+    },
+    "1760": {
+        "id": "EF_VIOLENTQUAKE"
+    },
+    "1761": {
+        "id": "EF_VIOLENT_QUAKE_CAST"
+    },
+    "1762": {
+        "id": "EF_VIOLENT_QUAKE_CAST_BOTTOM"
+    },
+    "1763": {
+        "id": "EF_VIOLENT_QUAKE_HIT"
+    },
+    "1764": {
+        "id": "EF_NEW_CHARGINGPIERCE"
+    },
+    "1765": {
+        "id": "EF_NEW_CHARGINGPIERCE_CAST"
+    },
+    "1766": {
+        "id": "EF_NEW_CHARGINGPIERCE_CAST_BOTTOM"
+    },
+    "1767": {
+        "id": "EF_NEW_CHARGINGPIERCE_HIT"
+    },
+    "1768": {
+        "id": "EF_ASTRAL_STRIKE"
+    },
+    "1769": {
+        "id": "EF_ASTRAL_STRIKE_CAST"
+    },
+    "1770": {
+        "id": "EF_ASTRAL_STRIKE_CAST_BOTTOM"
+    },
+    "1771": {
+        "id": "EF_MYSTERY_ILLUSION"
+    },
+    "1772": {
+        "id": "EF_MYSTERY_ILLUSION_BOTTOM"
+    },
+    "1773": {
+        "id": "EF_MYSTERY_ILLUSION_CAST"
+    },
+    "1774": {
+        "id": "EF_MYSTERY_ILLUSION_CAST_BOTTOM"
+    },
+    "1775": {
+        "id": "EF_MYSTERY_ILLUSION_HIT"
+    },
+    "1776": {
+        "id": "EF_TORNADO_STORM"
+    },
+    "1777": {
+        "id": "EF_TORNADO_STORM_BOTTOM"
+    },
+    "1778": {
+        "id": "EF_TORNADO_STORM_CAST"
+    },
+    "1779": {
+        "id": "EF_TORNADO_STORM_CAST_BOTTOM"
+    },
+    "1780": {
+        "id": "EF_TORNADO_STORM_HIT"
+    },
+    "1781": {
+        "id": "EF_FROZEN_SLASH"
+    },
+    "1782": {
+        "id": "EF_FROZEN_SLASH_CAST"
+    },
+    "1783": {
+        "id": "EF_FROZEN_SLASH_CAST_BOTTOM"
+    },
+    "1784": {
+        "id": "EF_FROZEN_SLASH_HIT"
+    },
+    "1785": {
+        "id": "EF_FROZEN_SLASH_ICE_01"
+    },
+    "1786": {
+        "id": "EF_FROZEN_SLASH_ICE_02"
+    },
+    "1787": {
+        "id": "EF_FROZEN_SLASH_ICE_03"
+    },
+    "1788": {
+        "id": "EF_FROZEN_SLASH_ICE_04"
+    },
+    "1789": {
+        "id": "EF_FROZEN_SLASH_ICE_05"
+    },
+    "1790": {
+        "id": "EF_FROZEN_SLASH_ICE_06"
+    },
+    "1791": {
+        "id": "EF_FROZEN_SLASH_ICE_07"
+    },
+    "1792": {
+        "id": "EF_FROZEN_SLASH_ICE_08"
+    },
+    "1793": {
+        "id": "EF_VIOLENT_QUAKE_BOTTOM"
+    },
+    "1794": {
+        "id": "EF_ALL_BLOOM"
+    },
+    "1795": {
+        "id": "EF_ALL_BLOOM_BOTTOM"
+    },
+    "1796": {
+        "id": "EF_ALL_BLOOM_CAST"
+    },
+    "1797": {
+        "id": "EF_ALL_BLOOM_CAST_BOTTOM"
+    },
+    "1798": {
+        "id": "EF_UNK_1798"
+    },
+    "1799": {
+        "id": "EF_ALL_BLOOM_HIT"
+    },
+    "1800": {
+        "id": "EF_CLIMAX"
+    },
+    "1801": {
+        "id": "EF_CLIMAX_LIGHT"
+    },
+    "1802": {
+        "id": "EF_CLIMAX_CAST"
+    },
+    "1803": {
+        "id": "EF_CLIMAX_CAST_LOOP"
+    },
+    "1804": {
+        "id": "EF_FLORAL_FLARE_ROAD"
+    },
+    "1805": {
+        "id": "EF_FLORAL_FLARE_ROAD_CAST"
+    },
+    "1806": {
+        "id": "EF_FLORAL_FLARE_ROAD_CAST_BOTTOM"
+    },
+    "1807": {
+        "id": "EF_FLORAL_FLARE_ROAD_HIT"
+    },
+    "1808": {
+        "id": "EF_MEDIALE_VOTUM"
+    },
+    "1809": {
+        "id": "EF_MEDIALE_VOTUM_CAST"
+    },
+    "1810": {
+        "id": "EF_MEDIALE_VOTUM_LOOP"
+    },
+    "1811": {
+        "id": "EF_ARGUTUS_VITA"
+    },
+    "1812": {
+        "id": "EF_ARGUTUS_VITA_CAST"
+    },
+    "1813": {
+        "id": "EF_ARGUTUS_TELUM"
+    },
+    "1814": {
+        "id": "EF_ARGUTUS_TELUM_CAST"
+    },
+    "1815": {
+        "id": "EF_PRESENS_ACIES"
+    },
+    "1816": {
+        "id": "EF_PRESENS_ACIES_CAST"
+    },
+    "1817": {
+        "id": "EF_NEW_D_MACHINE"
+    },
+    "1818": {
+        "id": "EF_NEW_D_MACHINE_CAST"
+    },
+    "1819": {
+        "id": "EF_NEW_D_MACHINE_CAST_BOTTOM"
+    },
+    "1820": {
+        "id": "EF_NEW_D_MACHINE_START"
+    },
+    "1821": {
+        "id": "EF_NEW_D_MACHINE_END"
+    },
+    "1822": {
+        "id": "EF_ARBITRIUM_CAST"
+    },
+    "1823": {
+        "id": "EF_ARBITRIUM_CAST_BOTTOM"
+    },
+    "1824": {
+        "id": "EF_ARBITRIUM"
+    },
+    "1825": {
+        "id": "EF_ARBITRIUM_BOTTOM"
+    },
+    "1826": {
+        "id": "EF_ARBITRIUM_HIT"
+    },
+    "1827": {
+        "id": "EF_DANCING_KNIFE_CAST"
+    },
+    "1828": {
+        "id": "EF_DANCING_KNIFE_CAST_BOTTOM"
+    },
+    "1829": {
+        "id": "EF_DANCING_KNIFE"
+    },
+    "1830": {
+        "id": "EF_ABYSS_DAGGER_HIT_1830"
+    },
+    "1831": {
+        "id": "EF_NEW_REPARATIO_CAST"
+    },
+    "1832": {
+        "id": "EF_NEW_REPARATIO_CAST_BOTTOM"
+    },
+    "1833": {
+        "id": "EF_NEW_REPARATIO"
+    },
+    "1834": {
+        "id": "EF_NEW_REPARATIO_BOTTOM"
+    },
+    "1835": {
+        "id": "EF_NEW_REPARATIO_TARGET"
+    },
+    "1836": {
+        "id": "EF_NEW_REPARATIO_TARGET_BOTTOM"
+    },
+    "1837": {
+        "id": "EF_SAVAGE_IMPACT"
+    },
+    "1838": {
+        "id": "EF_ETERNAL_SLASH_HIT_1"
+    },
+    "1839": {
+        "id": "EF_A_MACHINE"
+    },
+    "1840": {
+        "id": "EF_A_MACHINE_CAST"
+    },
+    "1841": {
+        "id": "EF_UNK_1841"
+    },
+    "1842": {
+        "id": "EF_A_MACHINE_HIT"
+    },
+    "1843": {
+        "id": "EF_UNK_1843"
+    },
+    "1844": {
+        "id": "EF_UNK_1844"
+    },
+    "1845": {
+        "id": "EF_UNK_1845"
+    },
+    "1846": {
+        "id": "EF_EFFLIGO"
+    },
+    "1847": {
+        "id": "EF_EFFLIGO_BOTTOM"
+    },
+    "1848": {
+        "id": "EF_EFFLIGO_HIT"
+    },
+    "1849": {
+        "id": "EF_COMPETENTIA"
+    },
+    "1850": {
+        "id": "EF_COMPETENTIA_BOTTOM"
+    },
+    "1851": {
+        "id": "EF_UNK_1851"
+    },
+    "1852": {
+        "id": "EF_COMPETENTIA_LOOP"
+    },
+    "1853": {
+        "id": "EF_COMPETENTIA_LOOP_BOTTOM"
+    },
+    "1854": {
+        "id": "EF_CRYSTAL_IMPACT"
+    },
+    "1855": {
+        "id": "EF_CRYSTAL_IMPACT_BOTTOM"
+    },
+    "1856": {
+        "id": "EF_CRYSTAL_IMPACT_CAST"
+    },
+    "1857": {
+        "id": "EF_CRYSTAL_IMPACT_CAST_BOTTOM"
+    },
+    "1858": {
+        "id": "EF_CRYSTAL_IMPACT_HIT"
+    },
+    "1859": {
+        "id": "EF_CRYSTAL_IMPACT_BUFF"
+    },
+    "1860": {
+        "id": "EF_RELIGIO"
+    },
+    "1861": {
+        "id": "EF_RELIGIO_CAST"
+    },
+    "1862": {
+        "id": "EF_NEW_ENCHANTING_SHADOW"
+    },
+    "1863": {
+        "id": "EF_NEW_ENCHANTING_SHADOW_BOTTOM"
+    },
+    "1864": {
+        "id": "EF_FATAL_SHADOW_CROW"
+    },
+    "1865": {
+        "id": "EF_FATAL_SHADOW_CROW_BOTTOM"
+    },
+    "1866": {
+        "id": "EF_FATAL_SHADOW_CROW_HIT"
+    },
+    "1867": {
+        "id": "EF_SHADOW_EXCEED"
+    },
+    "1868": {
+        "id": "EF_SHADOW_EXCEED_CAST"
+    },
+    "1869": {
+        "id": "EF_DROPITEM_BLUE"
+    },
+    "1870": {
+        "id": "EF_DROPITEM_GREEN"
+    },
+    "1871": {
+        "id": "EF_DROPITEM_RED"
+    },
+    "1872": {
+        "id": "EF_NEW_PNEUMA"
+    },
+    "1873": {
+        "id": "EF_DEEP_BLIND_TRAP_CAST"
+    },
+    "1874": {
+        "id": "EF_DEEP_BLIND_TRAP"
+    },
+    "1875": {
+        "id": "EF_DEEP_BLIND_TRAP_HIT"
+    },
+    "1876": {
+        "id": "EF_NEW_SW_CAST"
+    },
+    "1877": {
+        "id": "EF_SWIFT_TRAP_CAST"
+    },
+    "1878": {
+        "id": "EF_SWIFT_TRAP"
+    },
+    "1879": {
+        "id": "EF_SWIFT_TRAP_HIT"
+    },
+    "1880": {
+        "id": "EF_SOLID_TRAP_CAST"
+    },
+    "1881": {
+        "id": "EF_SOLID_TRAP_CAST_BOTTOM"
+    },
+    "1882": {
+        "id": "EF_SOLID_TRAP"
+    },
+    "1883": {
+        "id": "EF_SOLID_TRAP_HIT"
+    },
+    "1884": {
+        "id": "EF_NEW_RUSH_QUAKE"
+    },
+    "1885": {
+        "id": "EF_NEW_RUSH_QUAKE_BOTTOM"
+    },
+    "1886": {
+        "id": "EF_NEW_RUSH_QUAKE_HIT"
+    },
+    "1887": {
+        "id": "EF_BENEDICTUM"
+    },
+    "1888": {
+        "id": "EF_BENEDICTUM_CAST"
+    },
+    "1889": {
+        "id": "EF_BENEDICTUM_CAST_BOTTOM"
+    },
+    "1890": {
+        "id": "EF_STRATUM_TREMOR_CAST"
+    },
+    "1891": {
+        "id": "EF_STRATUM_TREMOR_CAST_BOTTOM"
+    },
+    "1892": {
+        "id": "EF_STRATUM_TREMOR_HIT"
+    },
+    "1893": {
+        "id": "EF_STRATUM_TREMOR"
+    },
+    "1894": {
+        "id": "EF_STRATUM_TREMOR_BOTTOM"
+    },
+    "1895": {
+        "id": "EF_IMPACT_CRATER"
+    },
+    "1896": {
+        "id": "EF_IMPACT_CRATER_BOTTOM"
+    },
+    "1897": {
+        "id": "EF_UNK_1897"
+    },
+    "1898": {
+        "id": "EF_IMPACT_CRATER_HIT"
+    },
+    "1899": {
+        "id": "EF_WIND_SIGN"
+    },
+    "1900": {
+        "id": "EF_WIND_SIGN_LOOP"
+    },
+    "1901": {
+        "id": "EF_ABR_MOTHER_CAST"
+    },
+    "1902": {
+        "id": "EF_ABR_MOTHER"
+    },
+    "1903": {
+        "id": "EF_ABR_MOTHER_01"
+    },
+    "1904": {
+        "id": "EF_ABR_MOTHER_02"
+    },
+    "1905": {
+        "id": "EF_HAWK_RUSH"
+    },
+    "1906": {
+        "id": "EF_ABR_INFINITY"
+    },
+    "1907": {
+        "id": "EF_ABR_INFINITY_BOTTOM"
+    },
+    "1908": {
+        "id": "EF_ABR_INFINITY_CAST"
+    },
+    "1909": {
+        "id": "EF_ABR_INFINITY_HIT"
+    },
+    "1910": {
+        "id": "EF_ABR_INFINITY_RING"
+    },
+    "1911": {
+        "id": "EF_PETITIO"
+    },
+    "1912": {
+        "id": "EF_ETERNAL_SLASH"
+    },
+    "1913": {
+        "id": "EF_ETERNAL_SLASH_COUNT"
+    },
+    "1914": {
+        "id": "EF_ETERNAL_SLASH_HIT_2"
+    },
+    "1915": {
+        "id": "EF_NEW_D_CANNON"
+    },
+    "1916": {
+        "id": "EF_NEW_D_CANNON_CAST"
+    },
+    "1917": {
+        "id": "EF_NEW_D_CANNON_HIT"
+    },
+    "1918": {
+        "id": "EF_NEW_D_CANNON_ENTITY"
+    },
+    "1919": {
+        "id": "EF_FLAME_TRAP"
+    },
+    "1920": {
+        "id": "EF_UNK_1920"
+    },
+    "1921": {
+        "id": "EF_FLAME_TRAP_CAST"
+    },
+    "1922": {
+        "id": "EF_FLAME_TRAP_HIT"
+    },
+    "1923": {
+        "id": "EF_FLAME_TRAP_RING"
+    },
+    "1924": {
+        "id": "EF_NEW_DILECTIO_HEAL"
+    },
+    "1925": {
+        "id": "EF_NEW_DILECTIO_HEAL_CAST"
+    },
+    "1926": {
+        "id": "EF_NEW_DILECTIO_HEAL_CAST_BOTTOM"
+    },
+    "1927": {
+        "id": "EF_NEW_DILECTIO_HEAL_TARGET"
+    },
+    "1928": {
+        "id": "EF_NEW_DILECTIO_HEAL_TARGET_BOTTOM"
+    },
+    "1929": {
+        "id": "EF_NEW_PRAMEN_BOTTOM"
+    },
+    "1930": {
+        "id": "EF_NEW_PRAMEN_CAST"
+    },
+    "1931": {
+        "id": "EF_NEW_PRAMEN"
+    },
+    "1932": {
+        "id": "EF_NEW_PRAMEN_RING"
+    },
+    "1933": {
+        "id": "EF_NEW_POTENT_VENOM"
+    },
+    "1934": {
+        "id": "EF_NEW_BATTLE_W"
+    },
+    "1935": {
+        "id": "EF_NEW_BATTLE_W_CAST"
+    },
+    "1936": {
+        "id": "EF_NEW_BATTLE_W_BOTTOM"
+    },
+    "1937": {
+        "id": "EF_NEW_BATTLE_W_HIT"
+    },
+    "1938": {
+        "id": "EF_NEW_BATTLE_W_ENTITY"
+    },
+    "1939": {
+        "id": "EF_NEW_AXE_STOMP_HIT"
+    },
+    "1940": {
+        "id": "EF_NEW_AXE_STOMP_BOTTOM"
+    },
+    "1941": {
+        "id": "EF_NEW_AXE_STOMP"
+    },
+    "1942": {
+        "id": "EF_NEW_AXE_STOMP_12"
+    },
+    "1943": {
+        "id": "EF_NEW_AXE_STOMP_01"
+    },
+    "1944": {
+        "id": "EF_NEW_AXE_STOMP_03"
+    },
+    "1945": {
+        "id": "EF_NEW_AXE_STOMP_05"
+    },
+    "1946": {
+        "id": "EF_NEW_AXE_STOMP_06"
+    },
+    "1947": {
+        "id": "EF_NEW_AXE_STOMP_08"
+    },
+    "1948": {
+        "id": "EF_NEW_AXE_STOMP_09"
+    },
+    "1949": {
+        "id": "EF_NEW_AXE_STOMP_11"
+    },
+    "1950": {
+        "id": "EF_CRESCIVEBOLT_CAST"
+    },
+    "1951": {
+        "id": "EF_CRESCIVEBOLT"
+    },
+    "1952": {
+        "id": "EF_CRESCIVEBOLT_HIT"
+    },
+    "1953": {
+        "id": "EF_SHADOW_STAB"
+    },
+    "1954": {
+        "id": "EF_ETERNAL_SLASH_HIT"
+    },
+    "1955": {
+        "id": "EF_SHADOW_STAB_HIT2"
+    },
+    "1956": {
+        "id": "EF_UNK_1956"
+    },
+    "1957": {
+        "id": "EF_PNEUMATICUS_PROCELLA"
+    },
+    "1958": {
+        "id": "EF_PNEUMATICUS_PROCELLA_CAST"
+    },
+    "1959": {
+        "id": "EF_PNEUMATICUS_PROCELLA_RING"
+    },
+    "1960": {
+        "id": "EF_CALUMITYGALE"
+    },
+    "1961": {
+        "id": "EF_CALUMITYGALE_CAST"
+    },
+    "1962": {
+        "id": "EF_CALUMITYGALE_LOOP"
+    },
+    "1963": {
+        "id": "EF_SINCERE_FAITH_RING"
+    },
+    "1964": {
+        "id": "EF_SINCERE_FAITH"
+    },
+    "1965": {
+        "id": "EF_SINCERE_FAITH_BOTTOM"
+    },
+    "1966": {
+        "id": "EF_ABYSS_DAGGER"
+    },
+    "1967": {
+        "id": "EF_ABYSS_DAGGER_HIT"
+    },
+    "1968": {
+        "id": "EF_HAWK_BOOMERANG"
+    },
+    "1969": {
+        "id": "EF_HAWK_BOOMERANG_CAST"
+    },
+    "1970": {
+        "id": "EF_HAWK_BOOMERANG_HIT"
+    },
+    "1971": {
+        "id": "EF_HAWK_BOOMERANG_START"
+    },
+    "1972": {
+        "id": "EF_GALE_STORM_CAST"
+    },
+    "1973": {
+        "id": "EF_GALE_STORM"
+    },
+    "1974": {
+        "id": "EF_GALE_STORM_HIT"
+    },
+    "1975": {
+        "id": "EF_FIRST_FAITH_POWER"
+    },
+    "1976": {
+        "id": "EF_FIRST_FAITH_POWER_CAST"
+    },
+    "1977": {
+        "id": "EF_FIRST_FAITH_POWER_START"
+    },
+    "1978": {
+        "id": "EF_JUDGE"
+    },
+    "1979": {
+        "id": "EF_JUDGE_CAST"
+    },
+    "1980": {
+        "id": "EF_JUDGE_START"
+    },
+    "1981": {
+        "id": "EF_JUDGE_AURA"
+    },
+    "1982": {
+        "id": "EF_THIRD_EXOR_FLAME"
+    },
+    "1983": {
+        "id": "EF_THIRD_EXOR_FLAME_CAST"
+    },
+    "1984": {
+        "id": "EF_THIRD_EXOR_FLAME_START"
+    },
+    "1985": {
+        "id": "EF_THIRD_EXOR_FLAME_AURA"
+    },
+    "1986": {
+        "id": "EF_POWERFUL_FAITH_RING"
+    },
+    "1987": {
+        "id": "EF_POWERFUL_FAITH"
+    },
+    "1988": {
+        "id": "EF_OLEUM_SANCTUM"
+    },
+    "1989": {
+        "id": "EF_OLEUM_SANCTUM_BOTTOM"
+    },
+    "1990": {
+        "id": "EF_OLEUM_SANCTUM_HIT"
+    },
+    "1991": {
+        "id": "EF_OLEUM_SANCTUM_LOOP"
+    },
+    "1992": {
+        "id": "EF_INCREASING_ACTIVITY"
+    },
+    "1993": {
+        "id": "EF_INCREASING_ACTIVITY_CAST"
+    },
+    "1994": {
+        "id": "EF_INCREASING_ACTIVITY_CAST_BOTTOM"
+    },
+    "1995": {
+        "id": "EF_EXPLOSION_BLASTER"
+    },
+    "1996": {
+        "id": "EF_EXPLOSION_BLASTER_BOTTOM"
+    },
+    "1997": {
+        "id": "EF_EXPLOSION_BLASTER_HIT"
+    },
+    "1998": {
+        "id": "EF_FIRM_FAITH_RING"
+    },
+    "1999": {
+        "id": "EF_FIRM_FAITH"
+    },
+    "2000": {
+        "id": "EF_MYSTICSYMPHONY"
+    },
+    "2001": {
+        "id": "EF_MYSTICSYMPHONY_CAST"
+    },
+    "2002": {
+        "id": "EF_MYSTICSYMPHONY_NOTE"
+    },
+    "2003": {
+        "id": "EF_ACTIVITY_BURN"
+    },
+    "2004": {
+        "id": "EF_ACTIVITY_BURN_CAST"
+    },
+    "2005": {
+        "id": "EF_ACTIVITY_BURN_CAST_BOTTOM"
+    },
+    "2006": {
+        "id": "EF_KVASIRSONATA"
+    },
+    "2007": {
+        "id": "EF_KVASIRSONATA_CAST"
+    },
+    "2008": {
+        "id": "EF_KVASIRSONATA_CAST_BOTTOM"
+    },
+    "2009": {
+        "id": "EF_SERPENS_BOTTOM"
+    },
+    "2010": {
+        "id": "EF_SERPENS_CAST"
+    },
+    "2011": {
+        "id": "EF_SERPENS_CAST_BOTTOM"
+    },
+    "2012": {
+        "id": "EF_SERPENS_HIT"
+    },
+    "2013": {
+        "id": "EF_SERPENS_SHIELD"
+    },
+    "2014": {
+        "id": "EF_CHAIN_REACTION_SHOT_CAST"
+    },
+    "2015": {
+        "id": "EF_CHAIN_REACTION_SHOT_CAST_BOTTOM"
+    },
+    "2016": {
+        "id": "EF_ETERNAL_SLASH_HIT_3"
+    },
+    "2017": {
+        "id": "EF_CHAIN_REACTION_SHOT_HITSUB"
+    },
+    "2018": {
+        "id": "EF_CHAIN_REACTION_SHOT"
+    },
+    "2019": {
+        "id": "EF_DILUVIO_ICE"
+    },
+    "2020": {
+        "id": "EF_DILUVIO_ICE_BOTTOM"
+    },
+    "2021": {
+        "id": "EF_DILUVIO_CAST"
+    },
+    "2022": {
+        "id": "EF_DILUVIO_CAST_BOTTOM"
+    },
+    "2023": {
+        "id": "EF_DILUVIO_HIT"
+    },
+    "2024": {
+        "id": "EF_DILUVIO_ARMOR"
+    },
+    "2025": {
+        "id": "EF_SPELL_ENCHANTING"
+    },
+    "2026": {
+        "id": "EF_DIAMOND_STORM"
+    },
+    "2027": {
+        "id": "EF_DIAMOND_STORM_BOTTOM"
+    },
+    "2028": {
+        "id": "EF_DIAMOND_STORM_CAST"
+    },
+    "2029": {
+        "id": "EF_DIAMOND_STORM_CAST_BOTTOM"
+    },
+    "2030": {
+        "id": "EF_DIAMOND_STORM_HIT"
+    },
+    "2031": {
+        "id": "EF_VENOM_SWAMP_BOTTOM"
+    },
+    "2032": {
+        "id": "EF_VENOM_SWAMP_CAST"
+    },
+    "2033": {
+        "id": "EF_VENOM_SWAMP_CAST_BOTTOM"
+    },
+    "2034": {
+        "id": "EF_VENOM_SWAMP_HIT"
+    },
+    "2035": {
+        "id": "EF_ARDOR"
+    },
+    "2036": {
+        "id": "EF_ARDOR_BOTTOM"
+    },
+    "2037": {
+        "id": "EF_ARDOR_CAST"
+    },
+    "2038": {
+        "id": "EF_ARDOR_CAST_BOTTOM"
+    },
+    "2039": {
+        "id": "EF_ARDOR_HIT"
+    },
+    "2040": {
+        "id": "EF_ARDOR_FLAMEARMOR"
+    },
+    "2041": {
+        "id": "EF_LIGHTNING_LAND"
+    },
+    "2042": {
+        "id": "EF_LIGHTNING_LAND_BOTTOM"
+    },
+    "2043": {
+        "id": "EF_LIGHTNING_LAND_CAST"
+    },
+    "2044": {
+        "id": "EF_LIGHTNING_LAND_CAST_BOTTOM"
+    },
+    "2045": {
+        "id": "EF_LIGHTNING_LAND_HIT"
+    },
+    "2046": {
+        "id": "EF_ROSEBLOSSOM_CAST"
+    },
+    "2047": {
+        "id": "EF_ROSEBLOSSOM_CAST_BOTTOM"
+    },
+    "2048": {
+        "id": "EF_ROSEBLOSSOM_HIT"
+    },
+    "2049": {
+        "id": "EF_ROSEBLOSSOM_ROSE"
+    },
+    "2050": {
+        "id": "EF_ROSEBLOSSOM_SHOT"
+    },
+    "2051": {
+        "id": "EF_FIRST_BRAND"
+    },
+    "2052": {
+        "id": "EF_FIRST_BRAND_AURA"
+    },
+    "2053": {
+        "id": "EF_FIRST_BRAND_HIT"
+    },
+    "2054": {
+        "id": "EF_FIRST_BRAND_START"
+    },
+    "2055": {
+        "id": "EF_CONFLAGRATION"
+    },
+    "2056": {
+        "id": "EF_CONFLAGRATION_BOTTOM"
+    },
+    "2057": {
+        "id": "EF_CONFLAGRATION_CAST"
+    },
+    "2058": {
+        "id": "EF_CONFLAGRATION_CAST_BOTTOM"
+    },
+    "2059": {
+        "id": "EF_CONFLAGRATION_HIT"
+    },
+    "2060": {
+        "id": "EF_SOUND_BLEND"
+    },
+    "2061": {
+        "id": "EF_SOUND_BLEND_CAST"
+    },
+    "2062": {
+        "id": "EF_SOUND_BLEND_CAST_BOTTOM"
+    },
+    "2063": {
+        "id": "EF_SOUND_BLEND_RED"
+    },
+    "2064": {
+        "id": "EF_METALLIC_FURY"
+    },
+    "2065": {
+        "id": "EF_JAWAII_SERENADE"
+    },
+    "2066": {
+        "id": "EF_JAWAII_SERENADE_CAST"
+    },
+    "2067": {
+        "id": "EF_JAWAII_SERENADE_CAST_BOTTOM"
+    },
+    "2068": {
+        "id": "EF_PRONMARCH"
+    },
+    "2069": {
+        "id": "EF_PRONMARCH_CAST"
+    },
+    "2070": {
+        "id": "EF_PRONMARCH_CAST_BOTTOM"
+    },
+    "2071": {
+        "id": "EF_RHYTHMSHOOTING_CAST"
+    },
+    "2072": {
+        "id": "EF_RHYTHMSHOOTING_CAST_BOTTOM"
+    },
+    "2073": {
+        "id": "EF_RHYTHMSHOOTING_HIT"
+    },
+    "2074": {
+        "id": "EF_RHYTHMSHOOTING_SHOT"
+    },
+    "2075": {
+        "id": "EF_NIFLHEIM"
+    },
+    "2076": {
+        "id": "EF_NIFLHEIM_CAST"
+    },
+    "2077": {
+        "id": "EF_UNK_2077"
+    },
+    "2078": {
+        "id": "EF_SECOND_FAITH"
+    },
+    "2079": {
+        "id": "EF_SECOND_FAITH_AURA"
+    },
+    "2080": {
+        "id": "EF_SECOND_FAITH_HIT"
+    },
+    "2081": {
+        "id": "EF_SECOND_FAITH_START"
+    },
+    "2082": {
+        "id": "EF_SECOND_JUDGEMENT"
+    },
+    "2083": {
+        "id": "EF_SECOND_FLAME"
+    },
+    "2084": {
+        "id": "EF_SECOND_FLAME_BOTTOM"
+    },
+    "2085": {
+        "id": "EF_THIRD_FLAME_BOMB"
+    },
+    "2086": {
+        "id": "EF_THIRD_FLAME_BOMB_BOTTOM"
+    },
+    "2087": {
+        "id": "EF_ABYSS_STRIKE"
+    },
+    "2088": {
+        "id": "EF_ABYSS_STRIKE_BOTTOM"
+    },
+    "2089": {
+        "id": "EF_ABYSS_STRIKE_CAST"
+    },
+    "2090": {
+        "id": "EF_ABYSS_STRIKE_CAST_BOTTOM"
+    },
+    "2091": {
+        "id": "EF_ABYSS_STRIKE_GROUND"
+    },
+    "2092": {
+        "id": "EF_ABYSS_STRIKE_GROUND_BOTTOM"
+    },
+    "2093": {
+        "id": "EF_ABYSS_STRIKE_HIT"
+    },
+    "2094": {
+        "id": "EF_MASSIVE_FLAME_BLASTER"
+    },
+    "2095": {
+        "id": "EF_MASSIVE_FLAME_BLASTER_HIT"
+    },
+    "2096": {
+        "id": "EF_MASSIVE_FLAME_BLASTER_HIT_BOTTOM"
+    },
+    "2097": {
+        "id": "EF_THIRD_CONSECRATION"
+    },
+    "2098": {
+        "id": "EF_PROCELLA"
+    },
+    "2099": {
+        "id": "EF_PROCELLA_BOTTOM"
+    },
+    "2100": {
+        "id": "EF_PROCELLA_CAST"
+    },
+    "2101": {
+        "id": "EF_PROCELLA_CAST_BOTTOM"
+    },
+    "2102": {
+        "id": "EF_PROCELLA_HIT"
+    },
+    "2103": {
+        "id": "EF_PROCELLA_STORM"
+    },
+    "2104": {
+        "id": "EF_TERREMOTUS"
+    },
+    "2105": {
+        "id": "EF_TERREMOTUS_CAST"
+    },
+    "2106": {
+        "id": "EF_TERREMOTUS_CAST_BOTTOM"
+    },
+    "2107": {
+        "id": "EF_TERREMOTUS_HIT"
+    },
+    "2108": {
+        "id": "EF_TERREMOTUS_PROTECT"
+    },
+    "2109": {
+        "id": "EF_UNK_2109"
+    },
+    "2110": {
+        "id": "EF_FROM_THE_ABYSS"
+    },
+    "2111": {
+        "id": "EF_ABYSS_STRIKE_HIT_2"
+    },
+    "2112": {
+        "id": "EF_THIRD_PUNISH"
+    },
+    "2113": {
+        "id": "EF_THIRD_PUNISH_BOTTOM"
+    },
+    "2114": {
+        "id": "EF_FRENZY_SHOT"
+    },
+    "2115": {
+        "id": "EF_FRENZY_SHOT_HIT"
+    },
+    "2116": {
+        "id": "EF_GEF_NOCTURN"
+    },
+    "2117": {
+        "id": "EF_GEF_NOCTURN_CAST"
+    },
+    "2118": {
+        "id": "EF_GEF_NOCTURN_CAST_BOTTOM"
+    },
+    "2119": {
+        "id": "EF_ROKI_CAPRICCIO"
+    },
+    "2120": {
+        "id": "EF_ROKI_CAPRICCIO_CAST"
+    },
+    "2121": {
+        "id": "EF_ROKI_CAPRICCIO_CAST_BOTTOM"
+    },
+    "2122": {
+        "id": "EF_MUSICAL_INTERLUDE"
+    },
+    "2123": {
+        "id": "EF_MUSICAL_INTERLUDE_CAST"
+    },
+    "2124": {
+        "id": "EF_AIN_RHAPSODY"
+    },
+    "2125": {
+        "id": "EF_AIN_RHAPSODY_CAST"
+    },
+    "2126": {
+        "id": "EF_ABYSS_SLAYER"
+    },
+    "2127": {
+        "id": "EF_ABYSS_SLAYER_CAST"
+    },
+    "2128": {
+        "id": "EF_ABYSS_SLAYER_CAST_BOTTOM"
+    },
+    "2129": {
+        "id": "EF_ABYSS_SQUARE"
+    },
+    "2130": {
+        "id": "EF_ABYSS_SQUARE_BOTTOM"
+    },
+    "2131": {
+        "id": "EF_ABYSS_DAGGER_HIT_2"
+    },
+    "2132": {
+        "id": "EF_DEFT_STAB"
+    },
+    "2133": {
+        "id": "EF_TERRA_DRIVE"
+    },
+    "2134": {
+        "id": "EF_TERRA_DRIVE_BOTTOM"
+    },
+    "2135": {
+        "id": "EF_TERRA_DRIVE_CAST"
+    },
+    "2136": {
+        "id": "EF_TERRA_DRIVE_CAST_BOTTOM"
+    },
+    "2137": {
+        "id": "EF_TERRA_DRIVE_HIT"
+    },
+    "2138": {
+        "id": "EF_ELEMENTAL_BUSTER_CAST"
+    },
+    "2139": {
+        "id": "EF_ELEMENTAL_BUSTER_FIRE"
+    },
+    "2140": {
+        "id": "EF_ELEMENTAL_BUSTER_FIRE_BOTTOM"
+    },
+    "2141": {
+        "id": "EF_ELEMENTAL_BUSTER_FIRE_HIT"
+    },
+    "2142": {
+        "id": "EF_ELEMENTAL_BUSTER_LAND"
+    },
+    "2143": {
+        "id": "EF_ELEMENTAL_BUSTER_LAND_BOTTOM"
+    },
+    "2144": {
+        "id": "EF_ELEMENTAL_BUSTER_LAND_HIT"
+    },
+    "2145": {
+        "id": "EF_ELEMENTAL_BUSTER_POISON"
+    },
+    "2146": {
+        "id": "EF_ELEMENTAL_BUSTER_POISON_BOTTOM"
+    },
+    "2147": {
+        "id": "EF_ELEMENTAL_BUSTER_POISON_HIT"
+    },
+    "2148": {
+        "id": "EF_ELEMENTAL_BUSTER_WATER"
+    },
+    "2149": {
+        "id": "EF_ELEMENTAL_BUSTER_WATER_BOTTOM"
+    },
+    "2150": {
+        "id": "EF_ELEMENTAL_BUSTER_WATER_HIT"
+    },
+    "2151": {
+        "id": "EF_ELEMENTAL_BUSTER_WIND"
+    },
+    "2152": {
+        "id": "EF_ELEMENTAL_BUSTER_WIND_BOTTOM"
+    },
+    "2153": {
+        "id": "EF_ELEMENTAL_BUSTER_WIND_HIT"
+    },
+    "2154": {
+        "id": "EF_UNLUCKY_RUSH"
+    },
+    "2155": {
+        "id": "EF_UNLUCKY_RUSH_CAST"
+    },
+    "2156": {
+        "id": "EF_ABYSS_DAGGER_HIT_3"
+    },
+    "2157": {
+        "id": "EF_OVERSLASH"
+    },
+    "2158": {
+        "id": "EF_OVERSLASH_BOTTOM"
+    },
+    "2159": {
+        "id": "EF_OVERSLASH_CAST"
+    },
+    "2160": {
+        "id": "EF_OVERSLASH_HIT"
+    },
+    "2161": {
+        "id": "EF_ADVANCED_PROTECTION"
+    },
+    "2162": {
+        "id": "EF_ADVANCED_PROTECTION_BOTTOM"
+    },
+    "2163": {
+        "id": "EF_ADVANCED_PROTECTION_CAST"
+    },
+    "2164": {
+        "id": "EF_ADVANCED_PROTECTION_CAST_BOTTOM"
+    },
+    "2165": {
+        "id": "EF_CROSS_RAIN"
+    },
+    "2166": {
+        "id": "EF_CROSS_RAIN_BOTTOM"
+    },
+    "2167": {
+        "id": "EF_CROSS_RAIN_CAST"
+    },
+    "2168": {
+        "id": "EF_CROSS_RAIN_CAST_BOTTOM"
+    },
+    "2169": {
+        "id": "EF_GUARD_STANCE"
+    },
+    "2170": {
+        "id": "EF_GUARD_STANCE_CAST"
+    },
+    "2171": {
+        "id": "EF_GUARD_STANCE_CAST_BOTTOM"
+    },
+    "2172": {
+        "id": "EF_ATTACK_STANCE"
+    },
+    "2173": {
+        "id": "EF_ATTACK_STANCE_CAST"
+    },
+    "2174": {
+        "id": "EF_ATTACK_STANCE_CAST_BOTTOM"
+    },
+    "2175": {
+        "id": "EF_GRAND_JUDGEMENT"
+    },
+    "2176": {
+        "id": "EF_GRAND_JUDGEMENT_BOTTOM"
+    },
+    "2177": {
+        "id": "EF_GRAND_JUDGEMENT_BUFF"
+    },
+    "2178": {
+        "id": "EF_GRAND_JUDGEMENT_CAST"
+    },
+    "2179": {
+        "id": "EF_GRAND_JUDGEMENT_CAST_BOTTOM"
+    },
+    "2180": {
+        "id": "EF_HOLY_SHIELD_CAST"
+    },
+    "2181": {
+        "id": "EF_HOLY_SHIELD"
+    },
+    "2182": {
+        "id": "EF_HOLY_SHIELD_LOOP"
+    },
+    "2183": {
+        "id": "EF_SHIELD_SHOOTING"
+    },
+    "2184": {
+        "id": "EF_SHIELD_SHOOTING_CAST"
+    },
+    "2185": {
+        "id": "EF_SHIELD_SHOOTING_HIT"
+    },
+    "2186": {
+        "id": "EF_THE_W_PROTECTION"
+    },
+    "2187": {
+        "id": "EF_THE_W_PROTECTION_CAST"
+    },
+    "2188": {
+        "id": "EF_GUARDIANSHIELD"
+    },
+    "2189": {
+        "id": "EF_GUARDIANSHIELD_BOTTOM"
+    },
+    "2190": {
+        "id": "EF_GUARDIANSHIELD_SUB"
+    },
+    "2191": {
+        "id": "EF_JUDGEMENT_CROSS"
+    },
+    "2192": {
+        "id": "EF_JUDGEMENT_CROSS_BOTTOM"
+    },
+    "2193": {
+        "id": "EF_JUDGEMENT_CROSS_CAST"
+    },
+    "2194": {
+        "id": "EF_JUDGEMENT_CROSS_CAST_BOTTOM"
+    },
+    "2195": {
+        "id": "EF_JUDGEMENT_CROSS_SHOT"
+    },
+    "2196": {
+        "id": "EF_REBOUND_SHIELD"
+    },
+    "2197": {
+        "id": "EF_REBOUND_SHIELD_BOTTOM"
+    },
+    "2198": {
+        "id": "EF_REBOUND_SHIELD_CAST"
+    },
+    "2199": {
+        "id": "EF_REBOUND_SHIELD_CAST_BOTTOM"
+    },
+    "2200": {
+        "id": "EF_ULTIMATESACRIFICE"
+    },
+    "2201": {
+        "id": "EF_ULTIMATESACRIFICE_BOTTOM"
+    },
+    "2202": {
+        "id": "EF_ULTIMATESACRIFICE_SHINE"
+    },
+    "2203": {
+        "id": "EF_UNK_2203"
+    },
+    "2204": {
+        "id": "EF_ACIDIFIED_ZONE_FIRE_CAST"
+    },
+    "2205": {
+        "id": "EF_ACIDIFIED_ZONE_FIRE_CAST_BOTTOM"
+    },
+    "2206": {
+        "id": "EF_ACIDIFIED_ZONE_FIRE"
+    },
+    "2207": {
+        "id": "EF_ACIDIFIED_ZONE_FIRE_HIT"
+    },
+    "2208": {
+        "id": "EF_ACIDIFIED_ZONE_FIRE_START"
+    },
+    "2209": {
+        "id": "EF_ACIDIFIED_ZONE_FIRE_START_BOTTOM"
+    },
+    "2210": {
+        "id": "EF_ACIDIFIED_ZONE_FIRE_LOOP"
+    },
+    "2211": {
+        "id": "EF_ACIDIFIED_ZONE_FIRE_LOOP_BOTTOM"
+    },
+    "2212": {
+        "id": "EF_ACIDIFIED_ZONE_WATER_CAST"
+    },
+    "2213": {
+        "id": "EF_ACIDIFIED_ZONE_WATER_CAST_BOTTOM"
+    },
+    "2214": {
+        "id": "EF_ACIDIFIED_ZONE_WATER"
+    },
+    "2215": {
+        "id": "EF_ACIDIFIED_ZONE_WATER_HIT"
+    },
+    "2216": {
+        "id": "EF_ACIDIFIED_ZONE_WATER_START"
+    },
+    "2217": {
+        "id": "EF_ACIDIFIED_ZONE_WATER_START_BOTTOM"
+    },
+    "2218": {
+        "id": "EF_ACIDIFIED_ZONE_WATER_LOOP"
+    },
+    "2219": {
+        "id": "EF_ACIDIFIED_ZONE_WATER_LOOP_BOTTOM"
+    },
+    "2220": {
+        "id": "EF_ACIDIFIED_ZONE_WIND_CAST"
+    },
+    "2221": {
+        "id": "EF_ACIDIFIED_ZONE_WIND_CAST_BOTTOM"
+    },
+    "2222": {
+        "id": "EF_ACIDIFIED_ZONE_WIND"
+    },
+    "2223": {
+        "id": "EF_ACIDIFIED_ZONE_WIND_HIT"
+    },
+    "2224": {
+        "id": "EF_ACIDIFIED_ZONE_WIND_START"
+    },
+    "2225": {
+        "id": "EF_ACIDIFIED_ZONE_WIND_START_BOTTOM"
+    },
+    "2226": {
+        "id": "EF_ACIDIFIED_ZONE_WIND_LOOP"
+    },
+    "2227": {
+        "id": "EF_ACIDIFIED_ZONE_WIND_LOOP_BOTTOM"
+    },
+    "2228": {
+        "id": "EF_ACIDIFIED_ZONE_GROUND_CAST"
+    },
+    "2229": {
+        "id": "EF_ACIDIFIED_ZONE_GROUND_CAST_BOTTOM"
+    },
+    "2230": {
+        "id": "EF_ACIDIFIED_ZONE_GROUND"
+    },
+    "2231": {
+        "id": "EF_ACIDIFIED_ZONE_GROUND_HIT"
+    },
+    "2232": {
+        "id": "EF_ACIDIFIED_ZONE_GROUND_START"
+    },
+    "2233": {
+        "id": "EF_ACIDIFIED_ZONE_GROUND_START_BOTTOM"
+    },
+    "2234": {
+        "id": "EF_ACIDIFIED_ZONE_GROUND_LOOP"
+    },
+    "2235": {
+        "id": "EF_ACIDIFIED_ZONE_GROUND_LOOP_BOTTOM"
+    },
+    "2236": {
+        "id": "EF_HELLTREE_CAST"
+    },
+    "2237": {
+        "id": "EF_HELLTREE_CAST_BOTTOM"
+    },
+    "2238": {
+        "id": "EF_HELLTREE_DUSTY"
+    },
+    "2239": {
+        "id": "EF_HELLTREE_HOWLING"
+    },
+    "2240": {
+        "id": "EF_RESEARCH_REPORT_RING"
+    },
+    "2241": {
+        "id": "EF_RESEARCH_REPORT"
+    },
+    "2242": {
+        "id": "EF_RESEARCH_REPORT_CAST"
+    },
+    "2243": {
+        "id": "EF_RESEARCH_REPORT_CAST_BOTTOM"
+    },
+    "2244": {
+        "id": "EF_STATE_LASSITUDE"
+    },
+    "2245": {
+        "id": "EF_STATE_SWOONING"
+    },
+    "2246": {
+        "id": "EF_STATE_HOLYFLAME"
+    },
+    "2247": {
+        "id": "EF_WOODEN_WARRIOR_CAST"
+    },
+    "2248": {
+        "id": "EF_WOODEN_WARRIOR_CAST_BOTTOM"
+    },
+    "2249": {
+        "id": "EF_WOODEN_WARRIOR_RING"
+    },
+    "2250": {
+        "id": "EF_WOODEN_WARRIOR_ATTACK"
+    },
+    "2251": {
+        "id": "EF_WOODEN_WARRIOR_ATTACK_HIT"
+    },
+    "2252": {
+        "id": "EF_WOODEN_WARRIOR_THROWROCK"
+    },
+    "2253": {
+        "id": "EF_WOODEN_WARRIOR_THROWROCK_HIT"
+    },
+    "2254": {
+        "id": "EF_WOODEN_FAIRY_CAST"
+    },
+    "2255": {
+        "id": "EF_WOODEN_FAIRY_RING"
+    },
+    "2256": {
+        "id": "EF_WOODEN_FAIRY_CAST_BOTTOM"
+    },
+    "2257": {
+        "id": "EF_WOODEN_FAIRY_DUSTY"
+    },
+    "2258": {
+        "id": "EF_SERPENS_DEEP_POISONING"
+    },
+    "2259": {
+        "id": "EF_SERPENS_DEEP_POISONING_BOTTOM"
+    },
+    "2260": {
+        "id": "EF_DILUVIO_COLD_FORCE"
+    },
+    "2261": {
+        "id": "EF_DILUVIO_COLD_FORCE_BOTTOM"
+    },
+    "2262": {
+        "id": "EF_ARDOR_FLAMETECHNIC"
+    },
+    "2263": {
+        "id": "EF_ARDOR_FLAMETECHNIC_BOTTOM"
+    },
+    "2264": {
+        "id": "EF_PROCELLA_GRACE_BREEZE"
+    },
+    "2265": {
+        "id": "EF_PROCELLA_GRACE_BREEZE_BOTTOM"
+    },
+    "2266": {
+        "id": "EF_TERREMOTUS_EARTH_CARE"
+    },
+    "2267": {
+        "id": "EF_TERREMOTUS_EARTH_CARE_BOTTOM"
+    },
+    "2268": {
+        "id": "EF_STATE_LIGHTNINGSTRIKE"
+    },
+    "2269": {
+        "id": "EF_STATE_CONFLAGRATION"
+    },
+    "2270": {
+        "id": "EF_STATE_FROSTBITE"
+    },
+    "2271": {
+        "id": "EF_STATE_FROSTBITE_FINISH"
+    },
+    "2272": {
+        "id": "EF_FROSTBITE_SCREEN"
+    },
+    "2273": {
+        "id": "EF_STATE_CRYSTALLIZATION"
+    },
+    "2274": {
+        "id": "EF_STATE_DEADLYPOISON"
+    },
+    "2275": {
+        "id": "EF_LEVEL4TH"
+    },
+    "2276": {
+        "id": "EF_LEVEL4TH_SUB"
+    },
+    "2277": {
+        "id": "EF_UNK_2277"
+    },
+    "2278": {
+        "id": "EF_UNK_2278"
+    },
+    "2279": {
+        "id": "EF_THIRD_CONSECRATION_BOTTOM"
+    },
+    "2280": {
+        "id": "EF_SERVANT_SIGN_BOTTOM"
+    },
+    "2281": {
+        "id": "EF_UNK_2281"
+    },
+    "2282": {
+        "id": "EF_UNK_2282"
+    },
+    "2283": {
+        "id": "EF_UNK_2283"
+    },
+    "2284": {
+        "id": "EF_UNK_2284"
+    },
+    "2285": {
+        "id": "EF_UNK_2285"
+    },
+    "2286": {
+        "id": "EF_UNK_2286"
+    },
+    "2287": {
+        "id": "EF_UNK_2287"
+    },
+    "2288": {
+        "id": "EF_STATUS_CRATE_UP"
+    },
+    "2289": {
+        "id": "EF_STATUS_CRATE_DOWN"
+    },
+    "2290": {
+        "id": "EF_STATUS_HPLUS_UP"
+    },
+    "2291": {
+        "id": "EF_STATUS_HPLUS_DOWN"
+    },
+    "2292": {
+        "id": "EF_STATUS_MRES_UP"
+    },
+    "2293": {
+        "id": "EF_STATUS_MRES_DOWN"
+    },
+    "2294": {
+        "id": "EF_STATUS_PATK_UP"
+    },
+    "2295": {
+        "id": "EF_STATUS_PATK_DOWN"
+    },
+    "2296": {
+        "id": "EF_STATUS_RES_UP"
+    },
+    "2297": {
+        "id": "EF_STATUS_RES_DOWN"
+    },
+    "2298": {
+        "id": "EF_STATUS_SMATK_UP"
+    },
+    "2299": {
+        "id": "EF_STATUS_SMATK_DOWN"
+    },
+    "2300": {
+        "id": "EF_STATUS_PATK_SMATK_UP"
+    },
+    "2301": {
+        "id": "EF_UNK_2301"
+    },
+    "2302": {
+        "id": "EF_NPC_KILLING_AURA"
+    },
+    "2303": {
+        "id": "EF_NPC_KILLING_AURA_END"
+    },
+    "2304": {
+        "id": "EF_NPC_KILLING_AURA_HIT"
+    },
+    "2305": {
+        "id": "EF_NPC_CURSE_OF_RED_CUBE"
+    },
+    "2306": {
+        "id": "EF_NPC_CURSE_OF_BLUE_CUBE"
+    },
+    "2307": {
+        "id": "EF_UNK_2307"
+    },
+    "2308": {
+        "id": "EF_NPC_CANE_OF_EVIL_EYE"
+    },
+    "2309": {
+        "id": "EF_UNK_2309"
+    },
+    "2310": {
+        "id": "EF_UNK_2310"
+    },
+    "2311": {
+        "id": "EF_UI_ENCHANT_INTRO_YELLOW"
+    },
+    "2312": {
+        "id": "EF_UI_ENCHANT_SUCCESS"
+    },
+    "2313": {
+        "id": "EF_UI_ENCHANT_FAIL"
+    },
+    "2314": {
+        "id": "EF_UI_ENCHANT_INTRO_BLUE"
+    },
+    "2315": {
+        "id": "EF_UI_LEVELUP_SUCCESS"
+    },
+    "2316": {
+        "id": "EF_UI_LEVELUP_FAIL"
+    },
+    "2317": {
+        "id": "EF_UI_ENCHANT_INTRO_GREEN"
+    },
+    "2318": {
+        "id": "EF_UI_RESET_SUCCESS"
+    },
+    "2319": {
+        "id": "EF_UI_RESET_FAIL"
+    },
+    "2320": {
+        "id": "EF_TOXIN_OF_MANDARA_BOMB"
+    },
+    "2321": {
+        "id": "EF_TOXIN_OF_MANDARA_BOMB_BOTTOM"
+    },
+    "2322": {
+        "id": "EF_TOXIN_OF_MANDARA_SHOCK"
+    },
+    "2323": {
+        "id": "EF_NEEDLE_STINGER"
+    },
+    "2324": {
+        "id": "EF_NEEDLE_STINGER_BOTTOM"
+    },
+    "2325": {
+        "id": "EF_NEEDLE_STINGER_HIT"
+    },
+    "2326": {
+        "id": "EF_ABSOLUTE_ZEPHYR"
+    },
+    "2327": {
+        "id": "EF_ABSOLUTE_ZEPHYR_BOTTOM"
+    },
+    "2328": {
+        "id": "EF_ABSOLUTE_ZEPHYR_HIT"
+    },
+    "2329": {
+        "id": "EF_TWISTER_CUTTER"
+    },
+    "2330": {
+        "id": "EF_TWISTER_CUTTER_HIT"
+    },
+    "2331": {
+        "id": "EF_HEILIGE_PFERD"
+    },
+    "2332": {
+        "id": "EF_HEILIGE_PFERD_BOTTOM"
+    },
+    "2333": {
+        "id": "EF_HEILIGE_PFERD_CAST"
+    },
+    "2334": {
+        "id": "EF_GOLDENE_TONE"
+    },
+    "2335": {
+        "id": "EF_GLANZEN_SPIES"
+    },
+    "2336": {
+        "id": "EF_GLANZEN_SPIES_HIT"
+    },
+    "2337": {
+        "id": "EF_BLAZING_AND_FURIOUS"
+    },
+    "2338": {
+        "id": "EF_THE_ONE_FIGHTER_RISES"
+    },
+    "2339": {
+        "id": "EF_THE_ONE_FIGHTER_RISES_BOTTOM"
+    },
+    "2340": {
+        "id": "EF_TEMPERING"
+    },
+    "2341": {
+        "id": "EF_BLAST_FORGE"
+    },
+    "2342": {
+        "id": "EF_BLAST_FORGE_HIT"
+    },
+    "2343": {
+        "id": "EF_UNK_2343"
+    },
+    "2344": {
+        "id": "EF_UNK_2344"
+    },
+    "2345": {
+        "id": "EF_UNK_2345"
+    },
+    "2346": {
+        "id": "EF_POK_94"
+    },
+    "2347": {
+        "id": "EF_POK_95"
+    },
+    "2348": {
+        "id": "EF_SKE_TWINKLING_GALAXY"
+    },
+    "2349": {
+        "id": "EF_UNK_2349"
+    },
+    "2350": {
+        "id": "EF_SKE_STAR_CANNON"
+    },
+    "2351": {
+        "id": "EF_NW_GRENADES_DROPPING"
+    },
+    "2352": {
+        "id": "EF_SS_FUUMASHOUAKU"
+    },
+    "2353": {
+        "id": "EF_UNK_2353"
+    },
+    "2354": {
+        "id": "EF_NW_MISSION_BOMBARD"
+    },
+    "2355": {
+        "id": "EF_UNK_2355"
+    },
+    "2356": {
+        "id": "EF_POK_96"
+    },
+    "2357": {
+        "id": "EF_POK_97"
+    },
+    "2358": {
+        "id": "EF_POK_98"
+    },
+    "2359": {
+        "id": "EF_POK_99"
+    },
+    "2360": {
+        "id": "EF_POK_100"
+    },
+    "2361": {
+        "id": "EF_POK_101"
+    },
+    "2362": {
+        "id": "EF_POK_102"
+    },
+    "2363": {
+        "id": "EF_POK_103"
+    },
+    "2364": {
+        "id": "EF_POK_104"
+    },
+    "2365": {
+        "id": "EF_POK_105"
+    },
+    "2366": {
+        "id": "EF_HN_JUPITEL_THUNDER_STORM"
+    },
+    "2367": {
+        "id": "EF_BEGINSPELL_RING_YELLOW"
+    },
+    "2368": {
+        "id": "EF_BEGINSPELL_SWIRL"
+    },
+    "2369": {
+        "id": "EF_BEGINSPELL_RING_WHITE"
+    },
+    "2370": {
+        "id": "EF_UNK_2370"
+    },
+    "2371": {
+        "id": "EF_TETRA_VORTEX_WATER_SUB_2"
+    },
+    "2372": {
+        "id": "EF_TETRA_VORTEX_EARTH_SUB_2"
+    },
+    "2373": {
+        "id": "EF_VOLCANO_BLACK"
+    },
+    "2374": {
+        "id": "EF_CHANGE_SIZE"
+    },
+    "2375": {
+        "id": "EF_UNK_2375"
+    },
+    "2376": {
+        "id": "EF_NPC_20TH_CRYSTAL_S"
+    },
+    "2377": {
+        "id": "EF_NPC_20TH_CRYSTAL_M"
+    },
+    "2378": {
+        "id": "EF_NPC_20TH_CRYSTAL_L"
+    },
+    "2379": {
+        "id": "EF_NPC_GATE_GREEN_1"
+    },
+    "2380": {
+        "id": "EF_NPC_GATE_PURPLE_1"
+    },
+    "2381": {
+        "id": "EF_NPC_GATE_RED_1"
+    },
+    "2382": {
+        "id": "EF_20TH_FIREWORK"
+    },
+    "2383": {
+        "id": "EF_NPC_GATE_GREEN_2"
+    },
+    "2384": {
+        "id": "EF_NPC_GATE_PURPLE_2"
+    },
+    "2385": {
+        "id": "EF_NPC_GATE_RED_2"
+    },
+    "2386": {
+        "id": "EF_NPC_GATE_GREEN_3"
+    },
+    "2387": {
+        "id": "EF_NPC_GATE_PURPLE_3"
+    },
+    "2388": {
+        "id": "EF_NPC_GATE_RED_3"
+    },
+    "2389": {
+        "id": "EF_NPC_GATE_SKYBLUE"
+    },
+    "2390": {
+        "id": "EF_UNK_2390"
+    },
+    "2391": {
+        "id": "EF_UNK_2391"
+    },
+    "2392": {
+        "id": "EF_UNK_2392"
+    },
+    "2393": {
+        "id": "EF_UNK_2393"
+    },
+    "2394": {
+        "id": "EF_SERPENT_SHADOW"
+    },
+    "2395": {
+        "id": "EF_RUNE_ACTIVE_FINISH"
+    },
+    "2396": {
+        "id": "EF_RUNESET_ACTIVE"
+    },
+    "2397": {
+        "id": "EF_RUNESET_UPGRADE_SUCCESS"
+    },
+    "2398": {
+        "id": "EF_RUNESET_UPGRADE_FAIL"
+    },
+    "2399": {
+        "id": "EF_RUNE_BROKEN"
+    },
+    "2400": {
+        "id": "EF_UNK_2400"
+    },
+    "2401": {
+        "id": "EF_ALPHA_DOWN_ANIM"
+    },
+    "2402": {
+        "id": "EF_GLOW_BLACK"
+    },
+    "2403": {
+        "id": "EF_NEW_BATTLE_W_HIT_2"
+    },
+    "2404": {
+        "id": "EF_UNK_2404"
+    },
+    "2405": {
+        "id": "EF_NEW_PRAMEN_REUSE"
+    },
+    "2406": {
+        "id": "EF_THE_W_PROTECTION_REUSE"
+    },
+    "2407": {
+        "id": "EF_ELEMENTAL_BUSTER_FIRE_REUSE"
+    },
+    "2408": {
+        "id": "EF_DESTRUCTIVE_HURRICANE_BOTTOM_REUSE"
+    },
+    "2409": {
+        "id": "EF_CRYSTAL_IMPACT_BOTTOM_REUSE"
+    },
+    "2410": {
+        "id": "EF_NEW_JUDEX_TARGET_REUSE"
+    },
+    "2411": {
+        "id": "EF_UNK_2411"
+    },
+    "2412": {
+        "id": "EF_UNK_2412"
+    },
+    "2413": {
+        "id": "EF_UNK_2413"
+    },
+    "2414": {
+        "id": "EF_UNK_2414"
+    },
+    "2415": {
+        "id": "EF_UNK_2415"
+    },
+    "2416": {
+        "id": "EF_ABC_CHASING_LINE"
+    },
+    "2417": {
+        "id": "EF_ABC_CROSSIMPACT_LINE"
+    },
+    "2418": {
+        "id": "EF_UNK_2418"
+    },
+    "2419": {
+        "id": "EF_UNK_2419"
+    },
+    "2420": {
+        "id": "EF_VIOLEN_HIT"
+    },
+    "2421": {
+        "id": "EF_RUNE_SLOT_SMALL"
+    },
+    "2422": {
+        "id": "EF_RUNE_SLOT_BIG"
+    },
+    "2423": {
+        "id": "EF_UNK_2423"
+    },
+    "2424": {
+        "id": "EF_C_AURA_OF_GHOST_S"
+    },
+    "2425": {
+        "id": "EF_WH_WILD_WALK"
+    },
+    "2426": {
+        "id": "EF_FORCE_ANIM_27"
+    },
+    "2427": {
+        "id": "EF_HEAL_BLUE_2"
+    },
+    "2428": {
+        "id": "EF_ATQUE_POENITENTIA"
+    },
+    "2429": {
+        "id": "EF_PERM_FROST_OBLIVION"
+    },
+    "2430": {
+        "id": "EF_C_GUIDE_OF_DEAD_TEXT"
+    },
+    "2431": {
+        "id": "EF_C_MEDJED_TEXT"
+    },
+    "2432": {
+        "id": "EF_UNK_2432"
+    },
+    "2433": {
+        "id": "EF_UNK_2433"
+    },
+    "2434": {
+        "id": "EF_UNK_2434"
+    },
+    "2435": {
+        "id": "EF_UNK_2435"
+    },
+    "2436": {
+        "id": "EF_RG_COIN_BLUE"
+    },
+    "2437": {
+        "id": "EF_RG_COIN_BLUE_2"
+    },
+    "2438": {
+        "id": "EF_UNK_2438"
+    },
+    "2439": {
+        "id": "EF_CRUEL_BITE_LINE"
+    },
+    "2440": {
+        "id": "EF_UNK_2440"
+    },
+    "2441": {
+        "id": "EF_UNK_2441"
+    },
+    "2442": {
+        "id": "EF_QUILL_SPEAR_LINE"
+    },
+    "2443": {
+        "id": "EF_C_2025ROSFESTA"
+    },
+    "2444": {
+        "id": "EF_UNK_2444"
+    },
+    "2445": {
+        "id": "EF_UNK_2445"
+    },
+    "2446": {
+        "id": "EF_UNK_2446"
+    },
+    "2447": {
+        "id": "EF_UNK_2447"
+    },
+    "2448": {
+        "id": "EF_UNK_2448"
+    },
+    "2449": {
+        "id": "EF_UNK_2449"
+    },
+    "2450": {
+        "id": "EF_UNK_2450"
+    },
+    "2451": {
+        "id": "EF_UNK_2451"
+    },
+    "2452": {
+        "id": "EF_UNK_2452"
+    },
+    "2453": {
+        "id": "EF_UNK_2453"
+    },
+    "2454": {
+        "id": "EF_UNK_2454"
+    },
+    "2455": {
+        "id": "EF_UNK_2455"
+    },
+    "2456": {
+        "id": "EF_UNK_2456"
+    },
+    "2457": {
+        "id": "EF_UNK_2457"
+    },
+    "2458": {
+        "id": "EF_S_BEELZEBUB_WING"
+    },
+    "2460": {
+        "id": "EF_DK_SERVANTWEAPON"
+    },
+    "2461": {
+        "id": "EF_DK_CHARGINGPIERCE"
+    },
+    "2462": {
+        "id": "EF_IG_CROSS_RAIN"
+    },
+    "2463": {
+        "id": "EF_UNK_2463"
+    },
+    "2464": {
+        "id": "EF_UNK_2464"
+    },
+    "2465": {
+        "id": "EF_UNK_2465"
+    },
+    "2466": {
+        "id": "EF_KR_CHOP_CHOP"
+    },
+    "2467": {
+        "id": "EF_SHC_SHADOW_EXCEED"
+    },
+    "2468": {
+        "id": "EF_UNK_2468"
+    },
+    "2469": {
+        "id": "EF_UNK_2469"
+    },
+    "2470": {
+        "id": "EF_UNK_2470"
+    },
+    "2471": {
+        "id": "EF_UNK_2471"
+    },
+    "2472": {
+        "id": "EF_UNK_2472"
+    },
+    "2473": {
+        "id": "EF_UNK_2473"
+    },
+    "2474": {
+        "id": "EF_UNK_2474"
+    },
+    "2477": {
+        "id": "EF_UNK_2477"
+    },
+    "2478": {
+        "id": "EF_UNK_2478"
+    },
+    "2479": {
+        "id": "EF_UNK_2479"
+    },
+    "2480": {
+        "id": "EF_UNK_2480"
+    },
+    "2481": {
+        "id": "EF_UNK_2481"
+    },
+    "2482": {
+        "id": "EF_UNK_2482"
+    },
+    "2483": {
+        "id": "EF_UNK_2483"
+    }
+}

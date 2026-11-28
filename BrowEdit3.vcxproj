@@ -52,6 +52,7 @@
     <ClCompile Include="browedit\components\LubRenderer.cpp" />
     <ClCompile Include="browedit\components\LubSkyMap.cpp" />
     <ClCompile Include="browedit\components\LubWindRenderer.cpp" />
+    <ClCompile Include="browedit\components\RagEffects.cpp" />
     <ClCompile Include="browedit\components\Rsm.cpp" />
     <ClCompile Include="browedit\components\RsmRenderer.cpp" />
     <ClCompile Include="browedit\components\Rsw.cpp" />
@@ -60,6 +61,7 @@
     <ClCompile Include="browedit\components\Rsw.Model.cpp" />
     <ClCompile Include="browedit\components\Rsw.Object.cpp" />
     <ClCompile Include="browedit\components\Rsw.Sound.cpp" />
+    <ClCompile Include="browedit\components\RswEffectRenderer.cpp" />
     <ClCompile Include="browedit\components\SkyMapRenderer.cpp" />
     <ClCompile Include="browedit\components\Str.cpp" />
     <ClCompile Include="browedit\components\StrRenderer.cpp" />
@@ -109,9 +111,10 @@
     <ClCompile Include="browedit\windows\LightmapSettingsWindow.cpp" />
     <ClCompile Include="browedit\windows\MenuBar.cpp" />
     <ClCompile Include="browedit\windows\ObjectEditTools.cpp" />
+    <ClCompile Include="browedit\windows\ObjectPicker.cpp" />
     <ClCompile Include="browedit\windows\ObjectPropertiesWindow.cpp" />
-    <ClCompile Include="browedit\windows\ObjectSelectWindow.cpp" />
     <ClCompile Include="browedit\windows\ObjectTreeWindow.cpp" />
+    <ClCompile Include="browedit\windows\ObjectWindowObject.cpp" />
     <ClCompile Include="browedit\windows\OpenMapWindow.cpp" />
     <ClCompile Include="browedit\windows\ShadowEditWindow.cpp" />
     <ClCompile Include="browedit\windows\SkyMapEditWindow.cpp" />
@@ -230,10 +233,12 @@
     <ClInclude Include="browedit\components\LubRenderer.h" />
     <ClInclude Include="browedit\components\LubSkyMap.h" />
     <ClInclude Include="browedit\components\LubWindRenderer.h" />
+    <ClInclude Include="browedit\components\RagEffects.h" />
     <ClInclude Include="browedit\components\Renderer.h" />
     <ClInclude Include="browedit\components\Rsm.h" />
     <ClInclude Include="browedit\components\RsmRenderer.h" />
     <ClInclude Include="browedit\components\Rsw.h" />
+    <ClInclude Include="browedit\components\RswEffectRenderer.h" />
     <ClInclude Include="browedit\components\SkyMapRenderer.h" />
     <ClInclude Include="browedit\components\Str.h" />
     <ClInclude Include="browedit\components\StrRenderer.h" />
@@ -279,6 +284,12 @@
     <ClInclude Include="browedit\util\ResourceManager.h" />
     <ClInclude Include="browedit\util\Tree.h" />
     <ClInclude Include="browedit\util\Util.h" />
+    <ClInclude Include="browedit\windows\ObjectPicker.h" />
+    <ClInclude Include="browedit\windows\ObjectPickerAll.h" />
+    <ClInclude Include="browedit\windows\ObjectPickerLub.h" />
+    <ClInclude Include="browedit\windows\ObjectPickerRswEffect.h" />
+    <ClInclude Include="browedit\windows\ObjectPickerStr.h" />
+    <ClInclude Include="browedit\windows\ObjectWindowObject.h" />
     <ClInclude Include="lib\grflib\grf.h" />
     <ClInclude Include="lib\grflib\grfcrypt.h" />
     <ClInclude Include="lib\grflib\grfsupport.h" />
@@ -477,6 +488,8 @@
     <None Include="data\shaders\outline.vs" />
     <None Include="data\shaders\rsm.fs" />
     <None Include="data\shaders\rsm.vs" />
+    <None Include="data\shaders\rsweffect.fs" />
+    <None Include="data\shaders\rsweffect.vs" />
     <None Include="data\shaders\simple.fs" />
     <None Include="data\shaders\simple.vs" />
     <None Include="data\shaders\water.fs" />

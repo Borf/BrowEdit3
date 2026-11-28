@@ -15,6 +15,7 @@ enum class RendererDrawPriority {
 	Gat,
 	Water,
 	LubWind,
+	RswEffects,
 	Lub,
 	Str,
 	Billboard,

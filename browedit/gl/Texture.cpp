@@ -106,60 +106,73 @@ namespace gl
 				return;
 			}
 
-			util::imageDitherAndPinkRemove(fileName, data, width, height);
-
-			int imWidth = width;
-			int imHeight = height;
-
-			if (powerOfTwo) {
-				// Get power-of-two dimensions.
-				potWidth = 1;
-				while (potWidth < imWidth)
-					potWidth <<= 1;
-
-				potHeight = 1;
-				while (potHeight < imHeight)
-					potHeight <<= 1;
-
-				if (potWidth != imWidth || potHeight != imHeight)
-				{
-					unsigned char* padded = new unsigned char[potWidth * potHeight * 4]();
-
-					for (int y = 0; y < imHeight; ++y)
-					{
-						memcpy(padded + y * potWidth * 4, data + y * imWidth * 4, imWidth * 4);
-					}
-
-					stbi_image_free(data);
-					data = padded;
-					imWidth = potWidth;
-					imHeight = potHeight;
-				}
-			}
-
-			if (ids == nullptr)
-			{
-				frameCount = 1;
-				ids = new GLuint[1];
-				glGenTextures(frameCount, ids);
-			}
-			glBindTexture(GL_TEXTURE_2D, ids[0]);
-			glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA, imWidth, imHeight, 0, GL_RGBA, GL_UNSIGNED_BYTE, data);
+			reload(data, GL_RGBA);
 			stbi_image_free(data);
-			//std::cout << "Texture: loaded " << fileName << std::endl;;
-			glGenerateMipmap(GL_TEXTURE_2D);
-			glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, defaultEnableMipmap ? GL_LINEAR_MIPMAP_LINEAR : GL_LINEAR);
-			glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
-
-			// RSM2 animated textures use GL_REPEAT
-			// Default textures use GL_CLAMP_TO_EDGE
-			// So either option defined is incorrect, but it's easier to just use GL_REPEAT. Normally, textures don't get past the [0..1] range.
-			glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT);
-			glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_REPEAT);
 		}
 
 		loaded = true;
+	}
 
+	void Texture::reload(unsigned char* data, GLint pixelFormat) {
+		util::imageDitherAndPinkRemove(fileName, data, width, height);
+
+		int imWidth = width;
+		int imHeight = height;
+		bool freeData = false;
+
+		if (powerOfTwo) {
+			// Get power-of-two dimensions.
+			textureWidth = 1;
+			while (textureWidth < imWidth)
+				textureWidth <<= 1;
+
+			textureHeight = 1;
+			while (textureHeight < imHeight)
+				textureHeight <<= 1;
+
+			if (textureWidth != imWidth || textureHeight != imHeight)
+			{
+				unsigned char* padded = new unsigned char[textureWidth * textureHeight * 4]();
+
+				for (int y = 0; y < imHeight; ++y)
+				{
+					memcpy(padded + y * textureWidth * 4, data + y * imWidth * 4, imWidth * 4);
+				}
+
+				data = padded;
+				freeData = true;
+				imWidth = textureWidth;
+				imHeight = textureHeight;
+			}
+		}
+		else {
+			textureWidth = imWidth;
+			textureHeight = imHeight;
+		}
+
+		if (ids == nullptr)
+		{
+			frameCount = 1;
+			ids = new GLuint[1];
+			glGenTextures(frameCount, ids);
+		}
+		glBindTexture(GL_TEXTURE_2D, ids[0]);
+		glTexImage2D(GL_TEXTURE_2D, 0, pixelFormat, imWidth, imHeight, 0, pixelFormat, GL_UNSIGNED_BYTE, data);
+		//std::cout << "Texture: loaded " << fileName << std::endl;;
+		glGenerateMipmap(GL_TEXTURE_2D);
+		glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, defaultEnableMipmap ? GL_LINEAR_MIPMAP_LINEAR : GL_LINEAR);
+		glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+
+		// RSM2 animated textures use GL_REPEAT
+		// Default textures use GL_CLAMP_TO_EDGE
+		// So either option defined is incorrect, but it's easier to just use GL_REPEAT. Normally, textures don't get past the [0..1] range.
+		glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT);
+		glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_REPEAT);
+
+		if (freeData)
+			delete[] data;
+
+		tryLoaded = true;
 	}
 
 	void Texture::setWrapMode(GLuint mode)
@@ -223,6 +236,11 @@ namespace gl
 			else
 				glBindTexture(GL_TEXTURE_2D, ids[0]);
 		}
+	}
+
+	TexturePoT::TexturePoT() : Texture()
+	{
+		powerOfTwo = true;
 	}
 
 	TexturePoT::TexturePoT(const std::string& fileName, bool flipSelection) : Texture(fileName, flipSelection, true)

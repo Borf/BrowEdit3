@@ -50,6 +50,7 @@ public:
 	void perlinNoise(const std::vector<glm::ivec2>& tiles);
 
 	glm::vec3 getPos(int cubeX, int cubeY, int index);
+	float getHeight(float x, float z);
 	inline bool inMap(const glm::ivec2& t) { return t.x >= 0 && t.x < width&& t.y >= 0 && t.y < height; }
 
 	std::vector<glm::vec3> getMapQuads();

@@ -265,9 +265,6 @@
     <ClCompile Include="browedit\windows\ObjectPropertiesWindow.cpp">
       <Filter>browedit\windows</Filter>
     </ClCompile>
-    <ClCompile Include="browedit\windows\ObjectSelectWindow.cpp">
-      <Filter>browedit\windows</Filter>
-    </ClCompile>
     <ClCompile Include="browedit\windows\ObjectTreeWindow.cpp">
       <Filter>browedit\windows</Filter>
     </ClCompile>
@@ -615,6 +612,18 @@
     </ClCompile>
     <ClCompile Include="browedit\LightmapperGpu.cpp">
       <Filter>browedit</Filter>
+    </ClCompile>
+    <ClCompile Include="browedit\components\RswEffectRenderer.cpp">
+      <Filter>browedit\components</Filter>
+    </ClCompile>
+    <ClCompile Include="browedit\components\RagEffects.cpp">
+      <Filter>browedit\components</Filter>
+    </ClCompile>
+    <ClCompile Include="browedit\windows\ObjectPicker.cpp">
+      <Filter>browedit\windows</Filter>
+    </ClCompile>
+    <ClCompile Include="browedit\windows\ObjectWindowObject.cpp">
+      <Filter>browedit\windows</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -1422,6 +1431,30 @@
     <ClInclude Include="browedit\LightmapperGpu.h">
       <Filter>browedit</Filter>
     </ClInclude>
+    <ClInclude Include="browedit\components\RswEffectRenderer.h">
+      <Filter>browedit\components</Filter>
+    </ClInclude>
+    <ClInclude Include="browedit\components\RagEffects.h">
+      <Filter>browedit\components</Filter>
+    </ClInclude>
+    <ClInclude Include="browedit\windows\ObjectPicker.h">
+      <Filter>browedit\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="browedit\windows\ObjectPickerAll.h">
+      <Filter>browedit\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="browedit\windows\ObjectWindowObject.h">
+      <Filter>browedit\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="browedit\windows\ObjectPickerStr.h">
+      <Filter>browedit\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="browedit\windows\ObjectPickerLub.h">
+      <Filter>browedit\windows</Filter>
+    </ClInclude>
+    <ClInclude Include="browedit\windows\ObjectPickerRswEffect.h">
+      <Filter>browedit\windows</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="BrowEdit3.rc">
@@ -1503,6 +1536,12 @@
     </None>
     <None Include="lib\lua\Makefile">
       <Filter>lib\lua</Filter>
+    </None>
+    <None Include="data\shaders\rsweffect.fs">
+      <Filter>data\shaders</Filter>
+    </None>
+    <None Include="data\shaders\rsweffect.vs">
+      <Filter>data\shaders</Filter>
     </None>
   </ItemGroup>
   <ItemGroup>
