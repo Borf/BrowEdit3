@@ -460,11 +460,8 @@ void MapView::render(BrowEdit* browEdit)
 	else
 	{
 		if (browEdit->config.cameraSmoothing) {
-			if (deltaCameraMove.lastTime <= 0.0f || glm::abs(deltaCameraMove.lastTime - nodeRenderContext.time) > 2.0f)
-				deltaCameraMove.lastTime = nodeRenderContext.time;
-
-			float deltaTime = nodeRenderContext.time - deltaCameraMove.lastTime;
-			deltaCameraMove.renderTimePerFrame += 2 * deltaTime * 1000.0f;
+			float dt = deltaCameraMove.deltaTime > 2.0f ? 0.0f : deltaCameraMove.deltaTime;
+			deltaCameraMove.renderTimePerFrame += 2 * dt * 1000.0f;
 
 			if (deltaCameraMove.renderTimePerFrame > 2.5f) {
 				int iterations = (int)glm::ceil((deltaCameraMove.renderTimePerFrame - 2.5f) / 5.0f);
@@ -510,8 +507,6 @@ void MapView::render(BrowEdit* browEdit)
 		nodeRenderContext.viewMatrix = glm::rotate(nodeRenderContext.viewMatrix, glm::radians(cameraRot.x), glm::vec3(1, 0, 0));
 		nodeRenderContext.viewMatrix = glm::rotate(nodeRenderContext.viewMatrix, glm::radians(cameraRot.y), glm::vec3(0, 1, 0));
 		nodeRenderContext.viewMatrix = glm::translate(nodeRenderContext.viewMatrix, -cameraCenter);
-
-		deltaCameraMove.lastTime = nodeRenderContext.time;
 	}
 
 	//TODO: fix this, don't want to individually set settings
@@ -769,6 +764,7 @@ void MapView::render(BrowEdit* browEdit)
 //update just fixes the camera
 void MapView::update(BrowEdit* browEdit, const ImVec2 &size, float deltaTime)
 {
+	deltaCameraMove.deltaTime = deltaTime;
 	if (outlineFbo->getWidth() != (int)size.x || outlineFbo->getHeight() != (int)size.y)
 		outlineFbo->resize((int)size.x, (int)size.y);
 	if (fbo->getWidth() != (int)size.x || fbo->getHeight() != (int)size.y)
